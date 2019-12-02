@@ -34,11 +34,18 @@ Find more details [here](https://github.com/AcalaNetwork/Acala/issues/2)
 
 # The CDP Process
 
-# ACA Token Utility
+# Multi-Collateral aUSD
 
 # Price Stability Mechanisms
 
-# Oracle
+# ACA Token Utility & Governance
+
+# Liquidation 
+
+# Key Actors
+Oracle, Collators
 
 # Risks 
+
+# Glossary of Terms
 
