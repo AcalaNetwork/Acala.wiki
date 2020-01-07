@@ -1,7 +1,30 @@
 **The Acala Network Protocols**
 See an introduction of the Acala Foundation, the vision of the project, and a high level introduction of the Acala Network [here](https://github.com/AcalaNetwork/Acala)
 
+<!-- TOC -->
 
+- [Introduction](#introduction)
+- [Honzon - The Stablecoin Protocol](#honzon---the-stablecoin-protocol)
+    - [Multi-Collateral-Type CDP](#multi-collateral-type-cdp)
+    - [ACA Token Utility & Governance](#aca-token-utility--governance)
+    - [The CDP Process](#the-cdp-process)
+    - [Price Stability Mechanisms](#price-stability-mechanisms)
+        - [Risk Management](#risk-management)
+        - [Adjusting Liquidation Auction Parameters](#adjusting-liquidation-auction-parameters)
+        - [Adding New CDP Collateral Asset Type](#adding-new-cdp-collateral-asset-type)
+        - [Removing Existing CDP Collateral Asset Type**](#removing-existing-cdp-collateral-asset-type)
+        - [Adjusting Oracles](#adjusting-oracles)
+        - [Making Network Upgrade Decision](#making-network-upgrade-decision)
+        - [Triggering Emergency Shutdown](#triggering-emergency-shutdown)
+    - [Automatic Liquidations of risky CDPs](#automatic-liquidations-of-risky-cdps)
+    - [Emergency Shutdown Procedure](#emergency-shutdown-procedure)
+        - [Single Asset Liquidation](#single-asset-liquidation)
+        - [Global Liquidation](#global-liquidation)
+    - [Key Actors](#key-actors)
+- [HOMA - Tokenized Staking Liquidity Protocol](#homa---tokenized-staking-liquidity-protocol)
+- [Initial Parachain Offering (IPO)](#initial-parachain-offering-ipo)
+
+<!-- /TOC -->
 
 # 1. Introduction
 
