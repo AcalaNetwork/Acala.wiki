@@ -1,30 +1,28 @@
 **The Acala Network Protocols**
 See an introduction of the Acala Foundation, the vision of the project, and a high level introduction of the Acala Network [here](https://github.com/AcalaNetwork/Acala)
 
-<!-- TOC -->
 
-- [Introduction](#introduction)
-- [Honzon - The Stablecoin Protocol](#honzon---the-stablecoin-protocol)
-    - [Multi-Collateral-Type CDP](#multi-collateral-type-cdp)
-    - [ACA Token Utility & Governance](#aca-token-utility--governance)
-    - [The CDP Process](#the-cdp-process)
-    - [Price Stability Mechanisms](#price-stability-mechanisms)
-        - [Risk Management](#risk-management)
-        - [Adjusting Liquidation Auction Parameters](#adjusting-liquidation-auction-parameters)
-        - [Adding New CDP Collateral Asset Type](#adding-new-cdp-collateral-asset-type)
-        - [Removing Existing CDP Collateral Asset Type**](#removing-existing-cdp-collateral-asset-type)
-        - [Adjusting Oracles](#adjusting-oracles)
-        - [Making Network Upgrade Decision](#making-network-upgrade-decision)
-        - [Triggering Emergency Shutdown](#triggering-emergency-shutdown)
-    - [Automatic Liquidations of risky CDPs](#automatic-liquidations-of-risky-cdps)
-    - [Emergency Shutdown Procedure](#emergency-shutdown-procedure)
-        - [Single Asset Liquidation](#single-asset-liquidation)
-        - [Global Liquidation](#global-liquidation)
-    - [Key Actors](#key-actors)
-- [HOMA - Tokenized Staking Liquidity Protocol](#homa---tokenized-staking-liquidity-protocol)
-- [Initial Parachain Offering (IPO)](#initial-parachain-offering-ipo)
+- [1. Introduction](#1-introduction)
+- [2. Honzon - The Stablecoin Protocol](#2-honzon---the-stablecoin-protocol)
+  - [2.1. Multi-Collateral-Type CDP](#21-multi-collateral-type-cdp)
+  - [2.2. ACA Token Utility & Governance](#22-aca-token-utility--governance)
+  - [2.3. The CDP Process](#23-the-cdp-process)
+  - [2.4. Price Stability Mechanisms](#24-price-stability-mechanisms)
+    - [2.4.1. Risk Management](#241-risk-management)
+    - [2.4.2. Adjusting Liquidation Auction Parameters](#242-adjusting-liquidation-auction-parameters)
+    - [2.4.3. Adding New CDP Collateral Asset Type](#243-adding-new-cdp-collateral-asset-type)
+    - [2.4.4. Removing Existing CDP Collateral Asset Type**](#244-removing-existing-cdp-collateral-asset-type)
+    - [2.4.5. Adjusting Oracles](#245-adjusting-oracles)
+    - [2.4.6. Making Network Upgrade Decision](#246-making-network-upgrade-decision)
+    - [2.4.7. Triggering Emergency Shutdown](#247-triggering-emergency-shutdown)
+  - [2.5. Automatic Liquidations of risky CDPs](#25-automatic-liquidations-of-risky-cdps)
+  - [2.6. Emergency Shutdown Procedure](#26-emergency-shutdown-procedure)
+    - [2.6.1. Single Asset Liquidation](#261-single-asset-liquidation)
+    - [2.6.2. Global Liquidation](#262-global-liquidation)
+  - [2.7. Key Actors](#27-key-actors)
+- [3. HOMA - Tokenized Staking Liquidity Protocol](#3-homa---tokenized-staking-liquidity-protocol)
+- [4. Initial Parachain Offering (IPO)](#4-initial-parachain-offering-ipo)
 
-<!-- /TOC -->
 
 # 1. Introduction
 
