@@ -1,4 +1,5 @@
-**The Acala Network Protocols**
+**The Acala Network Protocols Whitepaper** will introduce and elaborate on the mechanisms of the the Honzon Stablecoin Protocol and the Homa Tokenized Staking Liquidity Protocol, and briefly on the plan for participating in Polkadot parachain auctions. 
+
 See an introduction of the Acala Foundation, the vision of the project, and a high level introduction of the Acala Network [here](https://github.com/AcalaNetwork/Acala)
 
 
