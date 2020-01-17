@@ -1,4 +1,4 @@
-**The Acala Network** 
+**Acala: The Decentralized Financial Network for Stablecoin and Staking Liquidity** 
 
 **Version 0.9** | January 2019
 
