@@ -1,8 +1,11 @@
 **The Acala Network** 
+
 Version 0.9
+
 January 2019
 
 By the Acala Foundation
+
 https://acala.network/
 
 **Abstract**
