@@ -1,4 +1,12 @@
-**The Acala Network Protocols Whitepaper** will introduce and elaborate on the mechanisms of the the Honzon Stablecoin Protocol and the Homa Tokenized Staking Liquidity Protocol, and briefly on the plan for participating in Polkadot parachain auctions. 
+**The Acala Network** 
+Version 0.9
+January 2019
+
+By the Acala Foundation
+https://acala.network/
+
+**Abstract**
+This paper will introduce and elaborate on two decentralized protocols that enables cross-chain financial stability and liquidity on Polkadot network - the the Honzon Stablecoin Protocol and the Homa Tokenized Staking Liquidity Protocol, and briefly on the plan for participating in Polkadot parachain auctions. 
 
 See an introduction of the Acala Foundation, the vision of the project, and a high level introduction of the Acala Network [here](https://github.com/AcalaNetwork/Acala)
 
@@ -30,6 +38,7 @@ See an introduction of the Acala Foundation, the vision of the project, and a hi
     - [3.5 Governance](#35-governance)
 - [4. Initial Parachain Offering (IPO)](#4-initial-parachain-offering-ipo)
 - [5. Summary](#5-summary)
+- [Reference](#reference)
 
 
 # 1. Introduction
@@ -324,3 +333,9 @@ Compared to Parachain, there are gas costs using Parathreads, depending on frequ
 The Acala Network is a first-of-its-kind DeFi infrastructure chain governed by a decentralized consortium and powering financial activities for all chains on the Polkadot network. Specifically it will solve the problem of stability and liquidity:
 * stability of financial instrument via the Honzon Protocol - a sound and stable currency for low cost, borderless value transfer for all blockchains that are connected in a network
 * liquidity for staked DOT - to extract all derivative values of DOTs, and power more financial activities without compromising overall network security 
+
+# Reference
+1. Polkadot Network https://polkadot.network/
+2. MakerDAO https://makerdao.com/
+3. Compound https://compound.finance/
+4. Kava https://www.kava.io/
