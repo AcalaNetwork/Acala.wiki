@@ -272,7 +272,7 @@ Through the Homa Protocol, staked DOTs become fungible and liquid L-DOTs that ex
 
 Users can essentially mint L-DOTs by supplying DOTs to the staking pool managed by the Homa Protocol; and redeem L-DOTs for the underlying DOTs. The exchange rate between L-DOTs and the underlying DOTs are likely to increase overtime, as staking rewards are accrued by validating and nominating, and is equal to
 
-![](https://i.imgur.com/ycGW4Gi.png)
+![](./exchangerate.png)
 
 The effective profit/loss however is determined by various factors including but not limited to
 * inflation rate of DOTs. [more details](https://research.web3.foundation/en/latest/polkadot/Token%20Economics.html)
