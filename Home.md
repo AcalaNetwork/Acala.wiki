@@ -34,21 +34,21 @@ See an introduction of the Acala Foundation, the vision of the project, and a hi
 
 # 1. Introduction
 
-Despite the promises and hopes that cryptocurrencies have brought to our future - a future of open-source, decentralization, redistribution of power, fairer, more truth and less trust, they remain extremely volatile with prices fluctuating rapidly and unpredictably, and can hardly be usable as medium of exchange. Stablecoin since its inception to now widespread popularity (at least in the crypto world), has proven its utility beyond speculation: they have been used in alleviating economic and political hardship, and as hedging mechanism for traders.
+Despite the promises and hopes that cryptocurrencies have brought to our future - a future of open-source, decentralization, redistribution of power, fairer, more truth and less trust, they remain extremely volatile with prices fluctuating rapidly and unpredictably, and can hardly be usable as medium of exchange. **Stablecoin** since its inception to now widespread popularity (at least in the crypto world), **has proven its utility beyond speculation**: they have been used in alleviating economic and political hardship, and as hedging mechanism for traders.
 
-The existing USD stablecoins are most prevalent on the Ethereum platform, just to name a couple USDC (centralized stablecoin) and DAI (decentralized stablecoin). In the decentralized stablecoin realm (using over-collateral mechanism for securing the stablecoin), single network assets are fundamentally limited by its underlying ledger and the assets available on that platform as collaterals, hence limiting their usage and adoption. 
+The existing USD stablecoins are most prevalent on the Ethereum platform, just to name a couple USDC (centralized stablecoin) and DAI (decentralized stablecoin). In the decentralized stablecoin realm (using over-collateral mechanism for securing the stablecoin), **single network assets are fundamentally limited by its underlying ledger** and the assets available on that platform as collaterals, hence **limiting their usage and adoption**. 
 
-The significance of cross-chain communication to the blockchain is like that of the internet to the intranet. Polkadot empowers a network of public, consortium and private blockchains, and enables true interoperability, economic and transactional scalability. Acala is a first-of-its-kind decentralized finance consortium delivering a set of protocols e.g. a stablecoin protocol to serve as Polkadot's DeFi building block. Acala's cross-blockchain stablecoin network will:
+The significance of cross-chain communication to the blockchain is like that of the internet to the intranet. Polkadot empowers a network of public, consortium and private blockchains, and enables true interoperability, economic and transactional scalability. **Acala is a first-of-its-kind decentralized finance consortium** delivering a set of protocols e.g. a stablecoin protocol to serve as Polkadot's DeFi building block. Acala's cross-blockchain stablecoin network will:
 
-* create a sound, stable currency for low cost, borderless value transfer for all blockchains that are connected in a network
-* collateral can be from both Polkadot network and any other connected networks to achieve higher supply ceiling
-* leverage Polkadot's shared security mechanism, to have highest security on day one
+* create **a sound, stable currency** for low cost, borderless value transfer for all blockchains that are connected in a network
+* collaterals can be from both Polkadot network and any other connected networks to achieve higher supply ceiling
+* leverage Polkadot's **shared security** mechanism, to have highest security on day one
 * achieve true decentralization and censorship resistance through its consortium setup and token release model 
-* be a specialized stablecoin network that can have customized fee schedule while maintaining security
-* be future proof with forkless and non-disruptive upgrade with on-chain governance
+* be a **specialized stablecoin network** that can have customized fee schedule while maintaining security
+* be **future proof with forkless and non-disruptive upgrade** with on-chain governance
 * serve as a building block for more open finance services
 
-The Acala Dollar stablecoin (ticker: aUSD) is a multi-collateral-backed cryptocurrency, with value stable relative to the US Dollar (1 aUSD ≈ 1 $US). It is completely decentralized, that it can be created using assets from blockchains connected to the Polkadot network including Bitcoin (BTC) and Ether (ETH) as collaterals, as well as it can be used by any chains (or digital jurisdictions) within the Polkadot network and applications on those chains.
+The Acala Dollar stablecoin (ticker: aUSD) is a multi-collateral-backed cryptocurrency, with value stable relative to the US Dollar (1 aUSD ≈ 1 $US). It is completely **decentralized**, that it can be created using assets from blockchains connected to the Polkadot network including **Bitcoin (BTC) and Ether (ETH) as collaterals**. It can be **used by any blockchains (or digital jurisdictions) on the Polkadot network** as well as applications on those chains.
 
 Anyone who owns the type of crypto assets supported by the ACALA network can leverage them to generate aUSD tokens by creating a Collateralized Debt Position (CDP) through the Honzon protocol. Anyone may also choose to acquire the aUSD tokens by buying them from brokers or exchanges.
 
@@ -323,4 +323,4 @@ Compared to Parachain, there are gas costs using Parathreads, depending on frequ
 # 5. Summary
 The Acala Network is a first-of-its-kind DeFi infrastructure chain governed by a decentralized consortium and powering financial activities for all chains on the Polkadot network. Specifically it will solve the problem of stability and liquidity:
 * stability of financial instrument via the Honzon Protocol - a sound and stable currency for low cost, borderless value transfer for all blockchains that are connected in a network
-* liquidity for staked DOT - to extract all derivatives of DOTs, and power more financial activities without compromising overall network security 
+* liquidity for staked DOT - to extract all derivative values of DOTs, and power more financial activities without compromising overall network security 
