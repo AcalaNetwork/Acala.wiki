@@ -29,6 +29,7 @@ See an introduction of the Acala Foundation, the vision of the project, and a hi
     - [3.5 Staking Strategy](#35-staking-strategy)
     - [3.5 Governance](#35-governance)
 - [4. Initial Parachain Offering (IPO)](#4-initial-parachain-offering-ipo)
+- [5. Summary](#5-summary)
 
 
 # 1. Introduction
@@ -235,34 +236,34 @@ The Honzon Protocol require real-time market price for the stablecoin, the colla
 # 3. HOMA - The Tokenized Staking Liquidity Protocol
 Unlike Bitcoin-like Proof-of-Work (PoW) chains, which uses computing power to secure the network while consuming large amounts of energy, Proof-of-Stake networks uses stake aka its network token and variations of the Byzantine Fault Tolerant (BFT) algorithm to secure the network. Polkadot uses NPoS (Nominated Proof-of-Stake) as its mechanism for selecting the validator set. It is designed with the roles of validators and nominators, to maximize chain security.
 
-Polkadot network targets 50% active DOT staking with 20% annual return. Effectively this creates an opportunity cost for using DOT in other applications versus staking. Ethereum as it currently stands as a PoW network, has no such barrier, and in fact has incentive for ETH holder to participate in DeFi applications like MakerDAO or Compound. On the other hand, if DeFi lending applications provide better yield than staking, it could motivate collective movement of funds from staking to lending, causing a 'bank run' and risking security of the entire network. 
+Polkadot network targets 50% active DOT staking with 20% annual return. Effectively this creates an **opportunity cost for using DOT** in other applications versus staking. Ethereum as it currently stands as a PoW network, has no such barrier, and in fact has incentive for ETH holder to participate in DeFi applications like MakerDAO or Compound. On the other hand, if DeFi lending applications provide better yield than staking, it could motivate collective movement of funds from staking to lending, **causing a 'bank run' and risking security of the entire network**. 
 
 ### 3.1 The Homa Protocol
-In any case the task at hand is to solve the illiquidity challenge of staked assets. We would introduce the Homa Protocol that establishes a staking pool tokenizing users' staked assets as L-Asset (e.g. L-DOT as locked DOT), which users can invest or use in other applications. For example lend L-DOT to earn interest or use L-DOT as collateral for stablecoin aUSD. The Homa Protocol tokenizes staked DOT as L-DOT where
-1. **L-DOT tradable and liquid cross all chains** on the Polkadot network 
+In any case the task at hand is to solve the **illiquidity challenge of staked assets**. We would introduce the Homa Protocol that establishes a staking pool tokenizing users' staked assets as L-Asset (e.g. L-DOT as locked DOT), which users can invest or use in other applications. For example lend L-DOT to earn interest or use L-DOT as collateral for stablecoin aUSD. The Homa Protocol tokenizes staked DOT as L-DOT where
+1. **L-DOT is tradable and liquid cross all chains** on the Polkadot network 
 2. **L-DOT is redeemable** for underlying DOTs at any time, with option to redeem **immediately or earlier** transferrable unbounded DOTs
 3. decentralized on-chain **collective governance by L-DOT and ACA holders** 
 4. **algorithmically adjusted staking strategy** to optimize return and ensure liquidity 
 5. leverage Polkadot’s shared security mechanism, to have **highest security on day one**
 6. **fee schedule can be customized** to boost usability
 
-The Homa Protocol resides on the Acala Network, establishes a decentralized staking pool where users would lock their DOTs to gain staking yield, while receiving L-DOTs as receipt that are liquid and tradable. The protocol manages issuance of L-DOTs and redemption of underlying assets. The protocol would managed the locked assets, participate in staking, execute staking strategies (e.g. validator selection based on uptime etc.), manage rewards and slashed penalties. 
+The Homa Protocol resides on the Acala Network, establishes a **decentralized staking pool** where users would lock their DOTs to gain staking yield, while receiving **L-DOTs as receipt that are liquid and tradable**. The protocol manages issuance of L-DOTs and redemption of underlying assets. The protocol would managed the locked assets, participate in staking, execute staking strategies (e.g. validator selection based on uptime etc.), manage rewards and slashed penalties. 
 
 ### 3.2 Staking
 Unlike direct validating or nominating, where a user's asset are bonded directly for staking, the Homa Protocol would aggregate the supply of each user, and participate in staking collectively. 
 
 DOTs supplied to the staking pool are represented as L-DOT account balance, which entitles the owner to a likely increasing quantity of underlying assets. The DOTs being used to stake would earn block reward, and incur punishment (DOTs being slashed) in case of validator found to be misbehaving (e.g. not maintaining required uptime). 
 
-The balance of the two is the profit/loss that would increase/decrease the amount of the underlying asset of L-DOT. This means earning staking reward is as simple as holding a L-DOT token, while L-DOT is cross-chain capable and can be used to participate in other network activities such as lending or as collaterals in Honzon Stablecoin Protocol. 
+The balance of the two is the profit/loss that would increase/decrease the amount of the underlying asset of L-DOT. This means **earning staking reward is as simple as holding a L-DOT token**, while L-DOT is cross-chain capable and can be used to participate in other network activities such as lending or as collaterals in Honzon Stablecoin Protocol. 
 
 ### 3.3 Redeeming
 When users redeem L-DOTs for the underlying DOTs, the protocol would unbound staked assets; generally one would have to wait for a certain recovery time (28 days as this is written) for the DOTs to be transferrable. The redeem service fee is payable in ACA tokens.
 
-The protocol may reserve a portion of the locked asset, so users can redeem and use the DOTs immediately or in shorter period of time than normally required. Users would need to pay a premium in DOTs to compensate the lost yield and time value for immediate or earlier liquidity. 
+The protocol may reserve a portion of the locked asset, so users can redeem and use the DOTs immediately or in shorter period of time than normally required. Users would need to **pay a premium in DOTs to compensate the lost yield and time value for immediate or earlier liquidity**. 
 
 At any point in time, the Homa Protocol 
 * may have certain amount of reserved DOTs available immediately for redemption. 
-* may have varied amount of unbounded DOTs available at varied timeframe for redemption.
+* may have varied amount of unbounded DOTs available at varied timeframes for redemption.
 
 The amount of premium payable is algorithmically set relative to a number of factors including the amount withdrawn, transferrable timeframe required, potential lost yield if any etc. The premium would be retained in the staking pool and shared amongst L-DOT holders. 
 
@@ -290,11 +291,11 @@ The staking strategy would be devised with but not limited to the following comp
 There will be an economic whitepaper detailing further the algorithms, calculations and staking strategies.
 
 ### 3.5 Governance
-The overall Acala network is governed by ACA holders. Specialized councils would govern specific domains of the network - the Financial Council would govern the financial and risk management of the network, and the Homa Council would govern the Homa protocol. 
+The overall Acala network is governed by ACA holders. Specialized councils would govern specific domains of the network e.g. the Financial Council would govern the financial and risk management of the network, and the Homa Council would govern the Homa protocol. 
 
-Similar to Polkadot governance and Acala network governance, in order to make any changes to the Homa Protocol, the idea is to compose active L-DOT and ACA holders and the Homa council together to administrate a Homa protocol specific upgrade decision. A change proposal can be raised by the council or the public (L-DOT) holder, but the decision to approve or against it is made collectively. There is a pathway to decentralization from elected council referenda to public referenda.
+Similar to the Polkadot governance and the Acala network governance, in order to make any changes to the Homa Protocol, the idea is to compose active L-DOT and ACA holders and the Homa council together to administrate a Homa protocol specific upgrade decision. A change proposal can be raised by the council or the public (L-DOT or ACA) holder, but the decision to approve or against it is made collectively. There is a pathway to decentralization from elected council referenda to public referenda.
 
-Any network upgrade would be under governance of the Board (or General Council) and ACA token holders. L-DOT holders are entitled to govern Homa protocol specific proposals through the Homa Council. The Board would have oversight over the Homa Council to ensure overall welfare of the Acala network.
+Any network upgrade would be under governance of the Board (or General Council) and ACA token holders. L-DOT holders are entitled to govern Homa protocol specific proposals through the Homa Council. The Board would have oversight of the Homa Council to ensure overall welfare of the Acala network.
 
 Special voting rights would be afforded to L-DOT holders to participate in voting for or against Homa protocol related proposals, which include but no limited to these areas
 * update exchange rate model
@@ -318,3 +319,8 @@ We plan to lease the Parachain slot for three rounds of six years (24 months in 
 In case our first Parachain slot auction was not successful, we will continue to launch our mainnet on Parathreads instead. DOTs raised in IPO will be returned to their owners, and ACA tokens will still be minted at launch, but only distributed to ACALA Founders and Seed Investment Partner according to the original plan, with the rest reserved for future investment opportunities including IPO in the second Parachain auction. 
 
 Compared to Parachain, there are gas costs using Parathreads, depending on frequency of validation. The more frequent a validation is processed, the safer the network is, at a price of higher gas costs. ACA holders will vote to determine the frequency. A small amount of ACA tokens will be released from the reserve and sold to public for DOTs daily to cover the entire gas costs of the network daily validation. For say, if the total gas costs are estimated to be 5 ACA tokens worth of DOTs for the day, 5 ACA tokens will be released and sold by the system. Another IPO will be raised to lease a Parachain slot before the second Parachain auction. 
+
+# 5. Summary
+The Acala Network is a first-of-its-kind DeFi infrastructure chain governed by a decentralized consortium and powering financial activities for all chains on the Polkadot network. Specifically it will solve the problem of stability and liquidity:
+* stability of financial instrument via the Honzon Protocol - a sound and stable currency for low cost, borderless value transfer for all blockchains that are connected in a network
+* liquidity for staked DOT - to extract all derivatives of DOTs, and power more financial activities without compromising overall network security 
