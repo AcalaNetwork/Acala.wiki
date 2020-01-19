@@ -335,7 +335,11 @@ The Acala Network is a first-of-its-kind DeFi infrastructure chain governed by a
 * liquidity for staked DOT - to extract all derivative values of DOTs, and power more financial activities without compromising overall network security 
 
 # Reference
-1. Polkadot Network https://polkadot.network/
-2. MakerDAO https://makerdao.com/
-3. Compound https://compound.finance/
-4. Kava https://www.kava.io/
+1. Polkadot Network <https://polkadot.network/>
+2. MakerDAO <https://makerdao.com/>
+3. Compound <https://compound.finance/>
+4. Parachains <https://wiki.polkadot.network/docs/en/learn-parachains>
+5. Parachain Allocation <https://research.web3.foundation/en/latest/polkadot/Parachain-Allocation.html>
+6. NPoS Staking <https://research.web3.foundation/en/latest/polkadot/NPoS/index.html>
+7. On-chain Governance <https://wiki.polkadot.network/docs/en/learn-governance>
+8. Cross-chain Message Passing (XCMP) <https://research.web3.foundation/en/latest/polkadot/XCMP.html>
