@@ -1,6 +1,6 @@
 **Acala: The Decentralized Financial Network for Stablecoin and Staking Liquidity** 
 
-**Version 0.9** | January 2019
+**Version 0.9** | January 2020
 
 By the Acala Foundation
 https://acala.network/
@@ -113,10 +113,10 @@ ACAs serve three key functions in ACALA Network:
   All active CDPs are constantly monitored by the system, and for each type of collateral, ACA holders would vote for a liquidation ratio - a certain limit that the amount of additional collateral required to avoid liquidation. Once the value of the CDP collateral has fallen below the liquidation ratio, then the CDP becomes risky. The CDP will then be automatically liquidated by the system in a Collateral Auction mechanism where a liquidation penalty paid in aUSD will be deducted from the collateral sales. The liquidation penalty will be automatically used to purchase ACA tokens in an exchange by the system, which will be burnt and permanently removed from the ACA supply. 
     
 - **Governance of the Network**
-  As a governance token, ACA token holders possess voting rights for network upgrades, risk parameter adjustments (such as Stability fee, Debt Ceiling, Liquidation Ratio, and Liquidation Penalty) and business logic change of the ACALA Network. 
+  As a governance token, ACA token holders have rights to propose network upgrades, and risk parameter adjustments (such as Stability fee, Debt Ceiling, Liquidation Ratio, and Liquidation Penalty), the elected on-chain General Council would approve or decline the proposal.
 
 - **Contingency Solution**
-  In situations such as a sudden price collapse of a collateral asset resulting in the insolvency of under-collateralized CDPs, ACA tokens are the capital reserve that will be automatically diluted and sold on the market for system recapitalization.
+  In situations such as a sudden price collapse of a collateral asset resulting in under-collateralized CDPs, ACA tokens will be automatically diluted and sold on the market for system recapitalization.
     
 
 ## 2.3. The CDP Process
@@ -240,7 +240,7 @@ The Honzon Protocol require a real-time market price for the stablecoin, the col
 - **Liquidator**
     Liquidator monitors collateral levels of the CDPs, triggers a liquidation of collateral, debt and surplus auctions. The limitation of Ethereum requires such actors to be external to trigger liquidation, whereas using Substrate Acala would have an automatic liquidator using Off-Chain worker (aka automatic scheduler type mechanism implemented in runtime modules). This will further increase the autonomy and responsiveness of the system.
 
-    If a CDP is below the required collateral ratio, the liquidator will trigger an auction of the collateral to pay back the debts. The collateral auction may result in debt (where not enough assets available to pay back borrowed stablecoins) or surplus (where more assets were accrued than needed). In the debt situation, ACA would be minted and auctioned off to pay back the debt. Diluting (aka reducing the value of ACA) would create an incentive for the ACA holder to better govern the system. In the surplus situation, the auction manager would buy back ACA tokens from the market and burn them, therefore increase value of ACA for all holders. 
+    If a CDP is below the required collateral ratio, the liquidator will trigger an auction of the collateral to pay back the debts. The collateral auction may result in debt (where not enough assets available to pay back borrowed stablecoins) or surplus (where more assets were accrued than needed). In the debt situation, ACA would be minted and auctioned off to pay back the debt. Dilution of ACA tokens would create an incentive for the ACA holders to better govern the system. In the surplus situation, the auction manager would buy back ACA tokens from the market and burn them. 
 
 # 3. HOMA - The Tokenized Staking Liquidity Protocol
 Unlike Bitcoin-like Proof-of-Work (PoW) chains, which uses computing power to secure the network while consuming large amounts of energy, Proof-of-Stake networks uses stake aka its network token and variations of the Byzantine Fault Tolerant (BFT) algorithm to secure the network. Polkadot uses NPoS (Nominated Proof-of-Stake) as its mechanism for selecting the validator set. It is designed with the roles of validators and nominators, to maximize chain security.
@@ -300,11 +300,11 @@ The staking strategy would be devised with but not limited to the following comp
 There will be an economic whitepaper detailing further the algorithms, calculations and staking strategies.
 
 ### 3.5 Governance
-The overall Acala network is governed by ACA holders. Specialized councils would govern specific domains of the network e.g. the Financial Council would govern the financial and risk management of the network, and the Homa Council would govern the Homa protocol. 
+The overall Acala network is governed by the General Council and specialized councils. Specialized councils would govern specific domains of the network e.g. the Financial Council would govern the financial and risk management of the network, and the Homa Council would govern the Homa protocol. 
 
-Similar to the Polkadot governance and the Acala network governance, in order to make any changes to the Homa Protocol, the idea is to compose active L-DOT and ACA holders and the Homa council together to administrate a Homa protocol-specific upgrade decision. A change proposal can be raised by the council or the public (L-DOT or ACA) holder, but the decision to approve or against it is made collectively. There is a pathway to decentralization from elected council referenda to public referenda.
+In order to make any changes to the Homa Protocol, the idea is to compose active L-DOT and ACA holders, via the General Council and the Homa council together to administrate a Homa protocol-specific upgrade decision. A change proposal can be raised by the council or the public (L-DOT or ACA) holder, but the decision to approve or against it is made collectively. There is a pathway to decentralization from elected council referenda to public referenda.
 
-Any network upgrade would be under the governance of the Board (or General Council) and ACA token holders. L-DOT holders are entitled to govern Homa protocol-specific proposals through the Homa Council. The Board would have oversight of the Homa Council to ensure the overall welfare of the Acala network.
+Any network upgrade would be under the governance of the General Council. L-DOT holders are entitled to govern Homa protocol-specific proposals through the Homa Council. The General Council would have oversight of the Homa Council to ensure the overall welfare of the Acala network.
 
 Special voting rights would be afforded to L-DOT holders to participate in voting for or against Homa protocol related proposals, which include but no limited to these areas
 * update exchange rate model
