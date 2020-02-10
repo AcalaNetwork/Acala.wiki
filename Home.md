@@ -62,7 +62,7 @@ The Acala Dollar stablecoin (ticker: aUSD) is a multi-collateral-backed cryptocu
 Anyone who owns the type of crypto assets supported by the ACALA network can leverage them to generate aUSD tokens by creating a Collateralized Debt Position (CDP) through the Honzon protocol. Anyone may also choose to acquire the aUSD tokens by buying them from brokers or exchanges.
 
 # 2. Honzon - The Stablecoin Protocol
-![The Honzon Protocol](./Acala_honzon_protocol.jpeg)
+![The Honzon Protocol](./image/Acala_honzon_protocol.jpeg)
 
 **token**: while the balance module handles the native token on the Acala Network, the `token` module supports additional multiple assets on the chain, to manage balance and transfer tokens. 
 
@@ -281,7 +281,7 @@ Through the Homa Protocol, staked DOTs become fungible and liquid L-DOTs that ex
 
 Users can essentially mint L-DOTs by supplying DOTs to the staking pool managed by the Homa Protocol, and redeem L-DOTs for the underlying DOTs. The exchange rate between L-DOTs and the underlying DOTs are likely to increase over time, as staking rewards are accrued by validating and nominating, and is equal to
 
-![](./exchangerate.png)
+![](./image/exchangerate.png)
 
 The effective profit/loss, however, is determined by various factors including but not limited to
 * inflation rate of DOTs. [more details](https://research.web3.foundation/en/latest/polkadot/Token%20Economics.html)
