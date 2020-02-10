@@ -11,6 +11,7 @@
         - [Liquidate](#liquidate)
     - [Via Acala DApp](#via-acala-dapp)
     - [SDK](#sdk)
+    - [Checking Transaction Details](#checking-transaction-details)
 
 <!-- /TOC -->
 
@@ -94,3 +95,8 @@ Use `Chain state` -> `cdpEngine` -> `liquidationRatio` to check.
 ## 2.2. Via Acala DApp
 
 ## 2.3. SDK
+
+## 2.4. Checking Transaction Details
+For `Mandala Test Network`, you can use [Polkascan](https://polkascan.io/pre/acala-mandal) to check transaction details, and perform various queries.
+
+![polkascan](./image/honzon_polkascan.png)
