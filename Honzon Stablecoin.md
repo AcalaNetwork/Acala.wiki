@@ -9,9 +9,9 @@
         - [Check Loan Status](#check-loan-status)
         - [Withdraw Residual Collateral & Payback Loan](#withdraw-residual-collateral--payback-loan)
         - [Liquidate](#liquidate)
-    - [Via Acala DApp](#via-acala-dapp)
-    - [SDK](#sdk)
-    - [Checking Transaction Details](#checking-transaction-details)
+    - [Via Acala DApp (Coming soon)](#via-acala-dapp-coming-soon)
+    - [SDK (Coming soon)](#sdk-coming-soon)
+    - [Check Transaction Details](#check-transaction-details)
 
 <!-- /TOC -->
 
@@ -92,11 +92,11 @@ As an example, the `liquidation ratio` is 10%. It is applied on top of the debit
 Use `Chain state` -> `cdpEngine` -> `liquidationRatio` to check.
 
 
-## 2.2. Via Acala DApp
+## 2.2. Via Acala DApp (Coming soon)
 
-## 2.3. SDK
+## 2.3. SDK (Coming soon)
 
-## 2.4. Checking Transaction Details
+## 2.4. Check Transaction Details
 For `Mandala Test Network`, you can use [Polkascan](https://polkascan.io/pre/acala-mandal) to check transaction details, and perform various queries.
 
 ![polkascan](./image/honzon_polkascan.png)
