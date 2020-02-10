@@ -1,16 +1,16 @@
 <!-- TOC -->
 
-- [1. Overview](#1-overview)
-- [2. Guide](#2-guide)
-  - [2.1. Via Polkadot UI](#21-via-polkadot-ui)
-    - [2.1.1. Check Required Collateral Ratio](#211-check-required-collateral-ratio)
-    - [2.1.2. Check Token Prices](#212-check-token-prices)
-    - [2.1.3. Create a Self Serviced Loan for aUSD](#213-create-a-self-serviced-loan-for-ausd)
-    - [2.1.4. Check Loan Status](#214-check-loan-status)
-    - [2.1.5. Withdraw Residual Collateral & Payback Loan](#215-withdraw-residual-collateral--payback-loan)
-    - [2.1.6. Liquidate](#216-liquidate)
-  - [2.2. Via Acala DApp](#22-via-acala-dapp)
-  - [2.3. SDK](#23-sdk)
+- [Overview](#overview)
+- [Guide](#guide)
+    - [Via Polkadot UI](#via-polkadot-ui)
+        - [Check Required Collateral Ratio](#check-required-collateral-ratio)
+        - [Check Token Prices](#check-token-prices)
+        - [Create a Self Serviced Loan for aUSD](#create-a-self-serviced-loan-for-ausd)
+        - [Check Loan Status](#check-loan-status)
+        - [Withdraw Residual Collateral & Payback Loan](#withdraw-residual-collateral--payback-loan)
+        - [Liquidate](#liquidate)
+    - [Via Acala DApp](#via-acala-dapp)
+    - [SDK](#sdk)
 
 <!-- /TOC -->
 
@@ -42,6 +42,7 @@ Mandala Test Network available test tokens
 ### 2.1.1. Check Required Collateral Ratio
 ![collateral ratio](./image/honzon_checkratio.png)
 Use `Chain state` -> `cdpEngine` -> `requiredCollateralRatio` to check required collateral ratio for a given token. 
+
 On `Mandala Test Network`, DOT at 160%, and BTC at 150%.
 
 ### 2.1.2. Check Token Prices
@@ -67,6 +68,7 @@ As for the above aUSD example
 ### 2.1.4. Check Loan Status
 ![Check Loan](./image/honzon_checkloan.png)
 Use `Chain state` -> `loan` -> `collaterals` to check collaterals locked in the loan.
+
 Use `Chain state` -> `loan` -> `debits` to check amount owing, again this is not aUSD amount, but a debit unit to account for aUSD owed plus accumulated interest etc. See above section for obtaining debit to aUSD exchange rate.
 
 ### 2.1.5. Withdraw Residual Collateral & Payback Loan
@@ -76,7 +78,18 @@ Use `Extrinsics` -> `honzon` -> `updateVault` to withdraw collateral and/or payb
 * `debit`: a negative amount means paying back aUSD, again this is not aUSD amount, but a debit unit to account for aUSD owed plus accumulated interest etc. See above section for obtaining debit to aUSD exchange rate. 
 
 ### 2.1.6. Liquidate
-![The Honzon Protocol](./image/honzon_withdrawpayback.png)
+![liquidate](./image/honzon_liquidate.png)
+Use `Extrinsics` -> `honzon` -> `liquidate` to liquidate a loan at danger.
+
+If a loan is unsafe, that is the collateral ratio of this loan is below the `liquidation ratio`, then it is deem to be liquidated by anyone with a reward. 
+
+Use `Extrinsics` -> `honzon` -> `liquidationPenalty` to check penalty.
+
+As an example, the `liquidation ratio` is 10%. It is applied on top of the debit amount and paid to the liquidator.
+
+![liquidation ratio](./image/honzon_liquidationratio.png)
+Use `Chain state` -> `cdpEngine` -> `liquidationRatio` to check.
+
 
 ## 2.2. Via Acala DApp
 
