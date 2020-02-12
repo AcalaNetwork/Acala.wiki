@@ -6,4 +6,4 @@
 
 [General Enquiry Email](hello@acala.network)
 
-Issue can be raised directly in repsective [github](https://github.com/AcalaNetwork) repo or via Riot channel
+Issue can be raised directly in respective [Github](https://github.com/AcalaNetwork) repo or via Riot channel
