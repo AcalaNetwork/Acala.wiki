@@ -1,0 +1,138 @@
+<!-- TOC -->
+
+- [Prize Giving](#prize-giving)
+    - [-Running a Node](#-running-a-node)
+        - [Mar-07-2020](#mar-07-2020)
+    - [-Using Acala](#-using-acala)
+    - [-Blogging Acala](#-blogging-acala)
+    - [-Coding](#-coding)
+    - [-Runtime Bugs](#-runtime-bugs)
+    - [-UI Bugs](#-ui-bugs)
+- [Mandala Festival & Rewards](#mandala-festival--rewards)
+    - [Time-limited Candy Drops](#time-limited-candy-drops)
+        - [Run a Node](#run-a-node)
+        - [Use Acala DApp](#use-acala-dapp)
+        - [Blog Acala](#blog-acala)
+    - [Ongoing Rewards](#ongoing-rewards)
+        - [Coding](#coding)
+            - [ELIGIBILITY](#eligibility)
+            - [REWARD](#reward)
+            - [PRIZE GIVING](#prize-giving)
+        - [Prizes for Runtime Bugs](#prizes-for-runtime-bugs)
+            - [ELIGIBILITY](#eligibility)
+            - [REWARD](#reward)
+            - [PRIZE GIVING](#prize-giving)
+        - [Prizes for UI Bugs](#prizes-for-ui-bugs)
+            - [ELIGIBILITY](#eligibility)
+            - [REWARD](#reward)
+            - [PRIZE GIVING](#prize-giving)
+
+<!-- /TOC -->
+# Prize Giving
+
+## -Running a Node
+ddd
+
+### Mar-07-2020
+Draw at block height `#79,513` with hash `0x17bcbe0cc97ffd7e019cbf034f3886d4b9bbdda408e33cc060ceeba239263b5b`
+Winners are:
+1. `5GHjYXd7nzTsGSkMDxf4EqjhCwnpq6SguJ59WraeYVtf8ddi`
+2. `5HYmh2R1iFuzmTFChezjTqGvioQKzCPWpqM85HYc3ZcCTTes`
+3. `5Fpv2bqceAVA4GyX5BVfeJDwLdvjQEkaBbowJ9zAEGUQSsQJ`
+
+## -Using Acala
+
+## -Blogging Acala
+
+## -Coding
+
+## -Runtime Bugs
+
+## -UI Bugs
+
+# Mandala Festival & Rewards
+To celebrate & reward supporters, we're hosting the Mandala Festival Prize Drops Party popper Giving out approx. 100,000 ACA & 5,000,000 KAR (Karura Canary Network token). See details [here](https://medium.com/acalanetwork/mandala-festival-prize-drops-3ae68df0dfa6).
+
+![Prizes](./image/reward_prize.png)
+
+## Time-limited Candy Drops
+
+### Run a Node
+**3 prizes (55 ACA & 2,777 KAR) EACH DAY** till 27th Mar Collision symbol
+- Follow this guide  https://github.com/AcalaNetwork/Acala/wiki/4.-Maintainers 
+- Remember to put **first 10 char of your prize claim address using `--name`**
+- Also remember to get some test tokens so we can verify it
+
+### Use Acala DApp
+**116 prizes (66 ACA & 3,333 KAR) every week**
+- 10 top accounts with maximum gain or loss will be awarded
+- 106 lucky accounts will be drawn from all qualified
+Use [https://apps.acala.network](https://apps.acala.network) or [https://console.acala.network](https://console.acala.network)
+
+### Blog Acala
+**20 prizes (666 ACA & 33,333 KAR)** till 31 Mar
+- Submit a blog to Medium or Bihu
+- Remember to **include your Acala Mandala Address in the article to receive prizes**
+- Submit the article link to https://riot.im/app/#/room/#acala:matrix.org with keyword CANDY_BLOG
+
+## Ongoing Rewards
+
+### Coding
+
+#### ELIGIBILITY
+Anything built with or on top of Acala that inspires you and excites you. This could be bots, DApps, services, tooling…
+Please provide the following: 
+1. Clearly articulate the problem and solution
+2. Complete at least a proof-of-concept runnable code
+3. Provide appropriate documentation
+4. Put your Acala Mandala Address inside your code repo e.g. in README
+5. Submit your code to [Acala Riot Channel](https://riot.im/app/#/room/#acala:matrix.org) with keyword CANDY_CODE
+
+#### REWARD
+Each prize will be **at least 1,000 ACA and 60,000 KAR**, more can be awarded depends on coolness, significance, usefulness, quality, and other aspects the Acala Engineers may see fit.
+
+The total prize pool is capped at 40,000 ACA and 2,000,000 KAR, and Acala reserves the right to extend it further.
+
+#### PRIZE GIVING
+1. Please allow 2 weeks upon submission for review.
+2. Prize tokens will be dropped to the address provided inside the code repo submitted.
+3. **We may fund the project further where it seems fit** 🚀
+
+### Prizes for Runtime Bugs
+
+#### ELIGIBILITY
+Help identify bugs in Acala mainly for this repo https://github.com/AcalaNetwork/Acala.
+
+Generally, a bug that poses significant vulnerability or causing systemic defects would be eligible.
+1. Submit the bug to [Acala Riot Channel](https://riot.im/app/#/room/#acala:matrix.org) with keyword CANDY_RUNTIME_BUG
+2. In the bug report issue, provide as much information as you can, including a description of the bug, its potential impact, steps for reproducing it
+3. Also, include your Acala Mandala Address for prize giving
+
+#### REWARD
+Each prize will be **at least 300 ACA and 16,000 KAR**, more can be awarded depends on the bug severity level, and other aspects the Acala Engineers may see fit.
+
+The total prize pool is capped at 16,666 ACA and 833,333 KAR, and Acala reserves the right to extend it further.
+
+#### PRIZE GIVING
+1. Please allow 1 week upon submission for review.
+2. Prize tokens will be dropped to the address provided in bug submission.
+
+### Prizes for UI Bugs
+
+#### ELIGIBILITY
+Help identify bugs in Acala mainly for this repo https://github.com/AcalaNetwork/honzon-platform
+
+Generally, a bug that poses significant vulnerability or causing systemic defects would be eligible.
+1. Submit to the [Acala Riot Channel](https://riot.im/app/#/room/#acala:matrix.org) with keyword CANDY_UI_BUG
+2. In the bug-report issue include as much information as you can, including a description of the bug, its potential impact, steps for reproducing it
+3. Also, include your Acala Mandala Address for prize giving
+
+#### REWARD
+Each prize will be at least 66 ACA and 3,000 KAR, more can be awarded depends on the bug severity level, and other aspects the Acala Engineers may see fit.
+
+The total prize pool is capped at 2,000 ACA and 100,000 KAR, and Acala reserves the right to extend it further.
+
+#### PRIZE GIVING
+1. Please allow 1 week upon submission for review.
+2. Prize tokens will be dropped to the address provided in bug submission.
+3. Festival-goers and contributors, have fun, learn & break things, and behold & catch the candies 🎁
