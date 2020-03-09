@@ -2,7 +2,6 @@
 
 - [Prize Giving](#prize-giving)
     - [-Running a Node](#-running-a-node)
-        - [Mar-07-2020](#mar-07-2020)
     - [-Using Acala](#-using-acala)
     - [-Blogging Acala](#-blogging-acala)
     - [-Coding](#-coding)
@@ -24,12 +23,11 @@
 
 ## -Running a Node
 
-### Mar-07-2020
-Draw at block height `#79,513` with hash `0x17bcbe0cc97ffd7e019cbf034f3886d4b9bbdda408e33cc060ceeba239263b5b`
-Winners are:
-1. `5GHjYXd7nzTsGSkMDxf4EqjhCwnpq6SguJ59WraeYVtf8ddi`
-2. `5HYmh2R1iFuzmTFChezjTqGvioQKzCPWpqM85HYc3ZcCTTes`
-3. `5Fpv2bqceAVA4GyX5BVfeJDwLdvjQEkaBbowJ9zAEGUQSsQJ`
+| Date  | Lottery block height | Lottery block hash                                           | Prize winner                                                 |
+| ----- | -------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| 03.07 | \#79,513             | 0x17bcbe0cc97ffd7e019cbf034f3886d4b9bbdda408e33cc060ceeba239263b5b | 5GHjYXd7nzTsGSkMDxf4EqjhCwnpq6SguJ59WraeYVtf8ddi, 5HYmh2R1iFuzmTFChezjTqGvioQKzCPWpqM85HYc3ZcCTTes, 5Fpv2bqceAVA4GyX5BVfeJDwLdvjQEkaBbowJ9zAEGUQSsQJ |
+| 03.08 | \#101,539            | 0x369876238225193d50a980dabe92be53428ed64a7fd772836ebffa096b927f31 | 5Gec99F4Q86UBF1BekB6gVL9SHofLNMPkF2h1fxyTEtVKGf7, 5FRcBR5j4LDToJsYUqWBK4TBtMbrMZZ922M3NEFw3zMH1LeJ, 5CtTGP7D9Re7AdGbViCrDGb8NFXJo9r74AnJsCmsfUBFTyx3 |
+| 03.09 | \#123,764            | 0xc820c84884cfb6c6034906548ad2910b9f2b8feb27ffdaf1e2f3cf6ca547f1d6 | 5CAyvM4JtZQqjs1eFUG3LcDzs8fZiPtNHRtBc7kPYfxfVB6s, 5DA9yUXbMd6pwuZ5GyYTEMb6Um8XLVKUcaTsqqgwy7GVZCQ8, 5GNa8pNBVWtgxHdXWovcMe3W9VQJJsNi2WPwZED6q5CnsghH |
 
 ## -Using Acala
 
