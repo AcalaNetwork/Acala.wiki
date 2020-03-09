@@ -15,23 +15,14 @@
         - [Blog Acala](#blog-acala)
     - [Ongoing Rewards](#ongoing-rewards)
         - [Coding](#coding)
-            - [ELIGIBILITY](#eligibility)
-            - [REWARD](#reward)
-            - [PRIZE GIVING](#prize-giving)
         - [Prizes for Runtime Bugs](#prizes-for-runtime-bugs)
-            - [ELIGIBILITY](#eligibility)
-            - [REWARD](#reward)
-            - [PRIZE GIVING](#prize-giving)
         - [Prizes for UI Bugs](#prizes-for-ui-bugs)
-            - [ELIGIBILITY](#eligibility)
-            - [REWARD](#reward)
-            - [PRIZE GIVING](#prize-giving)
 
 <!-- /TOC -->
+
 # Prize Giving
 
 ## -Running a Node
-ddd
 
 ### Mar-07-2020
 Draw at block height `#79,513` with hash `0x17bcbe0cc97ffd7e019cbf034f3886d4b9bbdda408e33cc060ceeba239263b5b`
@@ -79,7 +70,7 @@ Use [https://apps.acala.network](https://apps.acala.network) or [https://console
 
 ### Coding
 
-#### ELIGIBILITY
+**ELIGIBILITY**
 Anything built with or on top of Acala that inspires you and excites you. This could be bots, DApps, services, tooling…
 Please provide the following: 
 1. Clearly articulate the problem and solution
@@ -88,19 +79,19 @@ Please provide the following:
 4. Put your Acala Mandala Address inside your code repo e.g. in README
 5. Submit your code to [Acala Riot Channel](https://riot.im/app/#/room/#acala:matrix.org) with keyword CANDY_CODE
 
-#### REWARD
+**REWARD**
 Each prize will be **at least 1,000 ACA and 60,000 KAR**, more can be awarded depends on coolness, significance, usefulness, quality, and other aspects the Acala Engineers may see fit.
 
 The total prize pool is capped at 40,000 ACA and 2,000,000 KAR, and Acala reserves the right to extend it further.
 
-#### PRIZE GIVING
+**PRIZE GIVING**
 1. Please allow 2 weeks upon submission for review.
 2. Prize tokens will be dropped to the address provided inside the code repo submitted.
 3. **We may fund the project further where it seems fit** 🚀
 
 ### Prizes for Runtime Bugs
 
-#### ELIGIBILITY
+**ELIGIBILITY**
 Help identify bugs in Acala mainly for this repo https://github.com/AcalaNetwork/Acala.
 
 Generally, a bug that poses significant vulnerability or causing systemic defects would be eligible.
@@ -108,18 +99,18 @@ Generally, a bug that poses significant vulnerability or causing systemic defect
 2. In the bug report issue, provide as much information as you can, including a description of the bug, its potential impact, steps for reproducing it
 3. Also, include your Acala Mandala Address for prize giving
 
-#### REWARD
+**REWARD**
 Each prize will be **at least 300 ACA and 16,000 KAR**, more can be awarded depends on the bug severity level, and other aspects the Acala Engineers may see fit.
 
 The total prize pool is capped at 16,666 ACA and 833,333 KAR, and Acala reserves the right to extend it further.
 
-#### PRIZE GIVING
+**PRIZE GIVING**
 1. Please allow 1 week upon submission for review.
 2. Prize tokens will be dropped to the address provided in bug submission.
 
 ### Prizes for UI Bugs
 
-#### ELIGIBILITY
+**ELIGIBILITY**
 Help identify bugs in Acala mainly for this repo https://github.com/AcalaNetwork/honzon-platform
 
 Generally, a bug that poses significant vulnerability or causing systemic defects would be eligible.
@@ -127,12 +118,12 @@ Generally, a bug that poses significant vulnerability or causing systemic defect
 2. In the bug-report issue include as much information as you can, including a description of the bug, its potential impact, steps for reproducing it
 3. Also, include your Acala Mandala Address for prize giving
 
-#### REWARD
+**REWARD**
 Each prize will be at least 66 ACA and 3,000 KAR, more can be awarded depends on the bug severity level, and other aspects the Acala Engineers may see fit.
 
 The total prize pool is capped at 2,000 ACA and 100,000 KAR, and Acala reserves the right to extend it further.
 
-#### PRIZE GIVING
+**PRIZE GIVING**
 1. Please allow 1 week upon submission for review.
 2. Prize tokens will be dropped to the address provided in bug submission.
 3. Festival-goers and contributors, have fun, learn & break things, and behold & catch the candies 🎁
