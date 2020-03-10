@@ -32,13 +32,46 @@
 
 ## -Using Acala
 
+Coming soon.
+
 ## -Blogging Acala
+
+
+| Medium link                                                  | Mandala address                                  | Results |
+| ------------------------------------------------------------ | ------------------------------------------------ | ------- |
+| https://medium.com/@x.zhang/acala-network-liquidize-your-staked-assets-for-defi-839c63ba8f32 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |         |
+| https://medium.com/@v.cryptor/acala-network-a-multi-collateral-and-cross-chain-capable-stable-coin-architecture-e0f0f8cbf156 | 5Fj8pQ1e7iDfrAvae9k6WhrZRqM4Lqd6Umvk8J9cg1BXcJL9 |         |
+
+
+
+| bihu.com link                       | Mandala address                                  | Results |
+| ----------------------------------- | ------------------------------------------------ | ------- |
+| https://bihu.com/article/1320663805 | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 |         |
+| https://bihu.com/article/1142130267 | 5FsEUyCnLhdv8jdT6X4rYB6WKi8VKazXahnSeh1ezhkTWUgz |         |
+| https://bihu.com/article/1641183755 | 5Gzcw4k6Wmjt3x5YgFDFigbzBfNjubtVNzStdNmJxmkwgmG5 |         |
+
+
 
 ## -Coding
 
 ## -Runtime Bugs
 
 ## -UI Bugs
+
+| Github issue                                              | Mandala address                                  | Judging results |
+| --------------------------------------------------------- | ------------------------------------------------ | --------------- |
+| https://github.com/AcalaNetwork/honzon-platform/issues/18 | 5FLcXWfs1hpRqbT4Rv5ACHkenqCGL5MPTDDeFtBFrogY3D9V |                 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/19 | 5FLcXWfs1hpRqbT4Rv5ACHkenqCGL5MPTDDeFtBFrogY3D9V |                 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/22 | 5GR5ZkscxFJHRroPDPG6TxZ28xGJBnsrYXJCR9nbmiuWWEDR |                 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/23 | 5GR5ZkscxFJHRroPDPG6TxZ28xGJBnsrYXJCR9nbmiuWWEDR |                 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/24 | 5GR5ZkscxFJHRroPDPG6TxZ28xGJBnsrYXJCR9nbmiuWWEDR |                 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/26 | 5G8jj92pf4yG9cQmQ6mbRUqBePMptB37b7GGBg8FMoDKL9Gv |                 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/30 | 5G8jj92pf4yG9cQmQ6mbRUqBePMptB37b7GGBg8FMoDKL9Gv |                 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/31 | 5G8jj92pf4yG9cQmQ6mbRUqBePMptB37b7GGBg8FMoDKL9Gv |                 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/32 | 5G8jj92pf4yG9cQmQ6mbRUqBePMptB37b7GGBg8FMoDKL9Gv |                 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/33 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |                 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/34 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |                 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/35 | 5G8jj92pf4yG9cQmQ6mbRUqBePMptB37b7GGBg8FMoDKL9Gv |                 |
 
 # Mandala Festival & Rewards
 To celebrate & reward supporters, we're hosting the Mandala Festival Prize Drops Party popper Giving out approx. 100,000 ACA & 5,000,000 KAR (Karura Canary Network token). See details [here](https://medium.com/acalanetwork/mandala-festival-prize-drops-3ae68df0dfa6).
