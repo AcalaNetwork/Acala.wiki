@@ -71,6 +71,7 @@
 | https://bihu.com/article/1320663805 | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 |         |
 | https://bihu.com/article/1142130267 | 5FsEUyCnLhdv8jdT6X4rYB6WKi8VKazXahnSeh1ezhkTWUgz |         |
 | https://bihu.com/article/1641183755 | 5Gzcw4k6Wmjt3x5YgFDFigbzBfNjubtVNzStdNmJxmkwgmG5 |         |
+| https://bihu.com/article/1237192450 | 5FyPtyPjFWAxceKutcJTLDi5vymn8jJCb5pRkqBYrd9LEEqF |         |
 
 
 
