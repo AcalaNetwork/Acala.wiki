@@ -66,6 +66,7 @@
 | https://medium.com/@x.zhang/acala-network-liquidize-your-staked-assets-for-defi-839c63ba8f32 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |         |
 | https://medium.com/@v.cryptor/acala-network-a-multi-collateral-and-cross-chain-capable-stable-coin-architecture-e0f0f8cbf156 | 5Fj8pQ1e7iDfrAvae9k6WhrZRqM4Lqd6Umvk8J9cg1BXcJL9 |         |
 | https://medium.com/@x.zhang/24-cities-world-wide-join-the-acala-mandala-candy-festival-today-3445432340c0 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |         |
+| https://medium.com/@dujason1215/acala-airdrop-tutorial-a9dd2a9a39f | 5DvszTc6FJAmyhE6v5ZJhchtGH1ZQ2KR7iZi7g2776EX2ZQ7 |         |
 
 
 
