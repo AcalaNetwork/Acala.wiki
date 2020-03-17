@@ -35,6 +35,7 @@
 | 03.14 | \#230,779           | 0x40bcfea935aacaae97150e03520bdaf3d454a3bd758f9cc8d23b59ec95c6c7e2 | 5EKsgSQKi6TGhmHVfVpC3n75G7LSXbAFp68xVmrcKx6V9WQK,  5CZzpzpKgXVnJUuKZ3S4EASzYV77sb7rAp7UU5Jgp1QgaSBu, 5CDA3teXpfFAqQDTebUXiZn47udHReALJapzcteBPPSHPFJf |
 | 03.15 | \#250,280           | 0xe877919042c5e8cb6731d13eeaeb734e3624e462f9d92030b2f7ca7d356496a9 | 5EKsgSQKi6TGhmHVfVpC3n75G7LSXbAFp68xVmrcKx6V9WQK, 5GCc7JDdXQ8QKnm8itDBd7hbKCKziS8eDrTTFeXmj6HhKTHk, 5HT4E3o4U8wrHs6m3DrzKvZvMtxy2ncDsq7zCSizPy8Lif8H |
 | 03.16 | \#267,800           | 0x85fdeb78e4b7e2e072fe7a2c9d4f42a87fc095cadeacd6e730fa656ebb5502a6 | 5ENZGGyRryWv2siiDtCJjoVfQ1kWyTAAdeJqdpd8UBwoQqwE, 5G3zwZ72e6rbJgx6cfmpKac3yBPsLM1hC173U6XNeMexqMhS, 5DA9yUXbMd6pwuZ5GyYTEMb6Um8XLVKUcaTsqqgwy7GVZCQ8 |
+| 03.17 | \#289,398           | 0xb71ad6d29da5ebb99778e5cd98cc1581509b1fbea4eff8a46f25dffe8e79b6b1 | 5CFfibmK6AhCLXfGtL5qCfvkJohb8nCqPiwAw68GMbmdUKVJ, 5CZzpzpKgXVnJUuKZ3S4EASzYV77sb7rAp7UU5Jgp1QgaSBu, 5FjXFxPrEyLwXBVYC12CXufXgWQzddnpsArg8P8fJi7KwsFq |
 
 ## -Using Acala
 
@@ -68,6 +69,7 @@
 | https://medium.com/@v.cryptor/acala-network-a-multi-collateral-and-cross-chain-capable-stable-coin-architecture-e0f0f8cbf156 | 5Fj8pQ1e7iDfrAvae9k6WhrZRqM4Lqd6Umvk8J9cg1BXcJL9 |         |
 | https://medium.com/@x.zhang/24-cities-world-wide-join-the-acala-mandala-candy-festival-today-3445432340c0 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |         |
 | https://medium.com/@dujason1215/acala-airdrop-tutorial-a9dd2a9a39f | 5DvszTc6FJAmyhE6v5ZJhchtGH1ZQ2KR7iZi7g2776EX2ZQ7 |         |
+| https://medium.com/@gafaruzb70/acala-network-fbc2e335c50 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK |        |
 
 
 
