@@ -112,6 +112,7 @@
 | https://github.com/AcalaNetwork/honzon-platform/issues/39 | 5F52pY196ZVifs3xGvBK5RTFuWMLsxNPrTfTTfk7NHC4YrS7 | reward |
 | https://github.com/AcalaNetwork/honzon-platform/issues/40 | 5F52pY196ZVifs3xGvBK5RTFuWMLsxNPrTfTTfk7NHC4YrS7 | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/41 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/42 | 5ERd1oVWtXy1N9hW2SxHutdsMPDvUkCFvLtMaHYbPXzFrdSn | |
 
 # Mandala Festival & Rewards
 To celebrate & reward supporters, we're hosting the Mandala Festival Prize Drops Party popper Giving out approx. 100,000 ACA & 5,000,000 KAR (Karura Canary Network token). See details [here](https://medium.com/acalanetwork/mandala-festival-prize-drops-3ae68df0dfa6).
