@@ -73,6 +73,7 @@
 | https://medium.com/@gafaruzb70/acala-network-fbc2e335c50 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK |        |
 | https://medium.com/@qash0430/cross-chain-stablecoin-platform-based-on-substrate-acala-5697bc34d24 | 5DSKU5oM1FcCjvRVKpF6rGPpvnZaMk6HmP9tZjSiJwakGhzn |         |
 | https://medium.com/@jgm5676/acala-the-forerunner-of-defi-55d35b308867 | 5EJR3vqBw8y2X4TNhqGHi7NzYM5H9DcyfdJM5XjrnH2CC6jt |         |
+| https://medium.com/@x.zhang/need-for-new-defi-infrastructure-why-acala-2f7cb4e6d27b | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |         |
 
 
 
