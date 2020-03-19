@@ -45,7 +45,7 @@
 | Date                   | Winners                                                      |
 | ---------------------- | ------------------------------------------------------------ |
 | First week (2020.3.12) | 5HKxAQ4z51No5R5r4UYVsbWRfnc6YVo568tVtfnNCNonB8vo, 5CAyvM4JtZQqjs1eFUG3LcDzs8fZiPtNHRtBc7kPYfxfVB6s, 5CoMtmPFgJRdf7mShziKeRq1gJoRyJVex9b83GHq3yH3C8Tk, 5ChezpQKCGTtuwtDheos7jYibyGba7dWY6T8o4CZQEtmyp8Z, 5HEVq9jDSp6Y9N4rs2YFchNs8SDtvAtpDEBTuybiJF96kpXb,  5DA9yUXbMd6pwuZ5GyYTEMb6Um8XLVKUcaTsqqgwy7GVZCQ8, 5GZSvT7Fda3wfZ5qx2kdSP526h3ddfn6BnL4jVyqD8NPN1zL, 5HmbZEZ6QFTBB5hXaYDi2Qx9Yq4vscLGqa1B2AD3McCNNQ98, 5GNa8pNBVWtgxHdXWovcMe3W9VQJJsNi2WPwZED6q5CnsghH, 5H4Em4gYZe5g6Gzdsf38PWSuDSyU69neG2DhR45YQivTWZ3e |
-| Second week            | -                                                            |
+| Second week (2020.3.19)| 5FNmkE5pVgNYD8bhQQHYdTsDTcjQfLcjvJDwpKtLu3VXzfdA, 5CAyvM4JtZQqjs1eFUG3LcDzs8fZiPtNHRtBc7kPYfxfVB6s, 5CoMtmPFgJRdf7mShziKeRq1gJoRyJVex9b83GHq3yH3C8Tk, 5FsEUyCnLhdv8jdT6X4rYB6WKi8VKazXahnSeh1ezhkTWUgz, 5CqduWFn7pKiGTvrYPe4BQCp3G5Egv6cqo7RtoVshZLFFdMy, 5H4Em4gYZe5g6Gzdsf38PWSuDSyU69neG2DhR45YQivTWZ3e, 5DA9yUXbMd6pwuZ5GyYTEMb6Um8XLVKUcaTsqqgwy7GVZCQ8, 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK, 5GZSvT7Fda3wfZ5qx2kdSP526h3ddfn6BnL4jVyqD8NPN1zL, 5CtTGP7D9Re7AdGbViCrDGb8NFXJo9r74AnJsCmsfUBFTyx3 |
 | Third week             | -                                                            |
 
 
