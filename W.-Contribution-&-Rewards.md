@@ -78,6 +78,7 @@
 | https://medium.com/@jgm5676/acala-the-forerunner-of-defi-55d35b308867 | 5EJR3vqBw8y2X4TNhqGHi7NzYM5H9DcyfdJM5XjrnH2CC6jt |         |
 | https://medium.com/@x.zhang/need-for-new-defi-infrastructure-why-acala-2f7cb4e6d27b | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |         |
 | https://medium.com/@liquid19922/acala-consortium-the-first-global-decentralized-financial-ecological-alliance-8e414ded220e | 5D7eU4gL7GYQy1GhiwfLBUkXWogVnuaqag86SBXgvwxZQSxn |         |
+| https://medium.com/@Jackie007/how-will-acala-reshape-the-defi-ecosystem-in-the-future-59da733746ef | 5EU2iHgcRyDxrWPg63eYHu4qQUVztEsu5Gj4mQYNsVuADkhJ |         |
 
 
 
@@ -88,6 +89,7 @@
 | https://bihu.com/article/1641183755 | 5Gzcw4k6Wmjt3x5YgFDFigbzBfNjubtVNzStdNmJxmkwgmG5 |         |
 | https://bihu.com/article/1237192450 | 5FyPtyPjFWAxceKutcJTLDi5vymn8jJCb5pRkqBYrd9LEEqF |         |
 | https://bihu.com/article/1074339537 | 5CqLTf8v2VpSnsCNjaRK78j6CRarcpQ8ZFD37XfSoCZZv1gY |         |
+| https://bihu.com/article/1763139738 | 5FRgjqWr4c7gXpoCvFRg7Ms9yz4BY2AevT2X1VfTCNTWLEEw |         |
 
 
 
@@ -121,6 +123,13 @@
 | https://github.com/AcalaNetwork/honzon-platform/issues/40 | 5F52pY196ZVifs3xGvBK5RTFuWMLsxNPrTfTTfk7NHC4YrS7 | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/41 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/42 | 5ERd1oVWtXy1N9hW2SxHutdsMPDvUkCFvLtMaHYbPXzFrdSn | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/44 | 5HiYHwLSQme1Tmy3VAJYtkCiCSzPhrhfdnKDzvqZtpP6Npna | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/45 | 5HiYHwLSQme1Tmy3VAJYtkCiCSzPhrhfdnKDzvqZtpP6Npna | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/46 | 5HiYHwLSQme1Tmy3VAJYtkCiCSzPhrhfdnKDzvqZtpP6Npna | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/47 | 5HiYHwLSQme1Tmy3VAJYtkCiCSzPhrhfdnKDzvqZtpP6Npna | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/48 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/49 | 5GBM5hNhzHerACkb5aFvK1X4T4CMmBSAVxSGmtsLFp7iPtky | |
+
 
 # Mandala Festival & Rewards
 To celebrate & reward supporters, we're hosting the Mandala Festival Prize Drops Party popper Giving out approx. 100,000 ACA & 5,000,000 KAR (Karura Canary Network token). See details [here](https://medium.com/acalanetwork/mandala-festival-prize-drops-3ae68df0dfa6).
