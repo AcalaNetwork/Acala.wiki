@@ -2,6 +2,22 @@
 
 # Module Overview
 
+<!-- TOC -->
+
+- [Module Overview](#module-overview)
+  - [accounts](#accounts)
+  - [airdrop](#airdrop)
+  - [auction_manager](#auction_manager)
+  - [cdp_engine](#cdp_engine)
+  - [cdp_treasury](#cdp_treasury)
+  - [dex](#dex)
+  - [emergency_shutdown](#emergency_shutdown)
+  - [honzon](#honzon)
+  - [loans](#loans)
+  - [primitives](#primitives)
+
+<!-- /TOC -->
+
 ## [accounts](https://github.com/AcalaNetwork/Acala/blob/master/modules/accounts)
 Acala Network is a multi-token network. The native network token aka ACA is managed by the `balances` pallet. All other tokens are managed by [`tokens` module](https://github.com/laminar-protocol/open-runtime-module-library/tree/master/tokens). The [`currency` module](https://github.com/laminar-protocol/open-runtime-module-library/tree/master/currencies) realizes the multi-token support by combining the two. 
 
@@ -55,9 +71,7 @@ During auctions, once there's an accepted bid, the amount of surplus, debit or c
 `honzon` is the main interaction point for stablecoin users. It provides the following public functions:
 
 `adjust_loan` - use this to open or update an aUSD loan position.
-`transfer_loan_from` - use this to transfer the entire balance of a given aUSD loan from one account to another account. 
-`authorize` - [TODO]
-`unauthorize` - [TODO]
+`transfer_loan_from` - use this to transfer the entire balance of a given aUSD loan from one account to another account. The account needs to be `authorized` first.
 `liquidate_cdp` - this is kinda depreciated as an offchain worker is implemented in `cdp_engine` to handle this automatically.
 `settle_cdp` - this is kinda depreciated as an offchain worker is implemented in `cdp_engine` to handle this automatically.
 
