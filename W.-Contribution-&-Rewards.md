@@ -133,6 +133,10 @@
 | https://github.com/AcalaNetwork/honzon-platform/issues/49 | 5GBM5hNhzHerACkb5aFvK1X4T4CMmBSAVxSGmtsLFp7iPtky | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/51 | 5GWj7uVdbEhTad1SwTyqaD2W7h1jX3fMSaWweHR3M3KHj9Qs | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/52 | 5HiYHwLSQme1Tmy3VAJYtkCiCSzPhrhfdnKDzvqZtpP6Npna | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/53 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |
+|
+| https://github.com/AcalaNetwork/honzon-platform/issues/54 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |
+|
 
 
 # Mandala Festival & Rewards
