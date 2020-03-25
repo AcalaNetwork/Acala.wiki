@@ -85,6 +85,7 @@
 | https://medium.com/@liquid19922/acala-consortium-the-first-global-decentralized-financial-ecological-alliance-8e414ded220e | 5D7eU4gL7GYQy1GhiwfLBUkXWogVnuaqag86SBXgvwxZQSxn |         |
 | https://medium.com/@Jackie007/how-will-acala-reshape-the-defi-ecosystem-in-the-future-59da733746ef | 5EU2iHgcRyDxrWPg63eYHu4qQUVztEsu5Gj4mQYNsVuADkhJ |         |
 | https://medium.com/@kira1996/the-last-three-days-of-polkadots-ecological-high-quality-airdrop-event-come-and-win-acala-1b49656bbaf7 | 5GgQbgzvpPJvpVQMi96Dj8ZP7EnEZZDoJJma9XTcuge8yxs8 |        |
+| https://medium.com/@lapinandr6/acala-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B5-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE-%D0%B2-%D0%BC%D0%B8%D1%80%D0%B5-defi-5e72720ea4f9 | 5HEn1YtswEWpqpC9E2E21nCtUqgdJLQ1UfErVombGfHnKaGq |       |
 
 
 
