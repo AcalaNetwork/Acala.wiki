@@ -130,16 +130,15 @@
 | https://github.com/AcalaNetwork/honzon-platform/issues/40 | 5F52pY196ZVifs3xGvBK5RTFuWMLsxNPrTfTTfk7NHC4YrS7 | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/41 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/42 | 5ERd1oVWtXy1N9hW2SxHutdsMPDvUkCFvLtMaHYbPXzFrdSn | |
-| https://github.com/AcalaNetwork/honzon-platform/issues/44 | 5HiYHwLSQme1Tmy3VAJYtkCiCSzPhrhfdnKDzvqZtpP6Npna | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/44 | 5HiYHwLSQme1Tmy3VAJYtkCiCSzPhrhfdnKDzvqZtpP6Npna | reward |
 | https://github.com/AcalaNetwork/honzon-platform/issues/45 | 5HiYHwLSQme1Tmy3VAJYtkCiCSzPhrhfdnKDzvqZtpP6Npna | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/46 | 5HiYHwLSQme1Tmy3VAJYtkCiCSzPhrhfdnKDzvqZtpP6Npna | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/47 | 5HiYHwLSQme1Tmy3VAJYtkCiCSzPhrhfdnKDzvqZtpP6Npna | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/48 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK | |
-| https://github.com/AcalaNetwork/honzon-platform/issues/49 | 5GBM5hNhzHerACkb5aFvK1X4T4CMmBSAVxSGmtsLFp7iPtky | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/49 | 5GBM5hNhzHerACkb5aFvK1X4T4CMmBSAVxSGmtsLFp7iPtky | reward |
 | https://github.com/AcalaNetwork/honzon-platform/issues/51 | 5GWj7uVdbEhTad1SwTyqaD2W7h1jX3fMSaWweHR3M3KHj9Qs | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/52 | 5HiYHwLSQme1Tmy3VAJYtkCiCSzPhrhfdnKDzvqZtpP6Npna | |
-| https://github.com/AcalaNetwork/honzon-platform/issues/53 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |
-|
+| https://github.com/AcalaNetwork/honzon-platform/issues/53 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X | reward |
 | https://github.com/AcalaNetwork/honzon-platform/issues/54 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |
 |
 
