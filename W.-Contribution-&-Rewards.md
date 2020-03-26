@@ -45,6 +45,7 @@
 | 03.24 | \#435,268          | 0xc331867062eca546bd62229aff67bfd35b831fb6825e1616fe37f8a2d805a480 | 5DyEcs3fV2pmcTQVshC3Gr5WyA9f5xSMxirvzrgr7muoVG7M, 5CHrvcSjs21YwECGVoi8pEGn6v72CRBWP6PpUqUsJ366MqA3, 5GMvp5okVesv3JHxNA21SeFbXtMMtwy6EmPvtN5HpHLUuRCy |
 | 03.25 | \#456,668          | 0xad3257157d142fe1aa67aa3922ce06876fc095e1f47942c1f5fb92243080c392 | 5FbfExGfDFk3uVWsaidShjAMeY2r4P68PMbTz781mjFsvDRy, 5ESBGD6qa8xDE9z318wTg6vSCbTht1PAvzy29zB2eHyNH6Zu,
 5G6pKktDYWMqEkGJhspUGeKLp8JugubEv9Jfbs6CMkJ5Ev47 |
+| 03.26 | \#478,671          | 0x6b514841e8bd765f38d751c88b61148bec684a49c56a54daa64a79379c861172 | 5DyEcs3fV2pmcTQVshC3Gr5WyA9f5xSMxirvzrgr7muoVG7M, 5HQFXgz67bre8PdfcNVJywWX3rNo7R1do9HfB3g6edDffR46, 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |
 
 ## -Using Acala
 
@@ -86,6 +87,7 @@
 | https://medium.com/@Jackie007/how-will-acala-reshape-the-defi-ecosystem-in-the-future-59da733746ef | 5EU2iHgcRyDxrWPg63eYHu4qQUVztEsu5Gj4mQYNsVuADkhJ |         |
 | https://medium.com/@kira1996/the-last-three-days-of-polkadots-ecological-high-quality-airdrop-event-come-and-win-acala-1b49656bbaf7 | 5GgQbgzvpPJvpVQMi96Dj8ZP7EnEZZDoJJma9XTcuge8yxs8 |        |
 | https://medium.com/@lapinandr6/acala-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B5-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE-%D0%B2-%D0%BC%D0%B8%D1%80%D0%B5-defi-5e72720ea4f9 | 5HEn1YtswEWpqpC9E2E21nCtUqgdJLQ1UfErVombGfHnKaGq |       |
+| https://link.medium.com/6OOcykqN84 | 5ELbRUyqUbiDei3F7kAwofGGaQx1NQEaQnVN1qL11uyZUCfh |        |
 
 
 
@@ -98,6 +100,8 @@
 | https://bihu.com/article/1074339537 | 5CqLTf8v2VpSnsCNjaRK78j6CRarcpQ8ZFD37XfSoCZZv1gY |         |
 | https://bihu.com/article/1763139738 | 5FRgjqWr4c7gXpoCvFRg7Ms9yz4BY2AevT2X1VfTCNTWLEEw |         |
 | https://bihu.com/article/1154798571 | 5GRbkRH3hi1vbuNd7s3eW9u2YRfhMtDJVVCe3a8M1jvhBuvZ |         |
+| https://bihu.com/article/1444069078 | 5CLqztk7F4XcHGqPKRTB6TTPPnS4HpCowoTPfgY6x6bBZtNT |         |
+| https://bihu.com/article/1898324332 | 5EKsgSQKi6TGhmHVfVpC3n75G7LSXbAFp68xVmrcKx6V9WQK |         |
 
 
 
