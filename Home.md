@@ -178,7 +178,7 @@ To liquidate a CDP backed with a high valuation of collateral that associated wi
 ### 2.4.3. Adding New CDP Collateral Asset Type
 ACA Token holders may vote to add a new type of crypto asset as collateral to generate CDPs and set its risk parameters and liquidation auction parameters.
 
-### 2.4.4. Removing Existing CDP Collateral Asset Type**
+### 2.4.4. Removing Existing CDP Collateral Asset Type
 ACA Token holders may vote to remove an existing type of crypto asset to be accepted as collateral to generate future CDPs, e.g. considering such assets becoming too risky.
 
 ### 2.4.5. Adjusting Oracles
