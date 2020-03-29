@@ -53,7 +53,7 @@ Generally all three types of auctions follow similar formats except `debt auctio
 - Automated liquidation: the `Offchain Worker` would iterate through all loans and liquidate those that are `unsafe`, that is current collateral ratio is below the `liquidation ratio`. It will firstly obtain aUSD directly from the DeX given acceptable slippage, otherwise it will create collateral auction to pay back outstanding debt remain. 
 - Collateral settlement: during emergency shutdown, settle all loans by collecting collaterals into `cdp_treasury` and clear debt balance.
 
-## cdp_treasury
+## [cdp_treasury](https://github.com/AcalaNetwork/Acala/tree/master/modules/cdp_treasury)
 `cdp_treasury` manages system global `DebitPool` and `SurplusPool`, and surplus, debit and collateral auction parameters. 
 
 During auctions, once there's an accepted bid, the amount of surplus, debit or collateral will be transferred to the `cdp_treasury`. If there's a new accepted bid, then it will be refunded to the original account. This ensure security of required funds to the system. 
