@@ -89,6 +89,7 @@
 | https://medium.com/@lapinandr6/acala-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B5-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE-%D0%B2-%D0%BC%D0%B8%D1%80%D0%B5-defi-5e72720ea4f9 | 5HEn1YtswEWpqpC9E2E21nCtUqgdJLQ1UfErVombGfHnKaGq |       |
 | https://link.medium.com/6OOcykqN84 | 5ELbRUyqUbiDei3F7kAwofGGaQx1NQEaQnVN1qL11uyZUCfh |        |
 | https://medium.com/@Jackson1992/defi-communitys-new-solution-to-the-crisis-acala-951c6db55a0b | 5HKSjHopywfVCnVi4id3mD8rmPBmkx4YSnY6mrHURzRtB3jw |         |
+| https://medium.com/@willianm/acala-received-investment-from-several-well-known-institutions-around-the-world-b96c47d8f52e | 5FKwpUEGHMVG3N58vCgkNF99JhHFGrji71CU8nHf1XRoa72L |        |
 
 
 
