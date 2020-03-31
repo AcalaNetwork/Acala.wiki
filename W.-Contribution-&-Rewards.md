@@ -75,36 +75,36 @@
 
 | Medium link                                                  | Mandala address                                  | Results |
 | ------------------------------------------------------------ | ------------------------------------------------ | ------- |
-| https://medium.com/@x.zhang/acala-network-liquidize-your-staked-assets-for-defi-839c63ba8f32 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |         |
-| https://medium.com/@v.cryptor/acala-network-a-multi-collateral-and-cross-chain-capable-stable-coin-architecture-e0f0f8cbf156 | 5Fj8pQ1e7iDfrAvae9k6WhrZRqM4Lqd6Umvk8J9cg1BXcJL9 |         |
-| https://medium.com/@x.zhang/24-cities-world-wide-join-the-acala-mandala-candy-festival-today-3445432340c0 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |         |
-| https://medium.com/@dujason1215/acala-airdrop-tutorial-a9dd2a9a39f | 5DvszTc6FJAmyhE6v5ZJhchtGH1ZQ2KR7iZi7g2776EX2ZQ7 |         |
-| https://medium.com/@gafaruzb70/acala-network-fbc2e335c50 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK |        |
-| https://medium.com/@qash0430/cross-chain-stablecoin-platform-based-on-substrate-acala-5697bc34d24 | 5DSKU5oM1FcCjvRVKpF6rGPpvnZaMk6HmP9tZjSiJwakGhzn |         |
-| https://medium.com/@jgm5676/acala-the-forerunner-of-defi-55d35b308867 | 5EJR3vqBw8y2X4TNhqGHi7NzYM5H9DcyfdJM5XjrnH2CC6jt |         |
-| https://medium.com/@x.zhang/need-for-new-defi-infrastructure-why-acala-2f7cb4e6d27b | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |         |
-| https://medium.com/@liquid19922/acala-consortium-the-first-global-decentralized-financial-ecological-alliance-8e414ded220e | 5D7eU4gL7GYQy1GhiwfLBUkXWogVnuaqag86SBXgvwxZQSxn |         |
-| https://medium.com/@Jackie007/how-will-acala-reshape-the-defi-ecosystem-in-the-future-59da733746ef | 5EU2iHgcRyDxrWPg63eYHu4qQUVztEsu5Gj4mQYNsVuADkhJ |         |
-| https://medium.com/@kira1996/the-last-three-days-of-polkadots-ecological-high-quality-airdrop-event-come-and-win-acala-1b49656bbaf7 | 5GgQbgzvpPJvpVQMi96Dj8ZP7EnEZZDoJJma9XTcuge8yxs8 |        |
-| https://medium.com/@lapinandr6/acala-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B5-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE-%D0%B2-%D0%BC%D0%B8%D1%80%D0%B5-defi-5e72720ea4f9 | 5HEn1YtswEWpqpC9E2E21nCtUqgdJLQ1UfErVombGfHnKaGq |       |
-| https://link.medium.com/6OOcykqN84 | 5ELbRUyqUbiDei3F7kAwofGGaQx1NQEaQnVN1qL11uyZUCfh |        |
-| https://medium.com/@Jackson1992/defi-communitys-new-solution-to-the-crisis-acala-951c6db55a0b | 5HKSjHopywfVCnVi4id3mD8rmPBmkx4YSnY6mrHURzRtB3jw |         |
-| https://medium.com/@willianm/acala-received-investment-from-several-well-known-institutions-around-the-world-b96c47d8f52e | 5FKwpUEGHMVG3N58vCgkNF99JhHFGrji71CU8nHf1XRoa72L |        |
+| https://medium.com/@x.zhang/acala-network-liquidize-your-staked-assets-for-defi-839c63ba8f32 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |     reward, claps: 456    |
+| https://medium.com/@v.cryptor/acala-network-a-multi-collateral-and-cross-chain-capable-stable-coin-architecture-e0f0f8cbf156 | 5Fj8pQ1e7iDfrAvae9k6WhrZRqM4Lqd6Umvk8J9cg1BXcJL9 |     reward, claps: 427    |
+| https://medium.com/@x.zhang/24-cities-world-wide-join-the-acala-mandala-candy-festival-today-3445432340c0 | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |     reward, claps: 450    |
+| https://medium.com/@dujason1215/acala-airdrop-tutorial-a9dd2a9a39f | 5DvszTc6FJAmyhE6v5ZJhchtGH1ZQ2KR7iZi7g2776EX2ZQ7 |     reward, claps: 378    |
+| https://medium.com/@gafaruzb70/acala-network-fbc2e335c50 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK |        encourage:333 ACA  + 16,666 KAR, claps: 256 |
+| https://medium.com/@qash0430/cross-chain-stablecoin-platform-based-on-substrate-acala-5697bc34d24 | 5DSKU5oM1FcCjvRVKpF6rGPpvnZaMk6HmP9tZjSiJwakGhzn |     reward, claps: 369    |
+| https://medium.com/@jgm5676/acala-the-forerunner-of-defi-55d35b308867 | 5EJR3vqBw8y2X4TNhqGHi7NzYM5H9DcyfdJM5XjrnH2CC6jt |     reward, claps: 376    |
+| https://medium.com/@x.zhang/need-for-new-defi-infrastructure-why-acala-2f7cb4e6d27b | 5FHCaBgXVmj4iStBArBgPKubNJGRZCjja1j1SfdaKMu5KA2X |     reward, claps: 419    |
+| https://medium.com/@liquid19922/acala-consortium-the-first-global-decentralized-financial-ecological-alliance-8e414ded220e | 5D7eU4gL7GYQy1GhiwfLBUkXWogVnuaqag86SBXgvwxZQSxn |     reward, claps: 373    |
+| https://medium.com/@Jackie007/how-will-acala-reshape-the-defi-ecosystem-in-the-future-59da733746ef | 5EU2iHgcRyDxrWPg63eYHu4qQUVztEsu5Gj4mQYNsVuADkhJ |     reward, claps: 385    |
+| https://medium.com/@kira1996/the-last-three-days-of-polkadots-ecological-high-quality-airdrop-event-come-and-win-acala-1b49656bbaf7 | 5GgQbgzvpPJvpVQMi96Dj8ZP7EnEZZDoJJma9XTcuge8yxs8 |    encourage:333 ACA  + 16,666 KAR, claps: 366   |
+| https://medium.com/@lapinandr6/acala-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B5-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE-%D0%B2-%D0%BC%D0%B8%D1%80%D0%B5-defi-5e72720ea4f9 | 5HEn1YtswEWpqpC9E2E21nCtUqgdJLQ1UfErVombGfHnKaGq |   encourage:333 ACA  + 16,666 KAR, claps: 222    |
+| https://link.medium.com/6OOcykqN84 | 5ELbRUyqUbiDei3F7kAwofGGaQx1NQEaQnVN1qL11uyZUCfh |    encourage:333 ACA  + 16,666 KAR, claps: 287    |
+| https://medium.com/@Jackson1992/defi-communitys-new-solution-to-the-crisis-acala-951c6db55a0b | 5HKSjHopywfVCnVi4id3mD8rmPBmkx4YSnY6mrHURzRtB3jw |      reward, claps: 371   |
+| https://medium.com/@willianm/acala-received-investment-from-several-well-known-institutions-around-the-world-b96c47d8f52e | 5FKwpUEGHMVG3N58vCgkNF99JhHFGrji71CU8nHf1XRoa72L |   encourage:333 ACA  + 16,666 KAR, claps: 351     |
 
 
 
 | bihu.com link                       | Mandala address                                  | Results |
 | ----------------------------------- | ------------------------------------------------ | ------- |
-| https://bihu.com/article/1320663805 | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 |         |
-| https://bihu.com/article/1142130267 | 5FsEUyCnLhdv8jdT6X4rYB6WKi8VKazXahnSeh1ezhkTWUgz |         |
-| https://bihu.com/article/1641183755 | 5Gzcw4k6Wmjt3x5YgFDFigbzBfNjubtVNzStdNmJxmkwgmG5 |         |
-| https://bihu.com/article/1237192450 | 5FyPtyPjFWAxceKutcJTLDi5vymn8jJCb5pRkqBYrd9LEEqF |         |
-| https://bihu.com/article/1074339537 | 5CqLTf8v2VpSnsCNjaRK78j6CRarcpQ8ZFD37XfSoCZZv1gY |         |
-| https://bihu.com/article/1763139738 | 5FRgjqWr4c7gXpoCvFRg7Ms9yz4BY2AevT2X1VfTCNTWLEEw |         |
-| https://bihu.com/article/1154798571 | 5GRbkRH3hi1vbuNd7s3eW9u2YRfhMtDJVVCe3a8M1jvhBuvZ |         |
-| https://bihu.com/article/1444069078 | 5CLqztk7F4XcHGqPKRTB6TTPPnS4HpCowoTPfgY6x6bBZtNT |         |
-| https://bihu.com/article/1898324332 | 5EKsgSQKi6TGhmHVfVpC3n75G7LSXbAFp68xVmrcKx6V9WQK |         |
-| https://bihu.com/article/1613514055 | 5HEfj4Tbk8xNtSPoF1Qg1DocZmTZ3BZedF8ucJhm6GavgrmW |         |
+| https://bihu.com/article/1320663805 | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 |     reward    |
+| https://bihu.com/article/1142130267 | 5FsEUyCnLhdv8jdT6X4rYB6WKi8VKazXahnSeh1ezhkTWUgz |     reward    |
+| https://bihu.com/article/1641183755 | 5Gzcw4k6Wmjt3x5YgFDFigbzBfNjubtVNzStdNmJxmkwgmG5 |     reward    |
+| https://bihu.com/article/1237192450 | 5FyPtyPjFWAxceKutcJTLDi5vymn8jJCb5pRkqBYrd9LEEqF |     reward    |
+| https://bihu.com/article/1074339537 | 5CqLTf8v2VpSnsCNjaRK78j6CRarcpQ8ZFD37XfSoCZZv1gY |     reward    |
+| https://bihu.com/article/1763139738 | 5FRgjqWr4c7gXpoCvFRg7Ms9yz4BY2AevT2X1VfTCNTWLEEw |     reward    |
+| https://bihu.com/article/1154798571 | 5GRbkRH3hi1vbuNd7s3eW9u2YRfhMtDJVVCe3a8M1jvhBuvZ |     reward    |
+| https://bihu.com/article/1444069078 | 5CLqztk7F4XcHGqPKRTB6TTPPnS4HpCowoTPfgY6x6bBZtNT |     reward    |
+| https://bihu.com/article/1898324332 | 5EKsgSQKi6TGhmHVfVpC3n75G7LSXbAFp68xVmrcKx6V9WQK |     reward    |
+| https://bihu.com/article/1613514055 | 5HEfj4Tbk8xNtSPoF1Qg1DocZmTZ3BZedF8ucJhm6GavgrmW |     reward    |
 
 
 
