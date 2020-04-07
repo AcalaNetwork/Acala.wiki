@@ -35,7 +35,7 @@ See an introduction of the Acala Foundation, the vision of the project, and a hi
     - [3.3 Redeeming](#33-redeeming)
     - [3.4 Tokenized Staked DOT: L-DOT](#34-tokenized-staked-dot-l-dot)
     - [3.5 Staking Strategy](#35-staking-strategy)
-    - [3.5 Governance](#35-governance)
+    - [3.6 Governance](#36-governance)
 - [4. Initial Parachain Offering (IPO)](#4-initial-parachain-offering-ipo)
 - [5. Summary](#5-summary)
 - [Reference](#reference)
@@ -299,7 +299,7 @@ The staking strategy would be devised with but not limited to the following comp
 
 There will be an economic whitepaper detailing further the algorithms, calculations and staking strategies.
 
-### 3.5 Governance
+### 3.6 Governance
 The overall Acala network is governed by the General Council and specialized councils. Specialized councils would govern specific domains of the network e.g. the Financial Council would govern the financial and risk management of the network, and the Homa Council would govern the Homa protocol. 
 
 In order to make any changes to the Homa Protocol, the idea is to compose active L-DOT and ACA holders, via the General Council and the Homa council together to administrate a Homa protocol-specific upgrade decision. A change proposal can be raised by the council or the public (L-DOT or ACA) holder, but the decision to approve or against it is made collectively. There is a pathway to decentralization from elected council referenda to public referenda.
