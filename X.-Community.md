@@ -4,6 +4,8 @@
 
 [Medium](https://medium.com/acalanetwork)
 
+[Discourse Forum](https://acala.discourse.group/)
+
 [General Enquiry Email](mailto:hello@acala.network)
 
 Issue can be raised directly in respective [Github](https://github.com/AcalaNetwork) repo or via Riot channel
