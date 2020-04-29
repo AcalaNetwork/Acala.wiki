@@ -19,6 +19,15 @@
 | WithdrawLiquidity | 1. `AccountId` : who withdraw liquidity from pool</br> 2. `CurrencyId` : specific liquidity pool of **other token** / aUSD pair</br> 3. `Balance` : other token amount withdrew </br> 4. `Balance` : aUSD amount withdrew</br> 5. `Share` : decreased share amount</br> | withdraw liquidity from specific pool | Dex |
 | Swap | 1. `AccountId` : exchanger</br> 2. `CurrencyId` : the token type which exchanger sold to DEX </br> 3. `Balance` : amount of sold token </br> 4. `CurrencyId` : the token type which exchanger bought from DEX</br> 5. `Balance` : amount of bought token</br> | swap token to another token with DEX | Dex |
 
+### Homa Related
+
+| Event | Parameters | Description | Module |
+| --- | --- | --- | --- |
+| BondAndMint | 1. `AccountId` : caller</br> 2. `Balance ` : DOT amount to bond by homa protocol </br> 3. `Balance` : issued LDOT amount to caller</br> | lock DOT to Homa protocal and issue liquid DOT  | StakingPool |
+| RedeemByUnbond | 1. `AccountId` : caller</br> 2. `Balance ` : amount of LDOT to redeem</br> | redeem DOT by normal unbonding | StakingPool |
+| RedeemByFreeUnbonded | 1. `AccountId` : caller</br> 2. `Balance ` : fee in LDOT</br> 3. `Balance ` : LDOT amount to redeem</br> 4. `Balance ` : redeemed DOT amount</br> | redeem DOT directly with Homa free pool  | StakingPool |
+| RedeemByClaimUnbonding | 1. `AccountId` : caller</br> 2. `EraIndex`: target era index to claim redeption</br> 3. `Balance ` : fee in LDOT</br> 4. `Balance ` : LDOT amount to redeem</br> 5. `Balance ` : redeemed DOT amount</br> | redeem DOT by claiming unbonding | StakingPool |
+
 ### CDP Related
 
 | Event | Parameters | Description | Module |
