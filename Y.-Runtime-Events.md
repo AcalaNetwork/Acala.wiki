@@ -26,10 +26,10 @@
 | Authorization | 1. `AccountId` : authorizer account</br> 2. `AccountId ` : the authorized account</br> 3. `CurrencyId` : the authorized loan type</br> | An account authorize other account to manipulate its specific type of loan | Honzon |
 | UnAuthorization | 1. `AccountId` : authorizer account</br> 2. `AccountId ` : the authorized account</br> 3. `CurrencyId` : the authorized loan type</br> | authorizer account revoke the right of authorized account to manipulate specific type of loan  | Honzon |
 | UnAuthorizationAll | 1. `AccountId` : authorizer account</br> | account revoked all authorization to other accounts with all loan types | Honzon |
-| LiquidateUnsafeCdp | 1. `CurrencyId` : collateral token type</br> 2. `AccountId ` : owner of the liquidated CDP</br> 3. `Balance` : the confiscated amount for liquidation</br> 4. `Balance` : the bad debt amount(in aUSD) produced by the liquidated Cdp</br> | liquidate an unsafe CDP | CdpEngine |
-| SettleCdpInDebit | 1. `CurrencyId` : collateral token type</br> 2. `AccountId ` : owner of the settled CDP</br> | settle a CDP has debit after emergency shutdown begin  | CdpEngine |
+| LiquidateUnsafeCDP | 1. `CurrencyId` : collateral token type</br> 2. `AccountId ` : owner of the liquidated CDP</br> 3. `Balance` : the confiscated amount for liquidation</br> 4. `Balance` : the bad debt amount(in aUSD) produced by the liquidated Cdp</br> | liquidate an unsafe CDP | CdpEngine |
+| SettleCDPInDebit | 1. `CurrencyId` : collateral token type</br> 2. `AccountId ` : owner of the settled CDP</br> | settle a CDP has debit after emergency shutdown begin  | CdpEngine |
 | UpdatePosition | 1. `AccountId ` : CDP's owner</br> 2. `CurrencyId` : CDP's collateral type</br> 3. `Amount` : collateral adjustment amount, positive means collateral increased, negative means collateral decreased</br> 4. `DebitAmount` : debit adjustment amount, positive means CDP's debit increased and owner get more aUSD loan, negative means CDP's debit decreased and owner repay some debt</br> | cdp owner manipulate his loan and collateral | Loans |
-| UpdateCollateralsAndDebits | 1. `AccountId ` : CDP's owner</br> 2. `CurrencyId` : CDP's collateral type</br> 3. `Amount` : collateral adjustment amount by system operation, negative means system confiscates CDP's collateral</br> 4. `DebitAmount` : debit adjustment amount by system operation, positive means CDP's debit increased, negative means debit decreased</br> | emit by system operations for CDPs, such as settlement, liquidation | Loans |
+| ConfiscateCollateralAndDebit | 1. `AccountId ` : CDP's owner</br> 2. `CurrencyId` : CDP's collateral type</br> 3. `Balance` : collateral amount to be confiscated </br> 4. `DebitBalance` : debit balance to be confiscated </br> | emit by system operations for CDPs, such as settlement, liquidation | Loans |
 | TransferLoan | 1. `AccountId ` : sender</br> 2. `AccountId` : receiver</br> 3. `CurrencyId` : collateral type</br> | sender transfer his whole specific collateral CDP(include all collateral amount and debit amount) to receiver | Loans |
 
 
@@ -37,7 +37,6 @@
 
 | Event | Parameters | Description | Module |
 | --- | --- | --- | --- |
-| NewCollateralAuction | 1. `AuctionId` : new collateral auction id</br> 2. `CurrencyId` : collateral type</br> 3. `Balance` : collateral amount</br> 4. `Balance` : target aUSD amount, when bid >= target, auction is in reverse stage</br> | collateral auction created | AuctionManager |
 | Shutdown | 1. `BlockNumber` : block number the emergency shutdown occurs | system emergency shutdown | EmergencyShutdown |
 | OpenRefund | 1. `BlockNumber` : block number when refund operation is allowed | refund operation opened | EmergencyShutdown |
 | Refund | 1. `Balance` : aUSD amount used to refund | refund succeeded | EmergencyShutdown |
