@@ -80,10 +80,6 @@ Try Acala App and do the following to be in the draw:
 - Submit the article link to https://riot.im/app/#/room/#acala:matrix.org with keyword CANDY_BLOG
 - Judged by the Acala team on quality
 
-### Enthusiasts
-**Prize**
-**Rules**
-
 ### Runtime Bug Hunters
 
 ### UI Bug Hunters
@@ -292,7 +288,7 @@ Bugs are judged on significance and severity by the Acala Engineering team, and 
 1. Please allow 1 week upon submission for review.
 2. Prize tokens will be dropped to the address provided in the issue submitted.
 
-## Prizes for UI Bugs
+## UI Bug Hunters
 
 **ELIGIBILITY**
 Help identify bugs in Acala mainly for this repo https://github.com/AcalaNetwork/honzon-platform
