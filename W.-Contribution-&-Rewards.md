@@ -7,7 +7,6 @@
         - [Node Runners (11th - 31st May)](#node-runners-11th---31st-may)
         - [App Users (11th - 31st May)](#app-users-11th---31st-may)
         - [Bloggers (till 15th June)](#bloggers-till-15th-june)
-        - [Enthusiasts](#enthusiasts)
         - [Runtime Bug Hunters](#runtime-bug-hunters)
         - [UI Bug Hunters](#ui-bug-hunters)
 - [Mandala Festival Season 1 (Finished)](#mandala-festival-season-1-finished)
@@ -26,7 +25,7 @@
 - [Ongoing Rewards](#ongoing-rewards)
     - [Coding](#coding)
     - [Runtime Bug Bounty](#runtime-bug-bounty)
-    - [Prizes for UI Bugs](#prizes-for-ui-bugs)
+    - [UI Bug Hunters](#ui-bug-hunters)
 
 <!-- /TOC -->
 
@@ -288,7 +287,7 @@ Bugs are judged on significance and severity by the Acala Engineering team, and 
 1. Please allow 1 week upon submission for review.
 2. Prize tokens will be dropped to the address provided in the issue submitted.
 
-## UI Bug Hunters
+## UI Bug Bounty
 
 **ELIGIBILITY**
 Help identify bugs in Acala mainly for this repo https://github.com/AcalaNetwork/honzon-platform
