@@ -2,30 +2,30 @@
 
 - [AirDrops](#airdrops)
 - [Mandala Festival Season 2 🎉🍬🔥](#mandala-festival-season-2-)
-  - [Season 2 Prize Giving](#season-2-prize-giving)
-  - [Season 2 Rules & Rewards](#season-2-rules--rewards)
-    - [Node Runners (11th - 31st May)](#node-runners-11th---31st-may)
-    - [App Users (11th - 31st May)](#app-users-11th---31st-may)
-    - [Bloggers (till 15th June)](#bloggers-till-15th-june)
-    - [Runtime Bug Hunters](#runtime-bug-hunters)
-    - [UI Bug Hunters](#ui-bug-hunters)
+    - [Season 2 Prize Giving](#season-2-prize-giving)
+    - [Season 2 Rules & Rewards](#season-2-rules--rewards)
+        - [Node Runners (11th - 31st May)](#node-runners-11th---31st-may)
+        - [App Users (11th - 31st May)](#app-users-11th---31st-may)
+        - [Bloggers (till 15th June)](#bloggers-till-15th-june)
+        - [Runtime Bug Hunters](#runtime-bug-hunters)
+        - [UI Bug Hunters](#ui-bug-hunters)
 - [Mandala Festival Season 1 (Finished)](#mandala-festival-season-1-finished)
-  - [Prize Giving](#prize-giving)
-    - [-Running a Node](#-running-a-node)
-    - [-Using Acala](#-using-acala)
-    - [-Blogging Acala](#-blogging-acala)
-    - [-Coding](#-coding)
-    - [-Runtime Bugs](#-runtime-bugs)
-    - [-UI Bugs](#-ui-bugs)
-  - [Mandala Festival Season 1 Rules & Rewards](#mandala-festival-season-1-rules--rewards)
-    - [Time-limited Candy Drops](#time-limited-candy-drops)
-      - [Run a Node](#run-a-node)
-      - [Use Acala DApp](#use-acala-dapp)
-      - [Blog Acala](#blog-acala)
+    - [Prize Giving](#prize-giving)
+        - [-Running a Node](#-running-a-node)
+        - [-Using Acala](#-using-acala)
+        - [-Blogging Acala](#-blogging-acala)
+        - [-Coding](#-coding)
+        - [-Runtime Bugs](#-runtime-bugs)
+        - [-UI Bugs](#-ui-bugs)
+    - [Mandala Festival Season 1 Rules & Rewards](#mandala-festival-season-1-rules--rewards)
+        - [Time-limited Candy Drops](#time-limited-candy-drops)
+            - [Run a Node](#run-a-node)
+            - [Use Acala DApp](#use-acala-dapp)
+            - [Blog Acala](#blog-acala)
 - [Ongoing Rewards](#ongoing-rewards)
-  - [Coding](#coding)
-  - [Runtime Bug Bounty](#runtime-bug-bounty)
-  - [UI Bug Bounty](#ui-bug-bounty)
+    - [Coding](#coding)
+    - [Runtime Bug Bounty](#runtime-bug-bounty)
+    - [UI Bug Bounty](#ui-bug-bounty)
 
 <!-- /TOC -->
 
@@ -53,7 +53,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 **Rules**
 - Run a Mandala TC3 Node, follow [this guide](https://github.com/AcalaNetwork/Acala/wiki/4.-Maintainers) & check telemetry [here](https://telemetry.polkadot.io/#list/Acala%20Mandala%20TC3)
 - Remember to run your node with `--name` parameter plus first 10 characters of your reward receiving address e.g. **--name "5DcvxiYpLn"**
-- Also remember to [get some test tokens](https://github.com/AcalaNetwork/Acala/wiki/1.-Get-Started#get-test-tokens) so we can verify it
+- Make sure **[get some test tokens](https://github.com/AcalaNetwork/Acala/wiki/1.-Get-Started#get-test-tokens) for this address**, otherwise it cannot be verified nor be in a draw
 
 ### App Users (11th - 31st May)
 **Prize**
@@ -69,7 +69,7 @@ Try Acala App and do the following to be in the draw:
 
 ### Bloggers (till 15th June)
 **Prize**
-- Total: **2,000 ACA + 300,000 KAR**
+- Total: **2,000 ACA + 150,000 KAR**
 - Each Prize: **200 ACA + 15,000 KAR**
 - **Total 10 bloggers awards** will be announced a week after 15th June.
 
@@ -77,7 +77,8 @@ Try Acala App and do the following to be in the draw:
 - Original blog post submitted to [Medium](https://medium.com) or [Bihu](https://bihu.com)
 - Remember to **include your Acala Mandala Address in the article to receive prizes**
 - Submit the article link to https://riot.im/app/#/room/#acala:matrix.org with keyword CANDY_BLOG
-- Judged by the Acala team on quality
+- The blog must be original. 
+- We will judge both the quality (how appealing is the story, idea, perspective, insights, analysis etc) as well as social reactions (number of comments, likes, twitter or other social sharing etc).
 
 ### Runtime Bug Hunters
 [See Runtime Bug Bounty](#runtime-bug-bounty)
