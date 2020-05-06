@@ -69,9 +69,9 @@ Try Acala App and do the following to be in the draw:
 
 ### Bloggers (till 15th June)
 **Prize**
-- Total: **4,000 ACA + 300,000 KAR**
+- Total: **2,000 ACA + 300,000 KAR**
 - Each Prize: **200 ACA + 15,000 KAR**
-- **Total 20 bloggers awards** will be announced a week after 15th June.
+- **Total 10 bloggers awards** will be announced a week after 15th June.
 
 **Rules**
 - Original blog post submitted to [Medium](https://medium.com) or [Bihu](https://bihu.com)
