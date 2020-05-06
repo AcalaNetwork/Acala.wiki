@@ -2,30 +2,30 @@
 
 - [AirDrops](#airdrops)
 - [Mandala Festival Season 2 🎉🍬🔥](#mandala-festival-season-2-)
-    - [Season 2 Prize Giving](#season-2-prize-giving)
-    - [Season 2 Rules & Rewards](#season-2-rules--rewards)
-        - [Node Runners (11th - 31st May)](#node-runners-11th---31st-may)
-        - [App Users (11th - 31st May)](#app-users-11th---31st-may)
-        - [Bloggers (till 15th June)](#bloggers-till-15th-june)
-        - [Runtime Bug Hunters](#runtime-bug-hunters)
-        - [UI Bug Hunters](#ui-bug-hunters)
-- [Mandala Festival Season 1 (Finished)](#mandala-festival-season-1-finished)
-    - [Prize Giving](#prize-giving)
-        - [-Running a Node](#-running-a-node)
-        - [-Using Acala](#-using-acala)
-        - [-Blogging Acala](#-blogging-acala)
-        - [-Coding](#-coding)
-        - [-Runtime Bugs](#-runtime-bugs)
-        - [-UI Bugs](#-ui-bugs)
-    - [Mandala Festival Season 1 Rules & Rewards](#mandala-festival-season-1-rules--rewards)
-        - [Time-limited Candy Drops](#time-limited-candy-drops)
-            - [Run a Node](#run-a-node)
-            - [Use Acala DApp](#use-acala-dapp)
-            - [Blog Acala](#blog-acala)
-- [Ongoing Rewards](#ongoing-rewards)
-    - [Coding](#coding)
-    - [Runtime Bug Bounty](#runtime-bug-bounty)
+  - [Season 2 Prize Giving](#season-2-prize-giving)
+  - [Season 2 Rules & Rewards](#season-2-rules--rewards)
+    - [Node Runners (11th - 31st May)](#node-runners-11th---31st-may)
+    - [App Users (11th - 31st May)](#app-users-11th---31st-may)
+    - [Bloggers (till 15th June)](#bloggers-till-15th-june)
+    - [Runtime Bug Hunters](#runtime-bug-hunters)
     - [UI Bug Hunters](#ui-bug-hunters)
+- [Mandala Festival Season 1 (Finished)](#mandala-festival-season-1-finished)
+  - [Prize Giving](#prize-giving)
+    - [-Running a Node](#-running-a-node)
+    - [-Using Acala](#-using-acala)
+    - [-Blogging Acala](#-blogging-acala)
+    - [-Coding](#-coding)
+    - [-Runtime Bugs](#-runtime-bugs)
+    - [-UI Bugs](#-ui-bugs)
+  - [Mandala Festival Season 1 Rules & Rewards](#mandala-festival-season-1-rules--rewards)
+    - [Time-limited Candy Drops](#time-limited-candy-drops)
+      - [Run a Node](#run-a-node)
+      - [Use Acala DApp](#use-acala-dapp)
+      - [Blog Acala](#blog-acala)
+- [Ongoing Rewards](#ongoing-rewards)
+  - [Coding](#coding)
+  - [Runtime Bug Bounty](#runtime-bug-bounty)
+  - [UI Bug Bounty](#ui-bug-bounty)
 
 <!-- /TOC -->
 
@@ -80,8 +80,10 @@ Try Acala App and do the following to be in the draw:
 - Judged by the Acala team on quality
 
 ### Runtime Bug Hunters
+[See Runtime Bug Bounty](#runtime-bug-bounty)
 
 ### UI Bug Hunters
+[See UI Bug Bounty](#ui-bug-bounty)
 
 # Mandala Festival Season 1 (Finished)
 
@@ -301,9 +303,9 @@ Generally, a bug that poses significant vulnerability or causing systemic defect
 **Total Prize Pool**: 6 2,000 ACA and 100,000 KAR, and Acala reserves the right to extend it further.
 
 Bugs are judged on significance and severity by the Acala Engineering team, and are awarded based roughly on the levels below:
-- **Level A (1,000 ACA + 50,000 KAR)**: significant logic and process volunerability; sensitive or highly probably to create significant impacts to the system
-- **Level B (200 ACA + 10,000KAR)**: intermediate logic and process volunerability
-- **Level C (80 ACA + 4,000 KAR)**: mild vulnerability or bugs that interrupts or breaks system expected operation
+- **Level A (1,000 ACA + 50,000 KAR)**: significant logic and process volunerability; sensitive or highly probably to create significant impacts to the system.
+- **Level B (200 ACA + 10,000KAR)**: intermediate logic and process volunerability.
+- **Level C (80 ACA + 4,000 KAR)**: mild vulnerability or bugs that interrupts or breaks system expected operation.
 
 **PRIZE GIVING**
 1. Please allow 1 week upon submission for review.
