@@ -48,6 +48,27 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | ----- | -------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | 05.11 | \#251,219             | 0x01df0b375cad466998922dedfbb64117f2c35062c3d74324afa472283df0ca71 | 5CJX5TSEokNNvgN23BKDLg5wPrC1hjmNb99hwndgEJK5x5jK, 5HEC1VAU2qMrgEv3f1zbjKQuPHPpYzra8hSaWVhNCe6yTMVt, 5DAFv2ajCh7EV2Y6Pk8TuDFcF17GDE8RXk7jfWUnjCaCmxJu |
 
+### -Using Acala
+
+### -Blogging Acala
+
+### -Runtime Bugs
+
+### -UI Bugs
+
+| Github issue                                              | Mandala address                                  | Judging results |
+| --------------------------------------------------------- | ------------------------------------------------ | --------------- |
+| https://github.com/AcalaNetwork/honzon-platform/issues/57 | 5CG4jmkk1neZzbKCeQg7kYv9PMko8zkcRqVvAFzPHuBD673q | bug-C           |
+| https://github.com/AcalaNetwork/honzon-platform/issues/58 | 5HnJRCcbFaTjaYhmhTiNavSStkxRAmeX2EiEJq2vSnN5Q4TJ |    |
+| https://github.com/AcalaNetwork/honzon-platform/issues/59 | 5CJX5TSEokNNvgN23BKDLg5wPrC1hjmNb99hwndgEJK5x5jK |    |
+| https://github.com/AcalaNetwork/honzon-platform/issues/60 | 5CJX5TSEokNNvgN23BKDLg5wPrC1hjmNb99hwndgEJK5x5jK |    |
+| https://github.com/AcalaNetwork/honzon-platform/issues/61 | 5CJX5TSEokNNvgN23BKDLg5wPrC1hjmNb99hwndgEJK5x5jK |    |
+| https://github.com/AcalaNetwork/honzon-platform/issues/65 | 5GBM5hNhzHerACkb5aFvK1X4T4CMmBSAVxSGmtsLFp7iPtky | bug-C          |
+| https://github.com/AcalaNetwork/honzon-platform/issues/66 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK |    |
+| https://github.com/AcalaNetwork/honzon-platform/issues/68 | 5G3zwZ72e6rbJgx6cfmpKac3yBPsLM1hC173U6XNeMexqMhS |    |
+| https://github.com/AcalaNetwork/Acala/issues/221          | 5GW32RaaDWB2UEFa6N8K5ukYcQPGsun2exDERhjdrbe92M6w | bug-C |
+
+
 ## Season 2 Rules & Rewards
 
 ### Node Runners (11th - 31st May)
