@@ -42,6 +42,12 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 
 ## Season 2 Prize Giving
 
+### -Running a Node
+
+| Date  | Lottery block height | Lottery block hash                                           | Prize winner                                                 |
+| ----- | -------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| 05.11 | \#251,219             | 0x01df0b375cad466998922dedfbb64117f2c35062c3d74324afa472283df0ca71 | 5CJX5TSEokNNvgN23BKDLg5wPrC1hjmNb99hwndgEJK5x5jK, 5HEC1VAU2qMrgEv3f1zbjKQuPHPpYzra8hSaWVhNCe6yTMVt, 5DAFv2ajCh7EV2Y6Pk8TuDFcF17GDE8RXk7jfWUnjCaCmxJu |
+
 ## Season 2 Rules & Rewards
 
 ### Node Runners (11th - 31st May)
