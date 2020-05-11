@@ -1,4 +1,20 @@
 
+<!-- TOC -->
+
+- [What are ACAs & KARs](#what-are-acas--kars)
+- [Usage of ACAs](#usage-of-acas)
+    - [Mainnet ACAs](#mainnet-acas)
+    - [Testnet ACAs](#testnet-acas)
+    - [Karura Tokens (KAR)](#karura-tokens-kar)
+- [Token Economics Overview](#token-economics-overview)
+    - [Treasuries and Funds](#treasuries-and-funds)
+        - [Decentralized Sovereign Wealth Fund (dSWF)](#decentralized-sovereign-wealth-fund-dswf)
+        - [Acala Treasury](#acala-treasury)
+        - [Honzon Treasury](#honzon-treasury)
+        - [Homa Treasury](#homa-treasury)
+
+<!-- /TOC -->
+
 # What are ACAs & KARs
 ACA is the native token of the Acala Network similar to BTC as the native token of the Bitcoin network, and ETH of the Ethereum network. 
 
