@@ -77,6 +77,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://github.com/AcalaNetwork/honzon-platform/issues/76 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/79 | 5GWj7uVdbEhTad1SwTyqaD2W7h1jX3fMSaWweHR3M3KHj9Qs |
 |
+| https://github.com/AcalaNetwork/honzon-platform/issues/80 | 5GZ3Yna3Wa3cfoFHt7eakpzZUj2QVxGEMmXbGyux8BnEVCRr | |
 
 
 ## Season 2 Rules & Rewards
