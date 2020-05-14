@@ -54,6 +54,12 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 
 ### -Blogging Acala
 
+| Blog link                                                  | Mandala address                                  | Results |
+| ------------------------------------------------------------ | ------------------------------------------------ | ------- |
+| https://medium.com/@chevitek84/the-acala-network-8416890d7a6f | 5FF7F1eDV59gH1yzamUuhzWkjwf96gZDWDK7tCUDehDuKfQk |              |
+| https://bihu.com/article/1793453010                           | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 |              |
+| https://bihu.com/article/1675373930                           | 5CG4jmkk1neZzbKCeQg7kYv9PMko8zkcRqVvAFzPHuBD673q |              |
+
 ### -Runtime Bugs
 
 ### -UI Bugs
