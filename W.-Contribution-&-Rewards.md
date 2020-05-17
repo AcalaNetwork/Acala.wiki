@@ -68,6 +68,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://bihu.com/article/1793453010                           | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 |              |
 | https://bihu.com/article/1675373930                           | 5CG4jmkk1neZzbKCeQg7kYv9PMko8zkcRqVvAFzPHuBD673q |              |
 | https://bihu.com/article/1947278222                           | 5EPMpXd7Gch8YQU9Q6efHKRdpgTfQ3kSLYKBRiiBB6nWPUHn |              |
+| https://bihu.com/article/1184433159                           | 5Fv1MSxvCAS8iQdmT7Rgikge54ExzXJdQp5gwqifnEN282x7 |              |
 
 ### -Runtime Bugs
 
@@ -107,7 +108,9 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://github.com/AcalaNetwork/honzon-platform/issues/94 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/95 | 5EEub2a54XhN97vkd41zKzbooqadfatnx5VEmHkvvFP8hj3T | |
 | https://github.com/AcalaNetwork/honzon-platform/issues/96 | 5GCc7JDdXQ8QKnm8itDBd7hbKCKziS8eDrTTFeXmj6HhKTHk | |
-| https://github.com/AcalaNetwork/honzon-platform/issues/100 | 5GCc7JDdXQ8QKnm8itDBd7hbKCKziS8eDrTTFeXmj6HhKTHk |
+| https://github.com/AcalaNetwork/honzon-platform/issues/100 | 5GCc7JDdXQ8QKnm8itDBd7hbKCKziS8eDrTTFeXmj6HhKTHk | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/102 | 5HY8hYMttrbm57MmN3o9p5ipF8i7eBjdWw7TQVsecoP7Uos6 | |
+| https://github.com/AcalaNetwork/honzon-platform/issues/103 | 5GCc7JDdXQ8QKnm8itDBd7hbKCKziS8eDrTTFeXmj6HhKTHk | |
 
 
 ## Season 2 Rules & Rewards
