@@ -64,11 +64,12 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 
 | Blog link                                                  | Mandala address                                  | Results |
 | ------------------------------------------------------------ | ------------------------------------------------ | ------- |
-| https://medium.com/@chevitek84/the-acala-network-8416890d7a6f | 5FF7F1eDV59gH1yzamUuhzWkjwf96gZDWDK7tCUDehDuKfQk |              |
-| https://bihu.com/article/1793453010                           | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 |              |
-| https://bihu.com/article/1675373930                           | 5CG4jmkk1neZzbKCeQg7kYv9PMko8zkcRqVvAFzPHuBD673q |              |
-| https://bihu.com/article/1947278222                           | 5EPMpXd7Gch8YQU9Q6efHKRdpgTfQ3kSLYKBRiiBB6nWPUHn |              |
-| https://bihu.com/article/1184433159                           | 5Fv1MSxvCAS8iQdmT7Rgikge54ExzXJdQp5gwqifnEN282x7 |              |
+| https://medium.com/@chevitek84/the-acala-network-8416890d7a6f | 5FF7F1eDV59gH1yzamUuhzWkjwf96gZDWDK7tCUDehDuKfQk |     Checking         |
+| https://bihu.com/article/1793453010                           | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 |      Checking        |
+| https://bihu.com/article/1675373930                           | 5CG4jmkk1neZzbKCeQg7kYv9PMko8zkcRqVvAFzPHuBD673q |      Checking        |
+| https://bihu.com/article/1947278222                           | 5EPMpXd7Gch8YQU9Q6efHKRdpgTfQ3kSLYKBRiiBB6nWPUHn |      Checking        |
+| https://bihu.com/article/1184433159                           | 5Fv1MSxvCAS8iQdmT7Rgikge54ExzXJdQp5gwqifnEN282x7 |      Checking        |
+| https://medium.com/@gafaruzb70/acalanetwork-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B3%D0%B5%D1%80%D0%BE%D0%B9-e64cee4b6e2 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK |     Checking       |
 
 ### -Runtime Bugs
 
