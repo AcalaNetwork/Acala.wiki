@@ -72,6 +72,8 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://bihu.com/article/1947278222                           | 5EPMpXd7Gch8YQU9Q6efHKRdpgTfQ3kSLYKBRiiBB6nWPUHn |      Checking        |
 | https://bihu.com/article/1184433159                           | 5Fv1MSxvCAS8iQdmT7Rgikge54ExzXJdQp5gwqifnEN282x7 |      Checking        |
 | https://medium.com/@gafaruzb70/acalanetwork-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B3%D0%B5%D1%80%D0%BE%D0%B9-e64cee4b6e2 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK |     Checking       |
+| https://medium.com/@tiunhin/acala-network-d3d231920af9 | 5GVysy9akw6dRNVwjK47vHuVgkEccY5UjRmWsKXmnjLSazjU | Checking       |
+| https://medium.com/@chevitek84/more-about-karura-in-acalanetwork-aca-kar-2190b06f7223 | 5FF7F1eDV59gH1yzamUuhzWkjwf96gZDWDK7tCUDehDuKfQk |    Checking      |
 
 ### -Runtime Bugs
 
