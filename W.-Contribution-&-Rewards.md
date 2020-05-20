@@ -75,6 +75,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://medium.com/@gafaruzb70/acalanetwork-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B3%D0%B5%D1%80%D0%BE%D0%B9-e64cee4b6e2 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK |     Checking       |
 | https://medium.com/@tiunhin/acala-network-d3d231920af9 | 5GVysy9akw6dRNVwjK47vHuVgkEccY5UjRmWsKXmnjLSazjU | Checking       |
 | https://medium.com/@chevitek84/more-about-karura-in-acalanetwork-aca-kar-2190b06f7223 | 5FF7F1eDV59gH1yzamUuhzWkjwf96gZDWDK7tCUDehDuKfQk |    Checking      |
+| https://medium.com/polkadot-network-russia/acala-network-%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B0%D0%B9%D1%82%D0%B5-defi-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8F-%D0%B2-%D1%8D%D0%BA%D0%BE%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5-polkadot-45149bd7aa1c | 5GYqXeyj14TRet6uZiQCypVSvf6CPaV91xdAsysVc2nLd9H6 |    Checking      |
 
 ### -Runtime Bugs
 
@@ -97,6 +98,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://github.com/AcalaNetwork/honzon-platform/issues/93 | 5GCc7JDdXQ8QKnm8itDBd7hbKCKziS8eDrTTFeXmj6HhKTHk | bug-C           |
 | https://github.com/AcalaNetwork/honzon-platform/issues/98 | 5GCc7JDdXQ8QKnm8itDBd7hbKCKziS8eDrTTFeXmj6HhKTHk | bug-C           |
 | https://github.com/AcalaNetwork/honzon-platform/issues/102 | 5HY8hYMttrbm57MmN3o9p5ipF8i7eBjdWw7TQVsecoP7Uos6 | bug-C           |
+
 
 
 ## Season 2 Rules & Rewards
