@@ -55,6 +55,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | 05.17 | \#379,449             | 0xd22c10553f9af9be303d0b5d8a8924bf41b6a9885d6106a464a2a9c0e93aaf21 | 5HijXXTbM4GfcdtrGA3y1y8GakoHm8RqzoSkaJTtnqMDav4p, 5GNa8pNBVWtgxHdXWovcMe3W9VQJJsNi2WPwZED6q5CnsghH, 5CD2jb9ymzGxNyv8bZUzFv1MxG36rKgM5V1F5hooa6Q6CNur |
 | 05.18 | \#398,280             | 0xfc9eda6510bdeb2e8349efc91fd889ff8469a72b799f110e569b3c77dc3006a6 | 5DWdaeDayQE7atntBewsLoyMpZFEeX5hcjR5dMKPrXtkDvAc, 5FcYmJPhLHVt2oo6tFxhS2cht5gjyTV1gEFohWPRGPCtD2Am, 5CGDgQLzYTxKcHYb7C8uNakKVsYz4LRdHuDVwrXJKnZdra3L |
 | 05.19 | \#417,178             | 0x6f5e61198ee7e0c4874dfeaea61033a772e4a1b717e81626ce2434e5f7544500 | 5DLYY2hUHo7pR7dXff7feJxqEbR4K8EpkxjfuFd9w6wj36xX, 5FhM6Sgv37LBihxbtESj4Fhe7xC9mNxyhDYgtnLEMsYkoCVv, 5CUqbTeyVr3DdESFLSDecjUgXFBR1Mo8HfnosLrmzzhpJCUv |
+| 05.20 | \#438,953             | 0x0b73365648fca64af828acd2c67e67731b64ca476a10b80dc0b156101fd6c178 | 5HKpMk2nVnQ1JXehM5A9vR9ZkMFbKY2KuDsFGgknqE4PStWh, 5FcYmJPhLHVt2oo6tFxhS2cht5gjyTV1gEFohWPRGPCtD2Am, 5DfVaYbSpA8gFheWLvte2wrV3HhUBdvPn6kTe3QX3D6zUeme |
 
 ### -Using Acala
 
