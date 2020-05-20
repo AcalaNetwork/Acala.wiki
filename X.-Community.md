@@ -10,6 +10,5 @@
 
 Issue can be raised directly in respective [Github](https://github.com/AcalaNetwork) repo or via Riot channel
 
-Learn more & join the [Acala Ecosystem Program](https://forms.gle/iYPUrNzSWGmyvPUp6)
-
-Join our [Proof-of-Liveness (PoL) validator program](https://forms.gle/XweAwRtttrgHUgFC9)
+**Join the [Acala Ecosystem Program](https://forms.gle/KahyKRUEJg49ryXj8)**
+Acala Ecosystem projects may participate in any number of ways including using and integrating Acala's technologies and products such as aUSD stablecoin, staking derivative Liquid DOT, providing liveness (validation), oracle or other services to Acala network, and/or other forms of collaboration mutually agreed upon. Ecosystem projects will enjoy first-line support from the Acala team, technical collaboration, have opportunities to partake in product promotion/incentive programs, and co-marketing etc.
