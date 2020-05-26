@@ -1,6 +1,6 @@
 **Acala: The Decentralized Financial Network for Stablecoin and Staking Liquidity** 
 
-**Version 0.9** | January 2020
+**Version 0.9.1** | May 2020
 
 By the Acala Foundation
 https://acala.network/
@@ -20,7 +20,7 @@ See an introduction of the Acala Foundation, the vision of the project, and a hi
     - [2.4.1. Risk Management](#241-risk-management)
     - [2.4.2. Adjusting Liquidation Auction Parameters](#242-adjusting-liquidation-auction-parameters)
     - [2.4.3. Adding New CDP Collateral Asset Type](#243-adding-new-cdp-collateral-asset-type)
-    - [2.4.4. Removing Existing CDP Collateral Asset Type**](#244-removing-existing-cdp-collateral-asset-type)
+    - [2.4.4. Removing Existing CDP Collateral Asset Type](#244-removing-existing-cdp-collateral-asset-type)
     - [2.4.5. Adjusting Oracles](#245-adjusting-oracles)
     - [2.4.6. Making Network Upgrade Decision](#246-making-network-upgrade-decision)
     - [2.4.7. Triggering Emergency Shutdown](#247-triggering-emergency-shutdown)
