@@ -1,4 +1,8 @@
-[General Chat & Support on Riot](https://riot.im/app/#/room/#acala:matrix.org)
+
+**General Discussions & Support**
+[Discord](https://discord.gg/vdbFVCH)
+[Telegram](https://t.me/AcalaOfficial)
+[Riot](https://riot.im/app/#/room/#acala:matrix.org)
 
 [Twitter @AcalaNetwork](https://twitter.com/acalanetwork)
 
