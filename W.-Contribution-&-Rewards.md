@@ -90,6 +90,9 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://medium.com/@chevitek84/more-about-karura-in-acalanetwork-aca-kar-2190b06f7223 | 5FF7F1eDV59gH1yzamUuhzWkjwf96gZDWDK7tCUDehDuKfQk |    Checking      |
 | https://medium.com/polkadot-network-russia/acala-network-%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B0%D0%B9%D1%82%D0%B5-defi-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8F-%D0%B2-%D1%8D%D0%BA%D0%BE%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5-polkadot-45149bd7aa1c | 5GYqXeyj14TRet6uZiQCypVSvf6CPaV91xdAsysVc2nLd9H6 |    Checking      |
 | https://bihu.com/article/1717829306 | 5HdagdG7BPc8pvzzssomuqT3gDcqVcsFhZQycXGFXchzcuKh |    Checking         |
+| https://medium.com/@Pernell/polkadot-ecological-defi-project-airdrop-second-season-tutorial-c2abee3803d9 | 5CGP7g52qSjU2diHu5z5ojVmvANLhRiQBqZJGE8rHttcYnMA |   Checking       |
+| https://medium.com/@Shir1ene/i-have-been-busy-with-other-things-recently-and-i-have-only-seen-acala-s-latest-activity-in-the-5041819f714a | 5HjNWULsauedphi8zSruCfnvXx3xinqX5xSoaEEmmcb5cmBn |    Checking       |
+| https://medium.com/@J0elle/what-do-you-need-to-know-before-polkadot-goes-online-what-do-you-want-to-know-about-acala-6cb54977f9ab | 5CJeGxJG3E4DDJ4WsxBhRQaSe8zUqXDFCxtZCVeZ8VJ1kHhb |   Checking      |
 
 ### -Runtime Bugs
 
@@ -111,7 +114,10 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://github.com/AcalaNetwork/honzon-platform/issues/86 | 5CB6bxLb9jDna7tAeJMAMRaFDsSjRhiEvwFJJpRDCLXBE55o | bug-C           |
 | https://github.com/AcalaNetwork/honzon-platform/issues/93 | 5GCc7JDdXQ8QKnm8itDBd7hbKCKziS8eDrTTFeXmj6HhKTHk | bug-C           |
 | https://github.com/AcalaNetwork/honzon-platform/issues/98 | 5GCc7JDdXQ8QKnm8itDBd7hbKCKziS8eDrTTFeXmj6HhKTHk | bug-C           |
-| https://github.com/AcalaNetwork/honzon-platform/issues/102 | 5HY8hYMttrbm57MmN3o9p5ipF8i7eBjdWw7TQVsecoP7Uos6 | bug-C           |
+| https://github.com/AcalaNetwork/honzon-platform/issues/102 | 5HY8hYMttrbm57MmN3o9p5ipF8i7eBjdWw7TQVsecoP7Uos6 | bug-C         |
+| https://github.com/AcalaNetwork/acala-dapp/issues/112 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/119 | 5FGx48oGW6muZspe3X7EysKdseqWvGcwD1DSJTx1RLetpnKZ | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/123 | 5F3rYPmFB53XttPd8Zq9QqPxMFDUuVqDx4zjVjmqy6n4Ve4M | bug-C           |
 
 
 
