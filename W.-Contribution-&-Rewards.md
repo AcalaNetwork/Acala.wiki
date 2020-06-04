@@ -93,6 +93,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://medium.com/@Pernell/polkadot-ecological-defi-project-airdrop-second-season-tutorial-c2abee3803d9 | 5CGP7g52qSjU2diHu5z5ojVmvANLhRiQBqZJGE8rHttcYnMA |   Checking       |
 | https://medium.com/@Shir1ene/i-have-been-busy-with-other-things-recently-and-i-have-only-seen-acala-s-latest-activity-in-the-5041819f714a | 5HjNWULsauedphi8zSruCfnvXx3xinqX5xSoaEEmmcb5cmBn |    Checking       |
 | https://medium.com/@J0elle/what-do-you-need-to-know-before-polkadot-goes-online-what-do-you-want-to-know-about-acala-6cb54977f9ab | 5CJeGxJG3E4DDJ4WsxBhRQaSe8zUqXDFCxtZCVeZ8VJ1kHhb |   Checking      |
+| https://bihu.com/article/1073974138?i=1xPt&c=1&s=1aGhJw | 5GNqaqhFJvAJBuk9Vz6fziBMavZF9QfPZNX7X57u2zZeRNHy | Checking    |
 
 ### -Runtime Bugs
 
