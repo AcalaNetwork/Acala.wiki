@@ -95,6 +95,8 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://medium.com/@J0elle/what-do-you-need-to-know-before-polkadot-goes-online-what-do-you-want-to-know-about-acala-6cb54977f9ab | 5CJeGxJG3E4DDJ4WsxBhRQaSe8zUqXDFCxtZCVeZ8VJ1kHhb |   Checking      |
 | https://bihu.com/article/1073974138?i=1xPt&c=1&s=1aGhJw | 5GNqaqhFJvAJBuk9Vz6fziBMavZF9QfPZNX7X57u2zZeRNHy | Checking    |
 | https://bihu.com/article/1623347850 | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 | Checking |
+| https://bihu.com/article/1849677212 | 5Hq3eKeMkVKnZwAkTanK1sQoQh6urX57awb1yr5EQN7hpm7A | Checking |
+| https://medium.com/@cso1iv/cross-chain-defi-is-here-acala-and-polkadot-hold-the-first-polkadot-defi-day-d7a34b35bc39 | 5CkvVfg8X9iqP8jazTrY3FUE17GyxZg8YXfQaaV6V1N12ZPC | Checking |
 
 ### -Runtime Bugs
 
