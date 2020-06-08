@@ -97,6 +97,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://bihu.com/article/1623347850 | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 | Checking |
 | https://bihu.com/article/1849677212 | 5Hq3eKeMkVKnZwAkTanK1sQoQh6urX57awb1yr5EQN7hpm7A | Checking |
 | https://medium.com/@cso1iv/cross-chain-defi-is-here-acala-and-polkadot-hold-the-first-polkadot-defi-day-d7a34b35bc39 | 5CkvVfg8X9iqP8jazTrY3FUE17GyxZg8YXfQaaV6V1N12ZPC | Checking |
+| https://medium.com/@Lajuanaa/acala-an-important-ecological-member-of-polkadot-e2e15fe40635 | 5EUyZJhTRvPse3FZ6KDVFauUtQu8zxJSoD7qMkhepFV4VP1A | Checking |
 
 ### -Runtime Bugs
 
