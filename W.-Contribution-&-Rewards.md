@@ -99,6 +99,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://medium.com/@cso1iv/cross-chain-defi-is-here-acala-and-polkadot-hold-the-first-polkadot-defi-day-d7a34b35bc39 | 5CkvVfg8X9iqP8jazTrY3FUE17GyxZg8YXfQaaV6V1N12ZPC | Checking |
 | https://medium.com/@Lajuanaa/acala-an-important-ecological-member-of-polkadot-e2e15fe40635 | 5EUyZJhTRvPse3FZ6KDVFauUtQu8zxJSoD7qMkhepFV4VP1A | Checking |
 | https://medium.com/@Kalindia/recruitment-acala-x-ideo-product-validation-day-adding-new-impetus-to-cross-chain-defi-cd8c54bea38b | 5FCd5hxmGHcgcJuYrpEn6RAmBRx4zz5SwrsmW6ENiyfXkMax | Checking |
+| https://medium.com/@Fanniee/an-umbrella-for-loss-of-private-keys-43c1bed9d726 | 5CYCWp32mgFd9xeiXsH1KJmSi4Pymye8DN6BCMxEe18Hm5jz | Checking |
 
 ### -Runtime Bugs
 
