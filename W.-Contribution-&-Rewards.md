@@ -82,28 +82,28 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | ------------------------------------------------------------ | ------------------------------------------------ | ------- |
 | https://medium.com/@chevitek84/the-acala-network-8416890d7a6f | 5FF7F1eDV59gH1yzamUuhzWkjwf96gZDWDK7tCUDehDuKfQk |     Checking         |
 | https://bihu.com/article/1793453010                           | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 |      Checking        |
-| https://bihu.com/article/1675373930                           | 5CG4jmkk1neZzbKCeQg7kYv9PMko8zkcRqVvAFzPHuBD673q |      Checking        |
-| https://bihu.com/article/1947278222                           | 5EPMpXd7Gch8YQU9Q6efHKRdpgTfQ3kSLYKBRiiBB6nWPUHn |      Checking        |
-| https://bihu.com/article/1184433159                           | 5Fv1MSxvCAS8iQdmT7Rgikge54ExzXJdQp5gwqifnEN282x7 |      Checking        |
-| https://medium.com/@gafaruzb70/acalanetwork-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B3%D0%B5%D1%80%D0%BE%D0%B9-e64cee4b6e2 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK |     Checking       |
+| https://bihu.com/article/1675373930                           | 5CG4jmkk1neZzbKCeQg7kYv9PMko8zkcRqVvAFzPHuBD673q |      Reward        |
+| https://bihu.com/article/1947278222                           | 5EPMpXd7Gch8YQU9Q6efHKRdpgTfQ3kSLYKBRiiBB6nWPUHn |      Reward        |
+| https://bihu.com/article/1184433159                           | 5Fv1MSxvCAS8iQdmT7Rgikge54ExzXJdQp5gwqifnEN282x7 |      Reward        |
+| https://medium.com/@gafaruzb70/acalanetwork-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B3%D0%B5%D1%80%D0%BE%D0%B9-e64cee4b6e2 | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK |     Reward       |
 | https://medium.com/@tiunhin/acala-network-d3d231920af9 | 5GVysy9akw6dRNVwjK47vHuVgkEccY5UjRmWsKXmnjLSazjU | Checking       |
 | https://medium.com/@chevitek84/more-about-karura-in-acalanetwork-aca-kar-2190b06f7223 | 5FF7F1eDV59gH1yzamUuhzWkjwf96gZDWDK7tCUDehDuKfQk |    Checking      |
-| https://medium.com/polkadot-network-russia/acala-network-%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B0%D0%B9%D1%82%D0%B5-defi-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8F-%D0%B2-%D1%8D%D0%BA%D0%BE%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5-polkadot-45149bd7aa1c | 5GYqXeyj14TRet6uZiQCypVSvf6CPaV91xdAsysVc2nLd9H6 |    Checking      |
+| https://medium.com/polkadot-network-russia/acala-network-%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B0%D0%B9%D1%82%D0%B5-defi-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8F-%D0%B2-%D1%8D%D0%BA%D0%BE%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5-polkadot-45149bd7aa1c | 5GYqXeyj14TRet6uZiQCypVSvf6CPaV91xdAsysVc2nLd9H6 |    Reward      |
 | https://bihu.com/article/1717829306 | 5HdagdG7BPc8pvzzssomuqT3gDcqVcsFhZQycXGFXchzcuKh |    Checking         |
 | https://medium.com/@Pernell/polkadot-ecological-defi-project-airdrop-second-season-tutorial-c2abee3803d9 | 5CGP7g52qSjU2diHu5z5ojVmvANLhRiQBqZJGE8rHttcYnMA |   Checking       |
 | https://medium.com/@Shir1ene/i-have-been-busy-with-other-things-recently-and-i-have-only-seen-acala-s-latest-activity-in-the-5041819f714a | 5HjNWULsauedphi8zSruCfnvXx3xinqX5xSoaEEmmcb5cmBn |    Checking       |
-| https://medium.com/@J0elle/what-do-you-need-to-know-before-polkadot-goes-online-what-do-you-want-to-know-about-acala-6cb54977f9ab | 5CJeGxJG3E4DDJ4WsxBhRQaSe8zUqXDFCxtZCVeZ8VJ1kHhb |   Checking      |
+| https://medium.com/@J0elle/what-do-you-need-to-know-before-polkadot-goes-online-what-do-you-want-to-know-about-acala-6cb54977f9ab | 5CJeGxJG3E4DDJ4WsxBhRQaSe8zUqXDFCxtZCVeZ8VJ1kHhb |   Reward      |
 | https://bihu.com/article/1073974138?i=1xPt&c=1&s=1aGhJw | 5GNqaqhFJvAJBuk9Vz6fziBMavZF9QfPZNX7X57u2zZeRNHy | Checking    |
-| https://bihu.com/article/1623347850 | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 | Checking |
+| https://bihu.com/article/1623347850 | 5Exyar4kUgMtVgSNeeb1nzxQyyJuxmSFnjXHgAka1TneAmx6 | Reward |
 | https://bihu.com/article/1849677212 | 5Hq3eKeMkVKnZwAkTanK1sQoQh6urX57awb1yr5EQN7hpm7A | Checking |
 | https://medium.com/@cso1iv/cross-chain-defi-is-here-acala-and-polkadot-hold-the-first-polkadot-defi-day-d7a34b35bc39 | 5CkvVfg8X9iqP8jazTrY3FUE17GyxZg8YXfQaaV6V1N12ZPC | Checking |
-| https://medium.com/@Lajuanaa/acala-an-important-ecological-member-of-polkadot-e2e15fe40635 | 5EUyZJhTRvPse3FZ6KDVFauUtQu8zxJSoD7qMkhepFV4VP1A | Checking |
+| https://medium.com/@Lajuanaa/acala-an-important-ecological-member-of-polkadot-e2e15fe40635 | 5EUyZJhTRvPse3FZ6KDVFauUtQu8zxJSoD7qMkhepFV4VP1A | Reward |
 | https://medium.com/@Kalindia/recruitment-acala-x-ideo-product-validation-day-adding-new-impetus-to-cross-chain-defi-cd8c54bea38b | 5FCd5hxmGHcgcJuYrpEn6RAmBRx4zz5SwrsmW6ENiyfXkMax | Checking |
 | https://medium.com/@Fanniee/an-umbrella-for-loss-of-private-keys-43c1bed9d726 | 5CYCWp32mgFd9xeiXsH1KJmSi4Pymye8DN6BCMxEe18Hm5jz | Checking |
 | https://m.bihu.com/article/1772888943?from=groupmessage&isappinstalled=0 | 5Fv1MSxvCAS8iQdmT7Rgikge54ExzXJdQp5gwqifnEN282x7 | Checking |
 | https://medium.com/@AWINnIfred/acala-has-completed-the-milestone-of-web3-foundation-stablecoin-funding-18ac83710c08 | 5DWwzrknPyJNSbBiMhcwGSxt884xChDxyDEGcTA9BQSwA5id | Checking |
-| https://medium.com/@knowledgeiskey2017/acala-in-a-few-word-8ca3c88e76f9 | 5Hg96xTCugbbFd55F9iBNofie4gpAgmJUVGd8nRL5vqCPCSp | Checking |
-| https://bihu.com/article/1022529417 | 5CB6bxLb9jDna7tAeJMAMRaFDsSjRhiEvwFJJpRDCLXBE55o | Checking |
+| https://medium.com/@knowledgeiskey2017/acala-in-a-few-word-8ca3c88e76f9 | 5Hg96xTCugbbFd55F9iBNofie4gpAgmJUVGd8nRL5vqCPCSp | Reward |
+| https://bihu.com/article/1022529417 | 5CB6bxLb9jDna7tAeJMAMRaFDsSjRhiEvwFJJpRDCLXBE55o | Reward |
 
 ### -Runtime Bugs
 
