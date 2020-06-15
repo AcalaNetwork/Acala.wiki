@@ -118,6 +118,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://github.com/AcalaNetwork/honzon-platform/issues/65 | 5GBM5hNhzHerACkb5aFvK1X4T4CMmBSAVxSGmtsLFp7iPtky | bug-C           |
 | https://github.com/AcalaNetwork/honzon-platform/issues/69 | 5ERFkyHHuuSvgKYLuPi5a6M21nmjNetF9ebwBD8j8ougSqJZ | bug-C           |
 | https://github.com/AcalaNetwork/Acala/issues/221          | 5GW32RaaDWB2UEFa6N8K5ukYcQPGsun2exDERhjdrbe92M6w | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/72      | 5FsiEWzjVYihbiRNw11Mmrii8Y7HpZ9wvPs82Z5Gzidvpqey | bug-C           |
 | https://github.com/AcalaNetwork/acala-dapp/issues/77      | 5DLXtwVzabzHAAjwbHC1eisdHWsKCEcpovfHiuUQZpSUWBi6 | bug=C           |
 | https://github.com/AcalaNetwork/honzon-platform/issues/79 | 5GWj7uVdbEhTad1SwTyqaD2W7h1jX3fMSaWweHR3M3KHj9Qs | bug-C           |
 | https://github.com/AcalaNetwork/honzon-platform/issues/80 | 5GZ3Yna3Wa3cfoFHt7eakpzZUj2QVxGEMmXbGyux8BnEVCRr | bug-C           |
