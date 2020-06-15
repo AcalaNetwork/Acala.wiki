@@ -1,7 +1,10 @@
 
 **General Discussions & Support**
+
 [Discord](https://discord.gg/vdbFVCH)
+
 [Telegram](https://t.me/AcalaOfficial)
+
 [Riot](https://riot.im/app/#/room/#acala:matrix.org)
 
 [Twitter @AcalaNetwork](https://twitter.com/acalanetwork)
