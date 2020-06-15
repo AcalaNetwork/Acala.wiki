@@ -101,6 +101,9 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 | https://medium.com/@Kalindia/recruitment-acala-x-ideo-product-validation-day-adding-new-impetus-to-cross-chain-defi-cd8c54bea38b | 5FCd5hxmGHcgcJuYrpEn6RAmBRx4zz5SwrsmW6ENiyfXkMax | Checking |
 | https://medium.com/@Fanniee/an-umbrella-for-loss-of-private-keys-43c1bed9d726 | 5CYCWp32mgFd9xeiXsH1KJmSi4Pymye8DN6BCMxEe18Hm5jz | Checking |
 | https://m.bihu.com/article/1772888943?from=groupmessage&isappinstalled=0 | 5Fv1MSxvCAS8iQdmT7Rgikge54ExzXJdQp5gwqifnEN282x7 | Checking |
+| https://medium.com/@AWINnIfred/acala-has-completed-the-milestone-of-web3-foundation-stablecoin-funding-18ac83710c08 | 5DWwzrknPyJNSbBiMhcwGSxt884xChDxyDEGcTA9BQSwA5id | Checking |
+| https://medium.com/@knowledgeiskey2017/acala-in-a-few-word-8ca3c88e76f9 | 5Hg96xTCugbbFd55F9iBNofie4gpAgmJUVGd8nRL5vqCPCSp | Checking |
+| https://bihu.com/article/1022529417 | 5CB6bxLb9jDna7tAeJMAMRaFDsSjRhiEvwFJJpRDCLXBE55o | Checking |
 
 ### -Runtime Bugs
 
