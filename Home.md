@@ -228,7 +228,7 @@ In Polkadot's shared security model, parachains such as the Acala Network will r
 
     Collators maintain a "full-node" for the Acala Network parachain, producing parachain blocks and proving bad behaviors, and in return are awarded ACA tokens. 
 
-    More details on the exact incentise scheme and Collator requirements would be released as we progress. 
+    More details on the exact incentive scheme and Collator requirements would be released as we progress. 
 
 - **Oracle Operators**
 The Honzon Protocol require a real-time market price for the stablecoin, the collateral assets and the ACA token, in order to trigger liquidations or dynamically adjust certain risk parameters. 
