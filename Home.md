@@ -64,7 +64,7 @@ Anyone who owns the type of crypto assets supported by the ACALA network can lev
 # 2. Honzon - The Stablecoin Protocol
 ![The Honzon Protocol](./image/Acala_honzon_protocol.jpeg)
 
-**token**: while the balance module handles the native token on the Acala Network, the `token` module supports additional multiple assets on the chain, to manage balance and transfer tokens. 
+**tokens**: while the `pallet-balances` module handles the native token on the Acala Network, the `orml-tokens` module supports additional multiple assets on the chain, to manage balance and transfer tokens. 
 
 **currencies**: makes the Acala Network a multi-currency chain by aggregating the `pallet-balances` and `orml-tokens`
 
