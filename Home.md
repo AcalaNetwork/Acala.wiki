@@ -64,25 +64,25 @@ Anyone who owns the type of crypto assets supported by the ACALA network can lev
 # 2. Honzon - The Stablecoin Protocol
 ![The Honzon Protocol](./image/Acala_honzon_protocol.jpeg)
 
-**token**: while the balance module handles the native token on the Acala Network, the `token` module supports additional multiple assets on the chain, to manage balance and transfer tokens. 
+**tokens**: while the `pallet-balances` module handles the native token on the Acala Network, the `orml-tokens` module supports additional multiple assets on the chain, to manage balance and transfer tokens. 
 
-**currencies**: makes the Acala Network a multi-currency chain by aggregating the `srml-balances` and `orml-tokens`
+**currencies**: makes the Acala Network a multi-currency chain by aggregating the `pallet-balances` and `orml-tokens`.
 
 **oracle**: is an implementation of `DataProvider`, and a common price feeding module, storing incoming price in a key/value map.
 
-**prices**: provides the price for an asset in chosen base currency; it uses asset prices in USD from `DataProvider`
+**prices**: provides the price for an asset in chosen base currency; it uses asset prices in USD from `DataProvider`.
 
-**auction**: is a common auction interface for bidding on an item. How a particular auction is performed and settled is managed by individual implementation of `AuctionHandler`
+**auction**: is a common auction interface for bidding on an item. How a particular auction is performed and settled is managed by individual implementation of `AuctionHandler`.
 
-The above modules are generic common good utilities that can be used for any projects. They reside in the [Open Runtime Library](https://github.com/laminar-protocol/open-runtime-module-library).
+The above modules are generic common good utilities that can be used for any projects. They reside in the [Open Runtime Module Library](https://github.com/laminar-protocol/open-runtime-module-library).
 
-**honzon**: is the proxy module that users will interact with for stablecoin functionalities such as create, update and transfer CDPs
+**honzon**: is the proxy module that users will interact with for stablecoin functionalities such as create, update and transfer CDPs.
 
-**cdp_engine**: manages auctions, risks (to enforce stability fees, collateral ratio, debt ceiling, debt to asset ratio etc.), and liquidation
+**cdp_engine**: manages auctions, risks (to enforce stability fees, collateral ratio, debt ceiling, debt to asset ratio etc.), and liquidation.
 
 **auction_manager**: implements `AuctionHandler` and handles collateral, surplus and deficit auctions, manages auction parameters such as increment size, and duration etc.
 
-**cdp**: manages maps of debt positions for accounts and collaterals, updates debt positions by updates aUSD balance via the `debit` module, and updates collateral balances
+**cdp**: manages maps of debt positions for accounts and collaterals, updates debt positions by updates aUSD balance via the `debit` module, and updates collateral balances.
 
 **debits**: accounts for debt balance for given collateral when a loan or cdp is created/updated/closed, based on collateral to aUSD exchange rate; it also takes into account of stability fee (or interest rate) and updates the debit exchange ratio every period (e.g. every block)
 
@@ -98,7 +98,7 @@ Collaterals can be either native Polkadot assets like DOT, or beyond. For instan
 
 Every CDP holds the collateral assets deposited by the user who opened the CDP that created the aUSD tokens, together with its associated aUSD debt position. The deposited collateral assets inside the CDP is locked and cannot be withdrawn by the user until the associated aUSD debt is paid back. Active CDPs are always over collateralized with the collateral with value that exceeds the value of the debt. 
 
-Unlike Ethereum, where an external liquidator is required to monitor and close dangerous positions, which is by and large due to the limitation of Ethereum, the Honzon Protocol is able to use Off-chain Worker - an automatic scheduler service unique to Substrate - to automate this process and inherently increase security and stability of the stablecoin. 
+Unlike Ethereum, where an external liquidator is required to monitor and close dangerous positions, which is by and large due to the limitation of Ethereum, the Honzon Protocol is able to use Off-Chain Worker - an automatic scheduler service unique to Substrate - to automate this process and inherently increase security and stability of the stablecoin. 
 
 ## 2.2. ACA Token Utility & Governance
 ACA is the native token of ACALA Network. The total supply of the ACA Tokens will be minted at the launch of the mainnet and stored in the ACA Reserve Pool to be distributed to ACALA Foundation, Seed Investment Partners, IPO Participants as Reward, and the rest sold to the public. 
@@ -228,7 +228,7 @@ In Polkadot's shared security model, parachains such as the Acala Network will r
 
     Collators maintain a "full-node" for the Acala Network parachain, producing parachain blocks and proving bad behaviors, and in return are awarded ACA tokens. 
 
-    More details on the exact incentise scheme and Collator requirements would be released as we progress. 
+    More details on the exact incentive scheme and Collator requirements would be released as we progress. 
 
 - **Oracle Operators**
 The Honzon Protocol require a real-time market price for the stablecoin, the collateral assets and the ACA token, in order to trigger liquidations or dynamically adjust certain risk parameters. 
