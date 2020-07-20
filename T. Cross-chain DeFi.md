@@ -1,11 +1,15 @@
 <!-- TOC -->
 
 - [Cross-chain DeFi with Acala](#cross-chain-defi-with-acala)
-- [Laminar](#laminar)
-- [Ren](#ren)
+  - [Laminar](#laminar)
+  - [Ren](#ren)
 - [Mandala Test Network](#mandala-test-network)
   - [Use aUSD on Laminar chain](#use-ausd-on-laminar-chain)
-  - [Mint renBTC](#mint-renbtc)
+    - [Transfer aUSD to Laminar Chain](#transfer-ausd-to-laminar-chain)
+    - [Transfer aUSD back from Laminar Chain](#transfer-ausd-back-from-laminar-chain)
+  - [renBTC on Acala/Polkadot](#renbtc-on-acalapolkadot)
+    - [Minting renBTC](#minting-renbtc)
+    - [Using renBTC](#using-renbtc)
 
 <!-- /TOC -->
 
@@ -14,18 +18,36 @@ Acala is the DeFi shard aka the finance hub on Polkadot's multi-chain universe. 
 
 Here we will feature projects collaborating and experimenting with Acala.
 
-# Laminar
+## Laminar
 Laminar Chain is a specialist high performance synthetic asset and margin trading chain based-on Substrate. It will use Acala Dollar (ticker: aUSD) as its base trading currency, to mint synthetic stablecoins such as EUR and JPY. It also introduces a variety of trading instruments including leveraged trading of forex pairs, gold, stocks, and synthetic crypto pairs BTCUSD and ETHUSD. Value transfer (at this stage aUSD) will implement [a token standard](https://github.com/w3f/PSPs/pull/3) accepted by the community.
 
-# Ren
+## Ren
 Ren is a reputable inter-blockchain asset bridge, currently bringing BTC, BCH and ZEC to fuel Ethereum DeFi use cases. Ren [builds with Acala](./U.-Build-with-Acala) by deploying its [RenVM bridge module](https://github.com/AcalaNetwork/Acala/tree/master/ecosystem-modules/ren/renvm-bridge) on the Acala network. The BTC gateway is provided by RenVM, while minting and burning of renBTC on Acala is provided by this gateway module. A couple of upfront benefits that Ren users would enjoy are as follows:
-1. a brand new account with only freshly minted renBTC, can perform any transactions on Acala without needing a fee token. Thanks to Acala's FlexiFee feature, tokens like renBTC is integrated natively as one of the default fee tokens alongside with aUSD and DOT. 
+1. a brand new account with only freshly minted renBTC, can perform any transactions on Acala without needing a fee token. Thanks to Acala's FlexiFee feature, tokens like renBTC is integrated natively as one of the default fee tokens alongside with ACA, aUSD and DOT. 
 2. to promote the usage of renBTC on Acala and wider Polkadot ecosystem, fees of minting renBTC can be waived without compromising security
 
 Ren is a good example for DeFi projects considering gaining access to Polkadot's multi-chain ecosystem, and leveraging Acala's customized/optimized finance platform, without upfront economic and technical burdens for building a separate blockchain (or so called parachain).
 
 # Mandala Test Network
+On Mandala testnet the cross-chain functionality is provided by a trusted services, and will use Polkadot's XCMP (Cross-chain Message Passing) mechanism as soon as it becomes available. 
 
 ## Use aUSD on Laminar chain
 
-## Mint renBTC
+- [Laminar Flow Exchange](https://flow.laminar.one/)
+- [Get Started Guide](https://github.com/laminar-protocol/laminar-chain/wiki/1.-Get-Started)
+- [Video: Margin Trading](https://youtu.be/s4pl6glM5kA)
+
+### Transfer aUSD to Laminar Chain
+![transfer](./image/cross-transfertolaminar.png)
+Go to `Wallet` --> tab `Cross-chain` --> select `aUSD`, simply put the amount of aUSD you would like to send across to Laminar Chain, and click `Transfer`. The aUSD will be send to the same account on Laminar Chain. 
+
+### Transfer aUSD back from Laminar Chain
+![transferback](./image/cross-laminartoacala.png)
+
+On [Laminar Flow Exchange](https://flow.laminar.one/), go to `Dashboard` --> click `transfer` next to aUSD, then simply put the amount of aUSD you would like to send across to Acala, and click `Confirm`. The aUSD will be send to the same account on Laminar Chain. 
+
+## renBTC on Acala/Polkadot
+
+### Minting renBTC
+
+### Using renBTC
