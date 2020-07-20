@@ -4,10 +4,10 @@
   - [Laminar](#laminar)
   - [Ren](#ren)
 - [Mandala Test Network](#mandala-test-network)
-  - [Use aUSD on Laminar chain](#use-ausd-on-laminar-chain)
+  - [Laminar Chain](#laminar-chain)
     - [Transfer aUSD to Laminar Chain](#transfer-ausd-to-laminar-chain)
     - [Transfer aUSD back from Laminar Chain](#transfer-ausd-back-from-laminar-chain)
-  - [renBTC on Acala/Polkadot](#renbtc-on-acalapolkadot)
+  - [Ren](#ren-1)
     - [Minting renBTC](#minting-renbtc)
     - [Using renBTC](#using-renbtc)
 
@@ -31,7 +31,7 @@ Ren is a good example for DeFi projects considering gaining access to Polkadot's
 # Mandala Test Network
 On Mandala testnet the cross-chain functionality is provided by a trusted services, and will use Polkadot's XCMP (Cross-chain Message Passing) mechanism as soon as it becomes available. 
 
-## Use aUSD on Laminar chain
+## Laminar Chain
 
 - [Laminar Flow Exchange](https://flow.laminar.one/)
 - [Get Started Guide](https://github.com/laminar-protocol/laminar-chain/wiki/1.-Get-Started)
@@ -46,7 +46,7 @@ Go to `Wallet` --> tab `Cross-chain` --> select `aUSD`, simply put the amount of
 
 On [Laminar Flow Exchange](https://flow.laminar.one/), go to `Dashboard` --> click `transfer` next to aUSD, then simply put the amount of aUSD you would like to send across to Acala, and click `Confirm`. The aUSD will be send to the same account on Laminar Chain. 
 
-## renBTC on Acala/Polkadot
+## Ren
 
 ### Minting renBTC
 
