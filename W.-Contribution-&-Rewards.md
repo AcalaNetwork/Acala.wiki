@@ -357,7 +357,7 @@ Generally, a bug that poses significant vulnerability or causing systemic defect
 3. Submit the issue to [Acala Riot Channel](https://riot.im/app/#/room/#acala:matrix.org) with keyword CANDY_RUNTIME_BUG
 
 **PRIZE**
-**Total Prize Pool**: 66,666 ACA and 3,333,300 KAR, and Acala reserves the right to extend it further.
+**Total Prize Pool**: 16,666 ACA and 833,333 KAR, and Acala reserves the right to extend it further.
 
 Bugs are judged on significance and severity by the Acala Engineering team, and are awarded based roughly on the levels below:
 - **Level A (2,000 ACA + 100,000 KAR)**: significant logic and process volunerability; sensitive or highly probably to create significant impacts to the system
@@ -379,7 +379,7 @@ Generally, a bug that poses significant vulnerability or causing systemic defect
 3. Submit to the [Acala Riot Channel](https://riot.im/app/#/room/#acala:matrix.org) with keyword CANDY_UI_BUG
 
 **PRIZE**
-**Total Prize Pool**: 6 2,000 ACA and 100,000 KAR, and Acala reserves the right to extend it further.
+**Total Prize Pool**: 2,000 ACA and 100,000 KAR, and Acala reserves the right to extend it further.
 
 Bugs are judged on significance and severity by the Acala Engineering team, and are awarded based roughly on the levels below:
 - **Level A (1,000 ACA + 50,000 KAR)**: significant logic and process volunerability; sensitive or highly probably to create significant impacts to the system.
