@@ -55,7 +55,7 @@ On [Laminar Flow Exchange](https://flow.laminar.one/), go to `Dashboard` --> cli
 On Mandala testnet, the faucet drips 0.2 renBTC each time, and capped at 1 renBTC/month/user.
 Upon canary network and mainnet, RenVM will be used for minting and burning renBTC.
 
-[![lamianr](./image/cross-renvm.png)]
+![lamianr](./image/cross-renvm.png)
 
 ### Using renBTC
 The collaboration with Ren will boost the asset classes available on Acala and bring brand new use cases for Bitcoin:
