@@ -69,7 +69,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 - All qualified users will share the reward pool  
 - All rewards will be recorded and published
 
-![](x.png)
+![](https://miro.medium.com/max/700/1*yVdIVTMQIPWp8FgCtrT9MQ.png)
 
 **Participation Rules:**  
 - Get test aUSD from the faucet, fees are payable in aUSD  
