@@ -145,6 +145,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 - Find bugs for the following two repos:  
 <https://github.com/AcalaNetwork/Acala>  
 <https://github.com/AcalaNetwork/acala-dapp>  
+<https://github.com/polkawallet-io/polkawallet-flutter> (Acala part)  
 - Bugs are judged on significance and severity by the Acala Engineering team, and are awarded roughly based on the levels [here](https://github.com/AcalaNetwork/Acala/wiki/W.-Contribution-&-Rewards#runtime-bug-bounty)
 - Please **include your Acala Mandala Address in the Github issue** for easy prize disbursal
 
