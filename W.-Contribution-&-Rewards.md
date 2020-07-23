@@ -1,7 +1,8 @@
 <!-- TOC -->
 
 - [AirDrops](#airdrops)
-- [Mandala Festival Season 2 🎉🍬🔥](#mandala-festival-season-2-)
+- [Mandala Festival Season 3 🎉🍬🔥](#mandala-festival-season-3-)
+- [Mandala Festival Season 2 (Finished)](#mandala-festival-season-2-finished)
     - [Season 2 Prize Giving](#season-2-prize-giving)
     - [Season 2 Rules & Rewards](#season-2-rules--rewards)
         - [Node Runners (11th - 31st May)](#node-runners-11th---31st-may)
@@ -38,7 +39,23 @@ Learn more about ACA & KAR tokens [here](./V.-ACA-&-KAR.md).
 
 Festival-goers and contributors, have fun, learn & break things, behold & catch the candies 🎁
 
-# Mandala Festival Season 2 🎉🍬🔥
+# Mandala Festival Season 3 🎉🍬🔥
+
+## Season 3 Prize Giving
+
+### -Week 1: User Participation
+
+### -Week 2: Trading Competition
+
+### -Week 3: Black Thursday Simulation
+
+### -Blog Bounty (Throughout Festival)
+
+### -Bug Bounty (Throughout Festival)
+
+
+
+# Mandala Festival Season 2 (Finished)
 
 ## Season 2 Prize Giving
 
