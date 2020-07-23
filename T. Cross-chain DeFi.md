@@ -33,6 +33,8 @@ On Mandala testnet the cross-chain functionality is provided by a trusted servic
 
 ## Laminar Chain
 
+[![lamianr](./image/cross-laminar.png)](https://youtu.be/s4pl6glM5kA)
+
 - [Laminar Flow Exchange](https://flow.laminar.one/)
 - [Get Started Guide](https://github.com/laminar-protocol/laminar-chain/wiki/1.-Get-Started)
 - [Video: Margin Trading](https://youtu.be/s4pl6glM5kA)
@@ -47,7 +49,18 @@ Go to `Wallet` --> tab `Cross-chain` --> select `aUSD`, simply put the amount of
 On [Laminar Flow Exchange](https://flow.laminar.one/), go to `Dashboard` --> click `transfer` next to aUSD, then simply put the amount of aUSD you would like to send across to Acala, and click `Confirm`. The aUSD will be send to the same account on Laminar Chain. 
 
 ## Ren
+[![lamianr](./image/cross-renbtc.png)](https://www.youtube.com/watch?v=3qe4fKv4VIk)
 
 ### Minting renBTC
+On Mandala testnet, the faucet drips 0.2 renBTC each time, and capped at 1 renBTC/month/user.
+Upon canary network and mainnet, RenVM will be used for minting and burning renBTC.
+
+[![lamianr](./image/cross-renvm.png)]
 
 ### Using renBTC
+The collaboration with Ren will boost the asset classes available on Acala and bring brand new use cases for Bitcoin:
+- renBTC can be used as collateral for aUSD credit facility
+- renBTC can be traded on Acala DeX for other assets like DOT, LDOT, ACA, aUSD, XBTC
+- Users can now take part in Polkadot Proof-of-Stake validation and earn staking returns by trading DOT and - using the staking derivative protocol
+- Providing liquidity to DeX and earning additional yields is now a smooth flow
+- aUSD can be transferred to the Laminar Chain for margin trading synthetic forex pairs e.g. EURUSD, gold and stocks, and synthetic BTC & ETH.
