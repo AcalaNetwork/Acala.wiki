@@ -73,7 +73,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 
 **Participation Rules:**  
 - Get test aUSD from the faucet, fees are payable in aUSD  
-- Users completing three meaningful transactions will be rewarded
+- Users completing three meaningful transactions will be rewarded  
 
 **Meaningful transactions include:**  
 - Use DeX to swap tokens  
@@ -82,7 +82,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 - Use Homa protocol to get staking derivative LDOT  
 - Transfer aUSD to Laminar Chain, and use it either for synthetic asset, or margin trading  
 - Mint renBTC and use it in above activities  
-- Participate in auctions during Emergency Shutdown  
+- Participate in auctions of system   
 
 ### Week 2: Trading Competition
 
