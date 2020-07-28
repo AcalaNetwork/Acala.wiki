@@ -61,7 +61,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 
 ## Season 3 Cross-chain DeFi Get Started
 1. Guides on Acala, install Polkadot{js} Chrome extension wallet, obtain test tokens https://github.com/AcalaNetwork/Acala/wiki/1.-Get-Started
-2. Guides on stablecoin [here](https://github.com/AcalaNetwork/Acala/wiki/2.-Honzon-Stablecoin), [Acala Dex](https://github.com/AcalaNetwork/Acala/wiki/3.-DeX), & [staking derivative](https://github.com/AcalaNetwork/Acala/wiki/7.-Homa-Liquid-DOT)
+2. Guides on stablecoin [here](https://github.com/AcalaNetwork/Acala/wiki/2.-Honzon-Stablecoin), Acala Dex [here](https://github.com/AcalaNetwork/Acala/wiki/3.-DeX), & staking derivative [here](https://github.com/AcalaNetwork/Acala/wiki/7.-Homa-Liquid-DOT)
 3. Guides on transfer aUSD to Laminar [here](https://github.com/AcalaNetwork/Acala/wiki/T.-Cross-chain-DeFi#transfer-ausd-to-laminar-chain) and transfer aUSD from Laminar to Acala [here](https://github.com/AcalaNetwork/Acala/wiki/T.-Cross-chain-DeFi#transfer-ausd-back-from-laminar-chain)
 4. Laminar [get started guide](https://github.com/laminar-protocol/laminar-chain/wiki/1.-Get-Started) and [video walkthrough](https://flow.laminar.one/)
 5. Guide on minting renBTC [here](https://flow.laminar.one/) & renBTC use cases on Acala [here](https://github.com/AcalaNetwork/Acala/wiki/T.-Cross-chain-DeFi#using-renbtc)
