@@ -73,7 +73,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 No. of Qualified Users: 10,525 (>5,000),   
 Lucky Draw: 20%,   
 Number of lucky accounts: 2105,   
-Reward for each lucky account: 9.5 ACA, 9.5 KAR.
+Reward for each lucky account: 9.5 ACA, 9.5 KAR.  
 List of winning accounts: [Google List](https://docs.google.com/spreadsheets/d/1RRJfDDpigMsiFKocTrkurJrG43f4d163WjErWErfdNQ/edit?usp=sharing)
 
 ### -Week 2: Trading Competition
