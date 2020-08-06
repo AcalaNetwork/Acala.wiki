@@ -79,16 +79,7 @@ List of winning accounts: [Google List](https://docs.google.com/spreadsheets/d/1
 ### -Week 2: Trading Competition
 
 As of 20th Aug 2020 (halfway point), top 10 accounts with highest profit margins are:
-1. 5Fe9ADtoyrnr2AVwxhxxrjNGyagTw2CMJvStEMbhDvWeKwHr
-2. 5Dd8SGx5FyYxCgJtUC3MWdqCPB9QiAADVHWTy9ztVxqLaT1Y
-3. 5CSG6Zxmd3dgRbuKZUiQinTQF4HorzpRV7LJCAbsXRPdnzC4
-4. 5G6ud7FEZZuFXtGX7rG9Vpq1w575w6NHkEQfzGZpKdaDbFGo
-5. 5DWrZwRHpxovUCxABGZhxPimFBDEcT3PxpyMnYaNpn6dbmG3
-6. 5E4himXL4PgLniBcx3rkem81SQD7wGMuJM3jLGBps8du4WgU
-7. 5FudhDF8HzmRyrGoeKcS2oaJrzn3KPiWvzKRZKSdGEQDQGTN
-8. 5GQgEH7jQSvFC27yXxyu33qpB7FPdciZCXKUpSaiRKoxCsL8
-9. 5H9LRcmf3Hz7Xn8cCQkSheUMyqc5a2cLBPUJDym4nNY28CKB
-10. 5EZTDLdyquyQqLDHN9Eb1BQ1bRdk5Bbyr1FpR1GPrFXcMfgE
+
 
 ### -Week 3: Black Thursday Simulation
 
