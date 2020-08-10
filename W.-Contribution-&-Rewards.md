@@ -153,8 +153,8 @@ As of 20th Aug 2020 (halfway point), top 10 accounts with highest profit margins
 - All rewards will be recorded and published  
 
 **Participation Rules:**  
-- Day 1 — Day 3 liquidation events: users participate by closing CDP or increasing collateral, or participate in auctions  
-- Day 4: emergency shutdown will be triggered, participants will payback aUSD and reclaim collaterals  
+- Day 1 — Day 4 liquidation events: users participate by closing CDP or increasing collateral, or participate in auctions  
+- Day 5: emergency shutdown will be triggered, participants will payback aUSD and reclaim collaterals  
 - Users who took part in the above activity will benefit from rewards  
 
 ### Blog Bounty (Throughout Festival)
