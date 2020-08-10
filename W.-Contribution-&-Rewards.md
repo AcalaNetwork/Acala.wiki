@@ -65,6 +65,7 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 3. Guides on transfer aUSD to Laminar [here](https://github.com/AcalaNetwork/Acala/wiki/T.-Cross-chain-DeFi#transfer-ausd-to-laminar-chain) and transfer aUSD from Laminar to Acala [here](https://github.com/AcalaNetwork/Acala/wiki/T.-Cross-chain-DeFi#transfer-ausd-back-from-laminar-chain)
 4. Laminar [get started guide](https://github.com/laminar-protocol/laminar-chain/wiki/1.-Get-Started) and [video walkthrough](https://flow.laminar.one/)
 5. Guide on minting renBTC [here](https://flow.laminar.one/) & renBTC use cases on Acala [here](https://github.com/AcalaNetwork/Acala/wiki/T.-Cross-chain-DeFi#using-renbtc)
+6. Guide on liquidation, auctions, and Emergency Shutdown [here](https://github.com/AcalaNetwork/Acala/wiki/6A.-Liquidation-&-Emergency-Shutdown)
 
 ## Season 3 Prize Giving
 
