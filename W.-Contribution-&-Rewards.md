@@ -81,6 +81,7 @@ List of winning accounts: [Google List](https://docs.google.com/spreadsheets/d/1
 As of 10th Aug, the top 10 traders are as follows, they will share the reward pool. Congrats for all winners! Also well done on everyone who has participated, there will be more yield farming opportunities once Acala is live, and your effort will be rewarded 🎉 
 
 | #  | Top Trader Address                               | Profit Margin 100% | 
+| ---| ------------------------------------------------ | ------------------ |
 | 1  | 5G6ud7FEZZuFXtGX7rG9Vpq1w575w6NHkEQfzGZpKdaDbFGo |  504.9             |
 | 2  | 5Dd8SGx5FyYxCgJtUC3MWdqCPB9QiAADVHWTy9ztVxqLaT1Y |  274.9             |
 | 3  | 5HgXhg8HBUZQmCPumRMztC9vsKYk1CWfzmRUZJVaXnEDMEVS |  262.8             |
