@@ -78,18 +78,19 @@ Reward for each lucky account: 9.5 ACA, 9.5 KAR.
 List of winning accounts: [Google List](https://docs.google.com/spreadsheets/d/1RRJfDDpigMsiFKocTrkurJrG43f4d163WjErWErfdNQ/edit?usp=sharing)
 
 ### -Week 2: Trading Competition
+As of 10th Aug, the top 10 traders are as follows, they will share the reward pool. Congrats for all winners! Also well done on everyone who has participated, there will be more yield farming opportunities once Acala is live, and your effort will be rewarded 🎉 
 
-As of 20th Aug 2020 (halfway point), top 10 accounts with highest profit margins are:
-1. 5Fe9ADtoyrnr2AVwxhxxrjNGyagTw2CMJvStEMbhDvWeKwHr
-2. 5Dd8SGx5FyYxCgJtUC3MWdqCPB9QiAADVHWTy9ztVxqLaT1Y
-3. 5CSG6Zxmd3dgRbuKZUiQinTQF4HorzpRV7LJCAbsXRPdnzC4
-4. 5G6ud7FEZZuFXtGX7rG9Vpq1w575w6NHkEQfzGZpKdaDbFGo
-5. 5DWrZwRHpxovUCxABGZhxPimFBDEcT3PxpyMnYaNpn6dbmG3
-6. 5E4himXL4PgLniBcx3rkem81SQD7wGMuJM3jLGBps8du4WgU
-7. 5FudhDF8HzmRyrGoeKcS2oaJrzn3KPiWvzKRZKSdGEQDQGTN
-8. 5GQgEH7jQSvFC27yXxyu33qpB7FPdciZCXKUpSaiRKoxCsL8
-9. 5H9LRcmf3Hz7Xn8cCQkSheUMyqc5a2cLBPUJDym4nNY28CKB
-10. 5EZTDLdyquyQqLDHN9Eb1BQ1bRdk5Bbyr1FpR1GPrFXcMfgE
+| #  | Top Trader Address                               | Profit Margin 100% | 
+| 1  | 5G6ud7FEZZuFXtGX7rG9Vpq1w575w6NHkEQfzGZpKdaDbFGo |  504.9             |
+| 2  | 5Dd8SGx5FyYxCgJtUC3MWdqCPB9QiAADVHWTy9ztVxqLaT1Y |  274.9             |
+| 3  | 5HgXhg8HBUZQmCPumRMztC9vsKYk1CWfzmRUZJVaXnEDMEVS |  262.8             |
+| 4  | 5E1rKcxMf2fqrZh1J3UgBKTGxuvAz8Y699THMtxMXeg5nDv4 |  215.3             |
+| 5  | 5CRwrzRYhnUw2uSZvTy6h4dogYQYx7bV6sNnkTocpanBSt3T |  204.8             |
+| 6  | 5DfM8dtKWwURKjpQBopS6GudCr9qRYq1KgBHVCmbmKkqdMeR |  199.1             |
+| 7  | 5FPBkZKmB7UCnEyJF78cpW9nczUyUMgn5vhesHBnfoptfsdC |  198.4             |
+| 8  | 5GzkBJDZLhpaqfHq6sbB82L7tiGCcBVwd8LjxhPAT72PSdRk |  198.2             |
+| 9  | 5EKsrAsRAfQM9wyR9sRFVqNcwQCLQyVBjLMuSr2GqYE9JPUh |  193.4             |
+| 10 | 5FhA3c1pw2zwnJRxNQSQfv8nYMpNNSopgSuLc5bZ2MVX6vTC |  170.9             | 
 
 ### -Week 3: Black Thursday Simulation
 
