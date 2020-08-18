@@ -303,6 +303,19 @@ The reward for each lucky account: 20 ACA + 20 KAR
 
 ### -Blog Bounty (Throughout Festival)
 
+| link                                                         | Mandala address                                  |
+| ------------------------------------------------------------ | ------------------------------------------------ |
+| https://medium.com/@gafaruzb70/acalanetwork-%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%B8%D1%82%D1%81%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D1%83-51124b71aefb        | 5DCdUUZSEsdB3JBwdyQsKjEwdjWLyVajJaeki66M5YhGYWyK |
+| https://medium.com/@Fanniee/polkadot-%EC%83%9D%ED%83%9C%EA%B3%84%EC%9D%98-%EC%A4%91%EC%9A%94%ED%95%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-acala-8a3be713bd42        | 5DZpD7NqtPAitsdZVsjuMjyvicTfcudr1oFfHMUUqLhS9u77 |
+| https://medium.com/@nguynlongthnh_89762/learn-the-basics-of-acala-network-you-should-know-d8b1e13a13f4 | 5DqZSHwqts1Dmyg4qPQUMj3H2tQVBtWvDJ3hd32gUJTBgEoL               |
+| https://www.youtube.com/watch?v=0_BeLFBqZuc&feature=youtu.be | 5Hg96xTCugbbFd55F9iBNofie4gpAgmJUVGd8nRL5vqCPCSp |
+| https://medium.com/@knowledgeiskey2017/a-comprehensive-overview-of-the-acala-network-8b13135ab885 | 5Hg96xTCugbbFd55F9iBNofie4gpAgmJUVGd8nRL5vqCPCSp               |
+| https://www.youtube.com/watch?v=weBI9tzqfQU&t=               | 5HYRXR7TC4jkEjokhNzvYup2WcxmejbVNkoQqVbZtaWovj4F |
+| https://www.youtube.com/watch?v=X-Fh04aXYz0&feature=youtu.be | 5C4m2LpoCEAxmueTWBXs3kka3NCEtgH9TXMqhLpu2vYv9Tkj |
+| https://medium.com/@ltfschoen/journey-into-defi-using-acala-and-laminar-991c168902db | 5DHcRs9udMCKtEmJEABY2HpECyTHHxgLL85pFFzN72SatAoQ               |
+| https://www.youtube.com/watch?v=faylI5_xs00&feature=youtu.be | 5Fj8pQ1e7iDfrAvae9k6WhrZRqM4Lqd6Umvk8J9cg1BXcJL9 |
+| https://bihu.com/article/1614934379                          | 5GWrTC5D7FPEg3iaikv8Yp35K1A6qWyyCVMF1GZd5PCbq2Fk |  
+
 ### -Bug Bounty (Throughout Festival)
 
 ## Season 3 Rules & Rewards
