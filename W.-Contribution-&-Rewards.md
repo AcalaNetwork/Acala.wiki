@@ -366,6 +366,12 @@ The reward for each lucky account: 20 ACA + 20 KAR
 | https://github.com/polkawallet-io/polkawallet-flutter/issues/128 | 5HnJRCcbFaTjaYhmhTiNavSStkxRAmeX2EiEJq2vSnN5Q4TJ | bug-C    |
 | https://github.com/polkawallet-io/polkawallet-flutter/issues/137 | 5FEp7o7MW6m5Tx6G5pGeto9ZQpfHKePVREVkmDxV58ZoPg6H | bug-C    |
 
+### -Coding
+
+| Github issue                                              | Mandala address                                  | Judging results |
+| --------------------------------------------------------- | ------------------------------------------------ | --------------- |
+| https://github.com/Ryabina-io/substratebot/tree/master/packages/acala | 5FEoLBq9BP8X3iU6iPmW2KWJahcCazeSaLPd2CamVfdwsCc1 | 1000 ACA & KAR |
+
 
 ## Season 3 Rules & Rewards
 
