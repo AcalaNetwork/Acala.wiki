@@ -318,6 +318,55 @@ The reward for each lucky account: 20 ACA + 20 KAR
 
 ### -Bug Bounty (Throughout Festival)
 
+| Github issue                                              | Mandala address                                  | Judging results |
+| --------------------------------------------------------- | ------------------------------------------------ | --------------- |
+| https://github.com/AcalaNetwork/acala-dapp/issues/241     | 5F2FNhhVeG9bW4tP5te4a7asBJvSHQg31RzkoETLpUN161gV | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/238     | 5F2QSwPHobet1pLFTEw6mkcT8bwZdEMmHfBGYPkiK7Pgxdex | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/237     | 5DEvvJA5Mz82GPLbf9t3RxWVYX5KfqkkxwJvJ6tmB3e5n5Wn | bug-A           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/234     | 5DfNVfJTgpspTA4bz7w1DNJmf4eAEcCZ76AktJonPXUPwR6U | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/233     | 5GRbkRH3hi1vbuNd7s3eW9u2YRfhMtDJVVCe3a8M1jvhBuvZ | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/229     | 5H985QyVoRZudfw2p6DvmwhdfYob8LkgK4pCZdf9rnioUZUd | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/225     | 5F2FNhhVeG9bW4tP5te4a7asBJvSHQg31RzkoETLpUN161gV | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/222     | 5H985QyVoRZudfw2p6DvmwhdfYob8LkgK4pCZdf9rnioUZUd | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/221     | 5H985QyVoRZudfw2p6DvmwhdfYob8LkgK4pCZdf9rnioUZUd | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/220     | 5H985QyVoRZudfw2p6DvmwhdfYob8LkgK4pCZdf9rnioUZUd | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/217     | 5H985QyVoRZudfw2p6DvmwhdfYob8LkgK4pCZdf9rnioUZUd | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/215     | 5F2FNhhVeG9bW4tP5te4a7asBJvSHQg31RzkoETLpUN161gV | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/212     | 5F2FNhhVeG9bW4tP5te4a7asBJvSHQg31RzkoETLpUN161gV | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/191     | 5DfNVfJTgpspTA4bz7w1DNJmf4eAEcCZ76AktJonPXUPwR6U | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/188     | 5DfNVfJTgpspTA4bz7w1DNJmf4eAEcCZ76AktJonPXUPwR6U | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/186     | 5F2QSwPHobet1pLFTEw6mkcT8bwZdEMmHfBGYPkiK7Pgxdex | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/185     | 5Coiddko324JRzZpr7yKMEhXhhmEEZS1PL3bW3zuydiiyj1G | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/177     | 5CcTrXNHdJUYttyDNsQFDdWMcBPY8YvZF8x6WMXVapYQ644p | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/159     | 5HnJRCcbFaTjaYhmhTiNavSStkxRAmeX2EiEJq2vSnN5Q4TJ | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/146     | 5GMvp5okVesv3JHxNA21SeFbXtMMtwy6EmPvtN5HpHLUuRCy | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/144     | 5FEoLBq9BP8X3iU6iPmW2KWJahcCazeSaLPd2CamVfdwsCc1 | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/143     | 5FFCfSJJaVN8WRRNiFxHKcYQh5MXfpFYyVhjrv99Qgvqorp9 | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/142     | 5GNqaqhFJvAJBuk9Vz6fziBMavZF9QfPZNX7X57u2zZeRNHy | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/140     | 5GNqaqhFJvAJBuk9Vz6fziBMavZF9QfPZNX7X57u2zZeRNHy | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/138     | 5Coiddko324JRzZpr7yKMEhXhhmEEZS1PL3bW3zuydiiyj1G | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/137     | 5HY8hYMttrbm57MmN3o9p5ipF8i7eBjdWw7TQVsecoP7Uos6 | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/132     | 5Coiddko324JRzZpr7yKMEhXhhmEEZS1PL3bW3zuydiiyj1G | bug-C           |
+| https://github.com/AcalaNetwork/acala-dapp/issues/128     | 5GHj5DF25uK85M4Uq29cSFVQMRkzHc1RmVXZPW4zf3NXf1c1 | bug-C           |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/64 | 5GNqaqhFJvAJBuk9Vz6fziBMavZF9QfPZNX7X57u2zZeRNHy | bug-C     |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/65 | 5E7b8rmiWDahDN6ZUNuyqmSirQsPj8PAMZ9CYMaURCjcDEqn | bug-C     |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/68 | 5EnWSikTvi8Y3S6vQ8TM3q5joFe8pCa4LjAbmEaXywwE6ioG | bug-C     |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/70 | 5EnWSikTvi8Y3S6vQ8TM3q5joFe8pCa4LjAbmEaXywwE6ioG | bug-C     |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/75 | 5HWMnApHzkVV2ZqVLjjLzPETL8wwf1PvkFv4G7sMDMWqpHHS | bug-C     |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/80 | 5Coiddko324JRzZpr7yKMEhXhhmEEZS1PL3bW3zuydiiyj1G | bug-B     |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/81 | 5EnWSikTvi8Y3S6vQ8TM3q5joFe8pCa4LjAbmEaXywwE6ioG | bug-C     |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/91 | 5DHcRs9udMCKtEmJEABY2HpECyTHHxgLL85pFFzN72SatAoQ | bug-C     |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/92 | 5Coiddko324JRzZpr7yKMEhXhhmEEZS1PL3bW3zuydiiyj1G | bug-C     |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/94 | 5Coiddko324JRzZpr7yKMEhXhhmEEZS1PL3bW3zuydiiyj1G | bug-C     |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/112 | 5CG4jmkk1neZzbKCeQg7kYv9PMko8zkcRqVvAFzPHuBD673q | bug-C    |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/114 | 5GNqaqhFJvAJBuk9Vz6fziBMavZF9QfPZNX7X57u2zZeRNHy | bug-C    |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/118 | 5GsQUJ8ShoFrt16vWLekvk3T5e2tYLTVWN5mHrwthSdxL6Fv | bug-C    |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/120 | 5GsQUJ8ShoFrt16vWLekvk3T5e2tYLTVWN5mHrwthSdxL6Fv | bug-C    |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/127 | 5GHj5DF25uK85M4Uq29cSFVQMRkzHc1RmVXZPW4zf3NXf1c1 | bug-C    |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/128 | 5HnJRCcbFaTjaYhmhTiNavSStkxRAmeX2EiEJq2vSnN5Q4TJ | bug-C    |
+| https://github.com/polkawallet-io/polkawallet-flutter/issues/137 | 5FEp7o7MW6m5Tx6G5pGeto9ZQpfHKePVREVkmDxV58ZoPg6H | bug-C    |
+
+
 ## Season 3 Rules & Rewards
 
 ### Week 1: User Participation
