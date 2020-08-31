@@ -1,17 +1,16 @@
-# Acala Parachain
-
 <!-- TOC -->
 
-- [Acala Parachain](#acala-parachain)
-  - [Ways to Deploy on Polkadot](#ways-to-deploy-on-polkadot)
-  - [Acala Parachain](#acala-parachain-1)
-  - [Acala Parachain Launch Offering](#acala-parachain-launch-offering)
+- [Ways to Deploy on Polkadot](#ways-to-deploy-on-polkadot)
+  - [Acala Parachain](#acala-parachain)
+- [Acala Parachain Launch Offering](#acala-parachain-launch-offering)
   - [The Launch Process](#the-launch-process)
+    - [The Overall Launch Process](#the-overall-launch-process)
+    - [Launching Acala on Polkadot Mainnet](#launching-acala-on-polkadot-mainnet)
   - [Participate in Acala Parachain Launch Offering](#participate-in-acala-parachain-launch-offering)
 
 <!-- /TOC -->
 
-## Ways to Deploy on Polkadot
+# Ways to Deploy on Polkadot
 Polkadot is designed both to easily integrate with other blockchains (via bridges like Interlay and RenVM), and to host a number of heterogenous (independent) but interconnected chains (called parachain, like Acala). Polkadot empowers an ecosystem of domain-specific chains optimized for their use cases. Substrate-based chains like Acala will enjoy full-tech-stack e.g. EVM and smart contract capability, as well as continuous innovation and technological upgrade.
 
 There are several ways to deploy an application/protocol on Polkadot, each has their trade-offs. 
@@ -29,13 +28,15 @@ Acala Network aims to launch as the first parachains on both Kusama and Polkadot
 - **a crowdfund module** is provided by Polkadot to crowd source DOT holders' support
 More details [here](https://polkadot.network/polkadot-parachain-slots/)
 
-## Acala Parachain Launch Offering
+# Acala Parachain Launch Offering
 The mechanics of parachain launch and offering is still being researched, tested and deployed. The process is subject to change, but these are the principles we aim for (Kusama again would be the same)
 1. It does **NOT raise capital**, all DOTs will be refunded at the end of the lease guaranteed by the trustless crowdfund module provided by Polkadot. It results in a net positive for DOT holders. 
 2. It is a **token distribution event**: majority of ACAs are reserved to reward DOT holders supported the crowdfund. You can think of it as **consensus/network security mining**, users lock their DOTs to help Acala gain access to Polkadot's PoS shared security, and ACAs are distributed to them as reward. 
 3. It is to **bootstrap Acala network & community**: uses will receive all rewarded ACAs upfront with vesting schedule. Vested balances cannot be transferred, but the full balance can be used for other activities such as governance and staking. This helps us to build a strong and right intentioned community from day one.
 
 ## The Launch Process
+
+### The Overall Launch Process
 There are 3 networks for Polkadot each with different purposes
 1. **Polkadot testnet** - purely for testing functionalities, without any economic values e.g. Westend, Rococo (parachain testnet)
 2. **Polkadot canary network i.e. Kusama network** - a valued network via its network token KSM, allow us to test with real economic incentives. Kusama is also a live independent network of its own right. With lower barrier to entry, some chains may only launch on Kusama without landing on Polkadot. Read more [here](https://medium.com/polkadot-network/kusama-polkadot-comparing-the-cousins-170e4fe6c280).
@@ -48,6 +49,7 @@ Acala follows the same mentality (read Acala's trilogy network [here](https://gi
 
 Acala canary network - Karura launch will happen first, basically as soon as Kusama is ready for parachain auction/launch. Generally speaking mainnet could be a month or two afterwards (but exact timeframe TBD), so when Polkadot is ready for parachain auction/launch, then Acala mainnet launch offering will begin. 
 
+### Launching Acala on Polkadot Mainnet
 Drilling down into Acala parachain launch on Polkadot mainnet (Kusama would be similar)
 
 0. **Prepare Funds** - once Polkadot's parachain runtime upgrade is approved and enters the enactment period, we'd know more precisely when the Acala crowdfund will begin, and will inform you to prepare DOTs e.g. unbond your DOTs to get ready for it.
