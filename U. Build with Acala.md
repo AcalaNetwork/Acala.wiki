@@ -70,7 +70,7 @@ For those who want to migrate part or all of their existing Solidity smart contr
 Acala EVM roadmap:
 [x] EVM pallet installed with [Frontier](https://github.com/paritytech/frontier) Substrate-Ethereum compatibility layer: Solidity contracts can be directly deployed and run
 [ ] Deploy more complex (real-life) Solidity contracts, test tooling & SDK supports including Metamasks, web3.js etc 
-[ ] Implement pallet (runtime module) integration to improve compatibility and bring ERC20 to live.
+[ ] Implement pallet (runtime module) integration to improve compatibility, be compatible with ERC20 and other token standards.
 
 ### Deploy ink! smart contracts
 this is Substrate’s native, Rust-based Wasm smart contract, read more on how it compares to EVM [here](https://substrate.dev/docs/en/knowledgebase/smart-contracts/ink-fundamentals).
