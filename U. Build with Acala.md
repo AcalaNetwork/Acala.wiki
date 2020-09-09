@@ -65,12 +65,12 @@ Deploying on Karura canary network (connecting to Kusama) and mainnet (connectin
 
 ## 2. Deploy smart contracts 
 ### Deploy Solidity smart contracts
-For those who want to migrate part or all of their existing Solidity smart contracts to Polkadot without re-writing all the code, this can be a good starting point. As an example, some teams would use a bridge to cross their tokens from Etheruem to Polkadot, then deploy some of their computation-intensive smart contracts on Acala for better user experience.
+For those who want to migrate part or all of their existing Solidity smart contracts to Polkadot without re-writing all the code, this can be a good starting point. As an example, some teams would use a bridge to cross their tokens from Etheruem to Polkadot, then deploy some of their smart contracts on Acala for faster and cheaper transactions, and better user experience.
 
 Acala EVM roadmap:
-[x] EVM pallet installed with [Frontier](https://github.com/paritytech/frontier) Substrate-Ethereum compatibility layer: Solidity contracts can be directly deployed and run
-[ ] Deploy more complex (real-life) Solidity contracts, test tooling & SDK supports including Metamasks, web3.js etc 
-[ ] Implement pallet (runtime module) integration to improve compatibility, be compatible with ERC20 and other token standards.
+- (Done) EVM pallet installed with [Frontier](https://github.com/paritytech/frontier) Substrate-Ethereum compatibility layer: Solidity contracts can be directly deployed and run
+- (WIP) Deploy more complex (real-life) Solidity contracts, test tooling & SDK supports including Metamasks, web3.js etc 
+- (WIP) Implement pallet (runtime module) integration to improve compatibility, be compatible with ERC20 and other token standards.
 
 ### Deploy ink! smart contracts
 this is Substrate’s native, Rust-based Wasm smart contract, read more on how it compares to EVM [here](https://substrate.dev/docs/en/knowledgebase/smart-contracts/ink-fundamentals).
