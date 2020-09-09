@@ -14,8 +14,8 @@
 
 There are 3 ways to build with Acala 
 1. **Deploy runtime modules (aka pallets)** - this enables the highest level of customizability, and access to Acala’s chain logic for more sophisticated integration. It does not have the fail-safe sandbox environment that smart contract enjoys, hence it requires security audits and requires governance permission.  It suits better for infrastructure and common-good protocols.
-2. **Deploy Solidity or Ink! smart contracts** - for those who want to migrate part or all of their existing Solidity smart contracts to Polkadot without re-writing all the code, this can be a good starting point. As an example, some teams would use a bridge to cross their tokens from Etheruem to Polkadot, then deploy some of their computation-intensive smart contracts on Acala for better user experience. 
-3. Build a chain and connect with Acala using XCMP. We are waiting for readiness of cross-chain communication, but contact us for PoC options. 
+2. **Deploy Solidity or Ink! smart contracts** - for those who want to migrate part or all of their existing Solidity smart contracts to Polkadot without re-writing all the code, this can be a good starting point. As an example, some teams would use a bridge to cross their tokens from Etheruem to Polkadot, then deploy some of their smart contracts on Acala for cheaper, faster transactions and better user experience. 
+3. **Build a chain and connect with Acala using XCMP** - if you are launching a parachain, we can now test cross-chain token transfers on Polkadot testnet Rococo. There're cross-chain token implementations and token standards available to help you get started.  
 
 Treat Acala as the DeFi landing pad on Polkadot, and your technical-know-how builder-buddy, [contact us](hello@acala.network) to discuss deployment options on Polkadot. 
 
@@ -80,6 +80,6 @@ this is Substrate’s native, Rust-based Wasm smart contract, read more on how i
 ## 3. Connect via XCMP
 Acala has launched a testnet parachain on Rococo (Polkadot's Relay chain testnet), read more [here](https://medium.com/acalanetwork/acala-launches-the-1st-parachain-on-polkadot-testnet-682c02bad08b)
 
-To enable cross-chain token transfer with Acala, you can implement & contribute to [xtoken](https://github.com/open-web3-stack/open-runtime-module-library/tree/rococo/xtokens). Laminar, Plasm, Darwina and others are in the process of integration. 
+To enable cross-chain token transfer with Acala, you can implement & contribute to [xtoken](https://github.com/open-web3-stack/open-runtime-module-library/tree/rococo/xtokens). Laminar, Plasm, Darwinia and others are in the process of integration. 
 
 It is also essential to agree upon a cross-chain multi-token standard, which will greatly enhance usability and adoption. Read the standard proposal and contribute [here](https://github.com/w3f/PSPs/blob/master/PSPs/drafts/psp-3.md)
