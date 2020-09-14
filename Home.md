@@ -1,3 +1,9 @@
+**Acala Whitepaper**
+-  [ACALA Token Economy Whitepaper V2 (last updated Sep 2020)](https://github.com/AcalaNetwork/Acala-white-paper/blob/master/Acala_Token_Economy_Paper.pdf)
+-  [Acala Whitepaper V0.9 (last updated Jan 2020)](https://github.com/AcalaNetwork/Acala-white-paper/blob/master/Acala%20Whitepaper%20-%2022Jan2020.pdf)
+-  [Decentralized Sovereign Wealth Fund Whitepaper (last updated Mar 2020)](https://github.com/AcalaNetwork/Acala-white-paper/blob/master/Building_a_Decentralized_Sovereign_Wealth_Fund.pdf)
+
+
 **Acala: The Decentralized Financial Network for Stablecoin and Staking Liquidity** 
 
 **Version 0.9.1** | May 2020
