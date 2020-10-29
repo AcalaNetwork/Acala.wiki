@@ -770,7 +770,6 @@ The total prize pool is capped at 40,000 ACA and 2,000,000 KAR, and Acala reserv
 3. **We may fund the project further where it seems fit** 🚀
 
 ## Runtime Bug Bounty
-
 **ELIGIBILITY**
 Help identify bugs in Acala mainly for this repo https://github.com/AcalaNetwork/Acala.
 
@@ -778,14 +777,6 @@ Generally, a bug that poses significant vulnerability or causing systemic defect
 1. Open an issue in Github, provide as much information as you can, including a description of the bug, its potential impact, steps for reproducing it
 2. Include your Acala Mandala Address for prize giving in the Github issue
 3. Submit the issue to [Acala Riot Channel](https://riot.im/app/#/room/#acala:matrix.org) with keyword CANDY_RUNTIME_BUG
-
-**PRIZE**
-**Total Prize Pool**: 16,666 ACA and 833,333 KAR, and Acala reserves the right to extend it further.
-
-Bugs are judged on significance and severity by the Acala Engineering team, and are awarded based roughly on the levels below:
-- **Level A (2,000 ACA + 100,000 KAR)**: significant logic and process volunerability; sensitive or highly probably to create significant impacts to the system
-- **Level B (1,000 ACA + 50,000KAR)**: intermediate logic and process volunerability
-- **Level C (300 ACA + 15,000 KAR)**: mild vulnerability or bugs that interrupts or breaks system expected operation
 
 **PRIZE GIVING**
 1. Please allow 1 week upon submission for review.
@@ -801,14 +792,14 @@ Generally, a bug that poses significant vulnerability or causing systemic defect
 2. Include your Acala Mandala Address for prize giving in the Github issue
 3. Submit to the [Acala Riot Channel](https://riot.im/app/#/room/#acala:matrix.org) with keyword CANDY_UI_BUG
 
-**PRIZE**
-**Total Prize Pool**: 2,000 ACA and 100,000 KAR, and Acala reserves the right to extend it further.
-
-Bugs are judged on significance and severity by the Acala Engineering team, and are awarded based roughly on the levels below:
-- **Level A (1,000 ACA + 50,000 KAR)**: significant logic and process volunerability; sensitive or highly probably to create significant impacts to the system.
-- **Level B (200 ACA + 10,000KAR)**: intermediate logic and process volunerability.
-- **Level C (80 ACA + 4,000 KAR)**: mild vulnerability or bugs that interrupts or breaks system expected operation.
-
 **PRIZE GIVING**
 1. Please allow 1 week upon submission for review.
 2. Prize tokens will be dropped to the address provided in bug submission.
+
+## PRIZE of Mandala Candy Festival Season 4
+**Total Prize Pool**: 3,000 ACA and 3,000 KAR, and Acala reserves the right to extend it further.
+
+Bugs are judged on significance and severity by the Acala Engineering team, and are awarded based roughly on the levels below:
+- **Level A (120 ACA + 120 KAR)**: significant logic and process vulnerability; sensitive or highly probably to create significant impacts on the system
+- **Level B (40 ACA + 40KAR)**: intermediate logic and process vulnerability
+- **Level C (10 ACA + 10 KAR)**: mild vulnerability or bugs that interrupts or breaks system expected operation
