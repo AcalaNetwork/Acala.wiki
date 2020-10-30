@@ -57,6 +57,10 @@ Learn more about ACA & KAR tokens [here](./V.-ACA-&-KAR.md).
 
 Festival-goers and contributors, have fun, learn & break things, behold & catch the candies 🎁
 
+
+## Mandala Festival Season 4 🎉🍬🔥
+
+
 # Mandala Festival Season 3 🎉🍬🔥
 
 ## Season 3 Cross-chain DeFi Get Started
@@ -795,11 +799,3 @@ Generally, a bug that poses significant vulnerability or causing systemic defect
 **PRIZE GIVING**
 1. Please allow 1 week upon submission for review.
 2. Prize tokens will be dropped to the address provided in bug submission.
-
-## PRIZE of Mandala Candy Festival Season 4
-**Total Prize Pool**: 3,000 ACA and 3,000 KAR, and Acala reserves the right to extend it further.
-
-Bugs are judged on significance and severity by the Acala Engineering team, and are awarded based roughly on the levels below:
-- **Level A (120 ACA + 120 KAR)**: significant logic and process vulnerability; sensitive or highly probably to create significant impacts on the system
-- **Level B (40 ACA + 40KAR)**: intermediate logic and process vulnerability
-- **Level C (10 ACA + 10 KAR)**: mild vulnerability or bugs that interrupts or breaks system expected operation
