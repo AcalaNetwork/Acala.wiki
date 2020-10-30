@@ -150,7 +150,7 @@ Find bugs for the following repos:
 
 ### Season 4 Part 3 Prize Giving: Sticker & Emojis sets(Throughout the Festival)
 
-# Mandala Festival Season 3 🎉🍬🔥
+# Mandala Festival Season 3 (Finished)
 
 ## Season 3 Cross-chain DeFi Get Started
 1. Guides on Acala, install Polkadot{js} Chrome extension wallet, obtain test tokens https://github.com/AcalaNetwork/Acala/wiki/1.-Get-Started
