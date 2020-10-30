@@ -1,6 +1,9 @@
 <!-- TOC -->
 
 - [AirDrops](#airdrops)
+- [Mandala Festival Season 4 🎉🍬🔥]()
+  - [Season 4 Halloween Give-Back Get Started]()
+  - [Season 4 Prize Giving]()
 - [Mandala Festival Season 3 🎉🍬🔥](#mandala-festival-season-3-)
   - [Season 3 Cross-chain DeFi Get Started](#season-3-cross-chain-defi-get-started)
   - [Season 3 Prize Giving](#season-3-prize-giving)
@@ -68,13 +71,84 @@ Here’s what the festival looks like and the rewards:
 - Part III (31-October-2020 to 13-November-2020 | Award Pool: 3,000 ACA + 3,000 KAR): Bounties — bugs, better memes, stickers or else
 
 ## Season 4 Halloween Give-Back Get Started
+
 - Get started with Acala including creating a wallet and obtain test tokens [here](https://github.com/AcalaNetwork/Acala/wiki/1.-Get-Started)
 - Check out these guides to use [Honzon stablecoin](https://github.com/AcalaNetwork/Acala/wiki/2.-Honzon-Stablecoin), [Acala Dex](https://github.com/AcalaNetwork/Acala/wiki/3.-DeX), and [Homa staking derivative](https://github.com/AcalaNetwork/Acala/wiki/7.-Homa-Liquid-DOT).
 - Check out guides on cross-chain trading with Laminar and Ren [here](https://github.com/AcalaNetwork/Acala/wiki/T.-Cross-chain-DeFi)
 - Check out these guides on Laminar [synthetic asset](https://github.com/laminar-protocol/laminar-chain/wiki/2.-Synthetic-Asset) & [margin trading](https://github.com/laminar-protocol/laminar-chain/wiki/3.-Margin-Trading)
 - Results are published [here](https://github.com/AcalaNetwork/Acala/wiki/W.-Contribution-&-Rewards)
 
+## Season 4 Full Schedule and Rules
 
+### Season 4 Part 1: Welcome Newcomers
+
+Duration: 31-October-2020 to 06-November-2020 (one week)  
+Award Pool: 2,000 ACA + 2,000 KAR  
+
+- All qualified users will share the reward pool
+- All rewards will be recorded and published
+- Note these rewards are lucky draws, not guaranteed
+
+![](https://miro.medium.com/max/1400/1*8ct_OSgiUPPcIMHlGZgfAQ.png)
+
+Participation Rules:
+
+- Get test aUSD from the faucet, fees are payable in aUSD
+- Users completing three meaningful transactions will be rewarded
+
+Meaningful transactions include:
+
+- Use DeX to swap tokens
+- Use DeX to provide liquidity and transfer LP Tokens to another account
+- Use the Self Service Loan service to collateralize for Acala Dollar (aUSD)
+- Use Homa protocol to get staking derivative LDOT
+- Transfer aUSD to Laminar Chain, and use it either for synthetic assets or margin trading
+- Mint renBTC and use it in the above activities
+
+### Season 4 Part 2: Thank You
+
+Duration: 31-October-2020 to 13-November-2020 (two weeks)  
+Award Pool ≈ 30,000 ACA + 30,000 KAR  
+
+Participation Rules:  
+- Each account which participated Mandala TC2/TC3/TC4 can get 1 ACA + 1 KAR（If all testnet you participated, you will get 3 ACA + 3 KAR ）
+- The nonce of each Mandala TC2/TC3/TC4 account must greater than or equal to two
+- All rewards need be claimed in Acala Dapp
+- You can see the rewards in your wallet Airdrop account
+
+### Season 4 Part 3: Bounties for Bugs, Sticker & Emojis sets (Throughout the Festival)
+
+Duration: 31-October-2020 to 13-November-2020 (two weeks)  
+Award Pool: 3,000 ACA + 3,000 KAR  
+Please allow one week from your submission for our review.  
+Participation Rules:  
+
+**Bug Bounties**  
+
+Find bugs for the following repos:  
+<https://github.com/AcalaNetwork/Acala>  
+<https://github.com/AcalaNetwork/acala-dapp>  
+<https://github.com/polkawallet-io/polkawallet-flutter> (Acala part)  
+
+- Bugs are judged on significance and severity by the Acala Engineering team and are awarded roughly based on the levels [here](https://github.com/AcalaNetwork/Acala/wiki/W.-Contribution-&-Rewards#runtime-bug-bounty)  
+- Please include your Acala Mandala Address in the Github issue for easy prize distribution
+
+**Stickers & Emojis sets**  
+- Rewards are not guaranteed for this category
+- Feel free to submit Acala/Karura themed Sticker & Emoji sets
+- Sticker & Emoji sets selected for our Discord channels will receive rewards
+- Please include your Acala Mandala Address in the submission
+
+## Season 4 Prize Giving
+
+### Season 4 Part 1 Prize Giving: Welcome Newcomers
+
+
+### Season 4 Part 2 Prize Giving: Thank You
+
+### Season 4 Part 3 Prize Giving: Bounties for Bugs
+
+### Season 4 Part 3 Prize Giving: Sticker & Emojis sets(Throughout the Festival)
 
 # Mandala Festival Season 3 🎉🍬🔥
 
