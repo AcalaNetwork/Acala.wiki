@@ -1,9 +1,9 @@
 <!-- TOC -->
 
 - [AirDrops](#airdrops)
-- [Mandala Festival Season 4 🎉🍬🔥]()
-  - [Season 4 Halloween Give-Back Get Started]()
-  - [Season 4 Prize Giving]()
+- [Mandala Festival Season 4 🎉🍬🔥](#mandala-festival-season-4-)
+  - [Season 4 Halloween Give-Back Get Started](#season-4-halloween-give-back-get-started)
+  - [Season 4 Prize Giving](#season-4-prize-giving)
 - [Mandala Festival Season 3 🎉🍬🔥](#mandala-festival-season-3-)
   - [Season 3 Cross-chain DeFi Get Started](#season-3-cross-chain-defi-get-started)
   - [Season 3 Prize Giving](#season-3-prize-giving)
