@@ -60,6 +60,21 @@ Festival-goers and contributors, have fun, learn & break things, behold & catch 
 
 # Mandala Festival Season 4 🎉🍬🔥
 
+Building Acala is a community effort, and Mandala Fest then becomes a celebration of this growing community and the wealth of possibility that awaits us all in building web3. All past festival-goers would have a chance to claim Acala & Karura Halloween themed badges.  
+These collectibles don’t have a monetary value nor a market, they are our mere way of honoring our shared experience and saying thank you. Newcomers to the community who complete required tasks would also have a chance to claim these collectibles.  
+Here’s what the festival looks like and the rewards:  
+- Part I (31-October-2020 to 06-November-2020 | Award Pool: 2,000 ACA + 2,000 KAR): Welcome Newcomers — complete required transactions to qualify.
+- Part II (31-October-2020 to 13-November-2020 | Award Pool ≈ 30,000 ACA + 30,000 KAR): Thank You — reward claim by qualified past festival participants
+- Part III (31-October-2020 to 13-November-2020 | Award Pool: 3,000 ACA + 3,000 KAR): Bounties — bugs, better memes, stickers or else
+
+## Season 4 Halloween Give-Back Get Started
+- Get started with Acala including creating a wallet and obtain test tokens [here](https://github.com/AcalaNetwork/Acala/wiki/1.-Get-Started)
+- Check out these guides to use [Honzon stablecoin](https://github.com/AcalaNetwork/Acala/wiki/2.-Honzon-Stablecoin), [Acala Dex](https://github.com/AcalaNetwork/Acala/wiki/3.-DeX), and [Homa staking derivative](https://github.com/AcalaNetwork/Acala/wiki/7.-Homa-Liquid-DOT).
+- Check out guides on cross-chain trading with Laminar and Ren [here](https://github.com/AcalaNetwork/Acala/wiki/T.-Cross-chain-DeFi)
+- Check out these guides on Laminar [synthetic asset](https://github.com/laminar-protocol/laminar-chain/wiki/2.-Synthetic-Asset) & [margin trading](https://github.com/laminar-protocol/laminar-chain/wiki/3.-Margin-Trading)
+- Results are published [here](https://github.com/AcalaNetwork/Acala/wiki/W.-Contribution-&-Rewards)
+
+
 
 # Mandala Festival Season 3 🎉🍬🔥
 
