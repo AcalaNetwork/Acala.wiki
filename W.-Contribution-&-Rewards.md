@@ -58,7 +58,7 @@ Learn more about ACA & KAR tokens [here](./V.-ACA-&-KAR.md).
 Festival-goers and contributors, have fun, learn & break things, behold & catch the candies 🎁
 
 
-## Mandala Festival Season 4 🎉🍬🔥
+# Mandala Festival Season 4 🎉🍬🔥
 
 
 # Mandala Festival Season 3 🎉🍬🔥
