@@ -143,7 +143,6 @@ Find bugs for the following repos:
 
 ### Season 4 Part 1 Prize Giving: Welcome Newcomers
 
-List of winning accounts: [Google List](https://drive.google.com/file/d/1JpmK-0w_omytipV4QiElVp5VIeCH68j_/view?usp=sharing)
 
 
 ### Season 4 Part 2 Prize Giving: Thank You
