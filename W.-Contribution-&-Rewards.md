@@ -143,7 +143,11 @@ Find bugs for the following repos:
 
 ### Season 4 Part 1 Prize Giving: Welcome Newcomers
 
-
+No. of Qualified Users: 4,712 (< 5,000),   
+Lucky Draw: 60%,   
+Number of lucky accounts: 2,827,   
+Reward for each lucky account: 0.7 ACA, 0.7 KAR.  
+List of winning accounts: [Google List](https://drive.google.com/file/d/1k5znEX5jdB3khIbtpDak-pNTOpd5Gjff/view?usp=sharing)  
 
 ### Season 4 Part 2 Prize Giving: Thank You
 
