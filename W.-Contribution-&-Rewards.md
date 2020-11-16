@@ -151,7 +151,7 @@ List of winning accounts: [Google List](https://drive.google.com/file/d/1k5znEX5
 
 ### Season 4 Part 2 Prize Giving: Thank You  
 
-Claim candy information within the valid time frame:  
+Claim candy information within the valid time frame (Not included in the activity time not claimed):  
 
 The number of accounts that have claimed candy: 11,635  
 Claimed candy reward: 13,739 ACA + 13,739 KAR  
