@@ -153,6 +153,21 @@ List of winning accounts: [Google List](https://drive.google.com/file/d/1k5znEX5
 
 ### Season 4 Part 3 Prize Giving: Bounties for Bugs
 
+| Repos                           | BUG level | Issue link                                                   | Address                                          |
+| ------------------------------- | --------- | ------------------------------------------------------------ | ------------------------------------------------ |
+| acala-dapp                      | bug-c     | [#273](https://github.com/AcalaNetwork/acala-dapp/issues/273) | 5HpLku5nX1Qqr2jUHDXH7rMBB5UVD7gJubNzVijvg6JhJJ9Q |
+| acala-dapp                      | bug-c     | [#277](https://github.com/AcalaNetwork/acala-dapp/issues/277) | 5HdRwpyhpLNMiFRtEFL7JyhvkSLNSJGVDnQ1GcnVgTQr5smP |
+| acala-dapp                      | bug-c     | [#281](https://github.com/AcalaNetwork/acala-dapp/issues/281) | 5HHECGnb51XLhPzWWUqumWxb9KwTARmcunxMXvkyNCqRqDX3 |
+| acala-dapp                      | bug-c     | [#282](https://github.com/AcalaNetwork/acala-dapp/issues/282) | 5HnB6WGwGFZU87ViXYhVxxPEKS1K8r2QTQnvSPg9tWqVApxY |
+| acala-dapp                      | bug-c     | [#284](https://github.com/AcalaNetwork/acala-dapp/issues/284) | 5FUaMCA9TSiJUdUAyAuLgUF5ZMhrvKQsHXZKhFiJMgWpZSyq |
+| acala-dapp                      | bug-c     | [#294](https://github.com/AcalaNetwork/acala-dapp/issues/294) | 5CUpyz4irvybSgdZpuPJAFi2ApDqzp8QtfUgR7vWtagFcHGn |
+| acala-dapp                      | bug-c     | [#295](https://github.com/AcalaNetwork/acala-dapp/issues/295) | 5EFDkXjzsyarcuLV1tDCE93wMjqxYxZyZn7qVh9soufPt2Ho |
+| acala-dapp                      | bug-c     | [#316](https://github.com/AcalaNetwork/acala-dapp/issues/316) | 5CB6bxLb9jDna7tAeJMAMRaFDsSjRhiEvwFJJpRDCLXBE55o |
+| acala-dapp                      | bug-c     | [#283](https://github.com/AcalaNetwork/acala-dapp/issues/283) | 5FUaMCA9TSiJUdUAyAuLgUF5ZMhrvKQsHXZKhFiJMgWpZSyq |
+| polkawallet-flutter(Acala part) | bug-c     | [#191](https://github.com/polkawallet-io/polkawallet-flutter/issues/191) | 5HnB6WGwGFZU87ViXYhVxxPEKS1K8r2QTQnvSPg9tWqVApxY |
+
+
+
 ### Season 4 Part 3 Prize Giving: Sticker & Emojis sets(Throughout the Festival)
 
 # Mandala Festival Season 3 (Finished)
