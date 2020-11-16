@@ -155,7 +155,7 @@ Claim candy information within the valid time frame (Not included in the activit
 
 The number of accounts that have claimed candy: 11,635  
 Claimed candy reward: 13,739 ACA + 13,739 KAR  
-List of claimed candy: [Google List](https://drive.google.com/file/d/18nX7hwpLTdsso9MONCWpfI99ZA9ReUz4/view?usp=sharing)  
+List of claimed candy: [Google List](https://docs.google.com/spreadsheets/d/18comqh2wg6d-NNFb-HFetaToiPSkrS59wt1OmeGyxcQ/edit?usp=sharing)  
 
 ### Season 4 Part 3 Prize Giving: Bounties for Bugs
 
