@@ -149,13 +149,13 @@ Number of lucky accounts: 2,827,
 The reward for each lucky account: 0.7 ACA, 0.7 KAR.  
 List of winning accounts: [Google List](https://drive.google.com/file/d/1k5znEX5jdB3khIbtpDak-pNTOpd5Gjff/view?usp=sharing)  
 
-### Season 4 Part 2 Prize Giving: Thank You
+### Season 4 Part 2 Prize Giving: Thank You  
 
-Claim candy information within the valid time frame:
+Claim candy information within the valid time frame:  
 
-The number of accounts that have claimed candy: 11,635
-Claimed candy reward: 13,739 ACA + 13,739 KAR
-List of claimed candy: [Google List](https://drive.google.com/file/d/18nX7hwpLTdsso9MONCWpfI99ZA9ReUz4/view?usp=sharing)
+The number of accounts that have claimed candy: 11,635  
+Claimed candy reward: 13,739 ACA + 13,739 KAR  
+List of claimed candy: [Google List](https://drive.google.com/file/d/18nX7hwpLTdsso9MONCWpfI99ZA9ReUz4/view?usp=sharing)  
 
 ### Season 4 Part 3 Prize Giving: Bounties for Bugs
 
