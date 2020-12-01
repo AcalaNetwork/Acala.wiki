@@ -176,6 +176,16 @@ List of claimed candy: [Google List](https://docs.google.com/spreadsheets/d/18co
 
 ### Season 4 Part 3 Prize Giving: Sticker & Emojis sets(Throughout the Festival)
 
+Sticker submission link: <https://discord.gg/WYjDeZDTPN>  
+
+| Address                                          | Reward        | 
+| ------------------------------------------------ | ------------- | 
+| 5D7qE641LNgeL4fQxkLrwZPoqMavhGXbWN21DhoMf6iWqBAb | 5 ACA + 5 KAR | 
+| 14XszikzVEgp1kbL5uRsdn1F3vXkaowLub9KcFMVhqiBBgcy | 5 ACA + 5 KAR | 
+| 5DQ1AvYrLy3ZsYrUKeaY4CZZWBFatLKrZ3sjAfdm1oGtSQJX | 5 ACA + 5 KAR | 
+| 5DUUgntu8Atyu2xkk1GjhBBxLryC6CRovHzVcWzFALjHsjQF | 5 ACA + 5 KAR | 
+| 5EHiBbDEhb71TAJFBpGD7URArSA137CHKh4srJR1zkkRbBLz | 5 ACA + 5 KAR | 
+
 # Mandala Festival Season 3 (Finished)
 
 ## Season 3 Cross-chain DeFi Get Started
